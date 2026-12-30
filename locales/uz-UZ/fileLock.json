@@ -1,0 +1,54 @@
+{
+  "title": "Fayldan nima foydalanyapti",
+  "intro": "Tekşiriş uçun fayl yoki papkani oynaga taşlang.",
+  "dropZone": "Fayl yoki papkalarni oynaga taşlang yoki",
+  "pickFile": "Fayl tanlaş",
+  "pickFolder": "Papka tanlaş",
+  "recheck": "Qayta tekşiriş",
+  "checking": "Tekşirilmoqda…",
+  "error": {
+    "notFound": "Fayl yoki papka topilmadi.",
+    "failed": "Tekşirib bölmadi: {error}"
+  },
+  "none": "Bu yöldan foydalanayotgan jarayon topilmadi.",
+  "found": {
+    "one": "Bu fayl yoki papkalardan foydalanayotgan {count} ta jarayon topildi.",
+    "other": "Bu fayl yoki papkalardan foydalanayotgan {count} ta jarayon topildi."
+  },
+  "kind": {
+    "service": "Xizmat",
+    "explorer": "Explorer",
+    "console": "Konsol",
+    "critical": "Tizim uçun muhim"
+  },
+  "service": "Xizmat: {name}",
+  "handleCount": {
+    "one": "{count} ta deskriptor",
+    "other": "{count} ta deskriptor"
+  },
+  "showProcess": "«Jarayonlar»da körsatiş",
+  "end": "Yakunlaş",
+  "checked": {
+    "one": "{count} ta fayl tekşirildi. {handles}",
+    "other": "{count} ta fayl tekşirildi. {handles}"
+  },
+  "handles": {
+    "service": {
+      "one": "Imtiyozli xizmat {count} ta deskriptorni tekşirdi.",
+      "other": "Imtiyozli xizmat {count} ta deskriptorni tekşirdi."
+    },
+    "local": {
+      "one": "Mahalliy tarzda {count} ta deskriptor tekşirildi.",
+      "other": "Mahalliy tarzda {count} ta deskriptor tekşirildi."
+    },
+    "unfinished": "Deskriptorlar sörovi yakunlanmadi."
+  },
+  "incomplete": "Natija töliq emas. Ruxsat berilmagan jarayonlar: {denied}; öqilmagan deskriptorlar: {skipped}; vaqti tugagan sörovlar: {timeouts}. {limit}",
+  "limitReached": "Sörovlar çegarasiga yetildi.",
+  "serviceHint": "Köproq tizim jarayonlarini tekşiriş uçun Sozlamalarda imtiyozli xizmatni yoqing.",
+  "unchecked": {
+    "one": "Yana {count} ta faylni tekşirib bölmadi.",
+    "other": "Yana {count} ta faylni tekşirib bölmadi."
+  },
+  "truncated": "Papkada fayl juda köp; faqat birinçi {count} tasi tekşirildi."
+}

@@ -1,0 +1,105 @@
+{
+  "title": "Xotira idişi",
+  "hint": "Pufak katta bölsa, dastur köp joy olgan. Tanlaş uçun bosing.",
+  "of": "/ {total}",
+  "system": "Windows va tizim",
+  "systemNote": "Bu qismga tegilmaydi",
+  "rest": "Qolgan dasturlar",
+  "restShort": "Yana {count} ta",
+  "restAbout": "Kiçik dasturlar birga hisoblangan. Ularni Jarayonlar sahifasida alohida körasiz.",
+  "frozen": "muzlatilgan",
+  "bubble": "{name}, {size}",
+  "slow": {
+    "title": "Kompyuter nega sekin?",
+    "memory": "Xotira tugab qoldi",
+    "memoryBy": "{name} xotirani egallab turibdi",
+    "memoryWhy": "Atigi {free} böş joy qoldi. Şu dasturni yopsangiz, {size} böşaydi.",
+    "memoryWhyAlone": "Atigi {free} böş joy qoldi. Kerak bölmagan dasturlarni yoping.",
+    "processor": "Protsessor band",
+    "processorBy": "{name} protsessorni band qilyapti",
+    "processorWhy": "Protsessor {cpu}% band, şundan {share}% şu dasturniki.",
+    "processorWhyAlone": "Protsessor {cpu}% band. Yuklama köp mayda jarayonga bölingan.",
+    "disk": "Disk band",
+    "diskBy": "{name} diskni band qilyapti",
+    "diskWhy": "U diskda soniyasiga {rate} öqib-yozmoqda.",
+    "diskWhyAlone": "Disk {disk}% band. Windows yangilaniş yoki tekşiruv ötkazayotgan bölişi mumkin.",
+    "uptime": "Kompyuter {days} kundan beri öçirilmagan",
+    "uptimeWhy": "Qayta işga tuşirilsa, yiğilib qolgan xotira tozalanadi.",
+    "calm": "Hozir sekinlaştirayotgan narsa yöq",
+    "calmWhy": "{free} xotira böş, protsessor {cpu}% band."
+  },
+  "care": {
+    "free": {
+      "title": "Yopsa böladi",
+      "note": "Yopilganda hujjat yöqolmaydi."
+    },
+    "save": {
+      "title": "Avval işingizni saqlang",
+      "note": "Saqlanmagan narsa yopilganda yöqoladi."
+    },
+    "keep": {
+      "title": "Yopmang",
+      "note": "Bu Windows'ning öziga kerak."
+    },
+    "unknown": {
+      "title": "Avval tekşirib köring",
+      "note": "Içida saqlanmagan iş bölsa, yopilganda yöqoladi."
+    },
+    "frozen": {
+      "title": "Muzlatilgan",
+      "note": "Protsessor olmaydi, lekin xotirada turibdi va bosilganda javob bermaydi."
+    }
+  },
+  "action": {
+    "end": "Yopiş",
+    "freeze": "Muzlatiş",
+    "thaw": "Davom ettiriş",
+    "details": "Batafsil"
+  },
+  "mode": {
+    "title": "Rejim",
+    "normal": "Oddiy",
+    "meeting": "Uçraşuv",
+    "design": "Dizayn",
+    "normalNote": "Hamma dastur teng işlaydi.",
+    "meetingNote": "Dizayn, video, öyin, bulut va torrent dasturlari tejamkor işlaydi: quvvat video aloqaga qoladi.",
+    "designNote": "Brauzer, suhbat, bulut va torrent dasturlari tejamkor işlaydi: quvvat dizayn dasturlariga qoladi.",
+    "nothing": "Bu rejim tegadigan dastur hozir oçiq emas."
+  },
+  "kind": {
+    "browser": "Internet brauzeri. Har bir oçiq sahifa alohida xotira oladi.",
+    "design": "Dizayn dasturi. Oçiq fayl qança katta bölsa, şunça köp xotira oladi.",
+    "video": "Video yoki ovoz bilan işlaydigan dastur. Montaj va eksport paytida eng köp quvvat oladi.",
+    "office": "Hujjat, jadval yoki taqdimot dasturi.",
+    "mail": "Poçta dasturi. Yangi xatlarni fonda tekşirib turadi.",
+    "chat": "Xabarlaşuv dasturi. Yopilsa, yangi xabar bildirişnomasi kelmaydi.",
+    "call": "Qönğiroq va video uçraşuv dasturi. Yopilsa, suhbat uziladi.",
+    "cloud": "Fayllaringizni bulut bilan bir xil saqlab turadi. Yopilsa, yangi fayllar yuklanmay turadi.",
+    "music": "Musiqa dasturi.",
+    "player": "Video pleyer.",
+    "game": "Öyin dasturi yoki uning yordamçisi.",
+    "code": "Dasturçilar uçun kod muharriri.",
+    "runtime": "Boşqa bir dastur yoki skript şu muhit ustida işlayapti.",
+    "machine": "Kompyuter içidagi virtual kompyuter. Unga ajratilgan xotira band bölib turadi.",
+    "remote": "Kompyuterni masofadan boşqariş dasturi. Yopilsa, ulaniş uziladi.",
+    "torrent": "Torrent dasturi. Fonda ham yuklab, ham tarqatib turadi.",
+    "pdf": "PDF öqiydigan dastur.",
+    "assistant": "Sunʼiy intellekt yordamçisi.",
+    "notes": "Qaydlar dasturi.",
+    "recorder": "Ekranni yozib oladigan dastur. Yopilsa, yozuv töxtaydi.",
+    "archive": "Arxivator. Yopilsa, oçiş yoki qadoqlaş çala qoladi.",
+    "explorer": "Papkalar, iş stoli va vazifalar panelini körsatadi.",
+    "desktop": "Oynalarni ekranga çizib beradigan Windows qismi.",
+    "defender": "Kompyuterni viruslardan himoya qiladigan Windows xizmati.",
+    "own": "Şu dasturning özi. Yopilsa, tarix yozilmay qoladi.",
+    "app": "Bu dastur haqida tayyor izoh yöq.",
+    "appBy": "{company} yaratgan dastur.",
+    "system": "Windows qismi."
+  },
+  "quick": {
+    "calm": "Kompyuter bemalol işlayapti",
+    "room": "Joy böşatiş",
+    "meeting": "Uçraşuv rejimi",
+    "memory": "Xotira: {used} / {total}"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "about": "Microsoft Store sahifasi uçun suratlar. Maʼlumot: scripts/dokon-fixture.mjs.",
+  "window": [1440, 900],
+  "steps": [
+    {"control": {"page": "today", "theme": "light", "motion": "off"}, "wait": 1500, "capture": "1-bugun"},
+    {"control": {"page": "processes"}, "wait": 1500, "capture": "2-jarayonlar"},
+    {"control": {"page": "performance"}, "wait": 1500, "capture": "3-unumdorlik"},
+    {"control": {"page": "day"}, "wait": 1500, "capture": "4-kun-lentasi"},
+    {"control": {"page": "history"}, "wait": 1500, "capture": "5-tarix"},
+    {"control": {"page": "today", "theme": "dark"}, "wait": 1500, "capture": "6-qorongi"}
+  ]
+}

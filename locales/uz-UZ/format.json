@@ -1,0 +1,17 @@
+{
+  "missing": "—",
+  "uptime": {
+    "days": "{days} kun {hours} soat",
+    "hours": "{hours} soat {minutes} daq",
+    "minutes": "{minutes} daq {seconds} son"
+  },
+  "uptimeExact": "{days}<u>k</u> {clock}",
+  "sinceBoot": "Tizim yoqilganda",
+  "monthDay": "{day}-{month}",
+  "monthNames": "yan fev mar apr may iyn iyl avg sen okt noy dek",
+  "dateTime": "{date}, {time}",
+  "range": {
+    "times": "{from} – {to}",
+    "dates": "{from} – {to}"
+  }
+}

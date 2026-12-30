@@ -1,0 +1,52 @@
+{
+  "title": {
+    "today": "Slowed down {count} times today",
+    "yesterday": "Slowed down {count} times yesterday"
+  },
+  "calm": {
+    "today": "No slowdowns today",
+    "yesterday": "No slowdowns yesterday"
+  },
+  "hint": "Press a drop to see what happened.",
+  "calmHint": "There was enough processor, memory and disk.",
+  "range": {
+    "today": "Today",
+    "yesterday": "Yesterday"
+  },
+  "loading": "Reading the day…",
+  "empty": "Nothing was recorded that day",
+  "emptyHint": "The time Vazifagir is open shows here.",
+  "off": "History is not recorded",
+  "offHint": "Turn history on for the day ribbon.",
+  "offAction": "Open the setting",
+  "when": "From {time}, {duration}",
+  "ribbon": "Processor load through the day",
+  "pin": "{time}, {title}",
+  "cpu": {
+    "title": "The processor was busy",
+    "by": "{name} kept the processor busy",
+    "text": "The processor reached {peak}%. Closing other heavy programs helps at such times."
+  },
+  "memory": {
+    "title": "Memory ran short",
+    "by": "{name} filled the memory",
+    "text": "Memory was {peak}% full, so Windows began to use the disk. Close programs and pages you do not need."
+  },
+  "disk": {
+    "title": "The disk was busy",
+    "by": "{name} kept the disk busy",
+    "text": "The disk read and wrote up to {peak} a second. Opening and saving files is slower then."
+  },
+  "heat": {
+    "title": "The computer ran hot",
+    "by": "{name} heated the computer",
+    "text": "The processor reached {peak} °C. Check that the air vents are clear."
+  },
+  "update": "This is Windows Update. Set active hours in Windows settings to keep it out of your working time.",
+  "defender": "This is a Windows security scan. It usually runs while the computer is idle.",
+  "startup": "See startup programs",
+  "history": "See in history",
+  "busiest": "Took the most",
+  "busiestEmpty": "No readings yet.",
+  "share": "{cpu}%"
+}

@@ -1,0 +1,122 @@
+{
+  "loadingProcesses": "Jarayonlar öqilmoqda…",
+  "nav": {
+    "expand": "Navigatsiyani yoyiş",
+    "collapse": "Navigatsiyani yiğiş",
+    "resize": "Navigatsiya ölçamini özgartiriş"
+  },
+  "page": {
+    "today": "Bugun",
+    "day": "Kun lentasi",
+    "processes": "Jarayonlar",
+    "performance": "Unumdorlik",
+    "services": "Xizmatlar",
+    "startup": "Avtoyuklaniş",
+    "network": "Ulanişlar",
+    "history": "Tarix",
+    "components": "Komponentlar",
+    "settings": "Sozlamalar",
+    "about": "Dastur haqida"
+  },
+  "pageTitle": "{page} (Ctrl+{key})",
+  "elevation": {
+    "admin": "Administrator",
+    "service": "Imtiyozli xizmat",
+    "standard": "Oddiy foydalanuvçi"
+  },
+  "interval": {
+    "label": "Yangilaniş oraliği",
+    "option": "Har {seconds} soniyada"
+  },
+  "background": {
+    "notice": {
+      "minimized": "Oyna yiğilgan paytda resurs tejaş uçun Vazifagir har {from} soniya örniga har {to} soniyada yangilanib turdi.",
+      "tray": "Vazifagir treyda turganda resurs tejaş uçun har {from} soniya örniga har {to} soniyada yangilanib turdi.",
+      "adjust": "Sozlaş",
+      "quiet": "Eslatilmasin"
+    }
+  },
+  "pause": "Yangilanişni töxtatib turiş",
+  "resume": "Yangilanişni davom ettiriş",
+  "window": {
+    "onTop": "Doim ustda",
+    "onTopOff": "«Doim ustda»ni öçiriş"
+  },
+  "more": {
+    "label": "Boşqa amallar",
+    "runTask": "Yangi vazifani işga tuşiriş…",
+    "fileLock": "Fayldan foydalanayotgan jarayonlarni topiş…",
+    "fileLockDetail": "Yoki faylni taşlang",
+    "rules": "Jarayon qoidalari…",
+    "exportCsv": "Joriy sahifani CSV'ga eksport qiliş…",
+    "csvFile": "CSV fayllar",
+    "csvSaved": "CSV fayl eksport qilindi.",
+    "csvFailed": "CSV faylni saqlab bölmadi. Papkaga yoziş mumkinligini va fayl band emasligini tekşiring.",
+    "csvRows": {
+      "one": "{count} qator",
+      "other": "{count} qator"
+    }
+  },
+  "details": {
+    "label": "Tafsilotlar paneli",
+    "mode": {
+      "open": "Doim körsatiş",
+      "auto": "Jarayon tanlanganda körsatiş",
+      "closed": "Yaşiriş"
+    },
+    "current": "Tafsilotlar paneli: {mode}",
+    "next": "Bosilsa — «{mode}»; tanlaş uçun öng tugmani bosing"
+  },
+  "search": {
+    "processes": "Nom, PID, yöl yoki xizmat böyiça qidiriş",
+    "short": "Qidiruv",
+    "clear": "Qidiruvni tozalaş"
+  },
+  "viewMode": {
+    "apps": {
+      "label": "Ilovalar"
+    },
+    "tree": {
+      "label": "Daraxt"
+    },
+    "list": {
+      "label": "Röyxat"
+    },
+    "treemap": {
+      "label": "Taqsimot"
+    }
+  },
+  "status": {
+    "threads": "Oqimlar",
+    "handles": "Deskriptorlar",
+    "cached": "Keşlangan",
+    "pagedPool": "Sahifalanuvçi hovuz",
+    "uptime": "Işlaş vaqti",
+    "orderHeld": "Saralaş töxtatilgan",
+    "orderHeldHint": "Siçqonça jarayonlar röyxati ustida: körsatkiçlar yangilanadi, qatorlar joyida turadi va siçqonça röyxatdan çiqqaç qayta saralanadi.",
+    "paused": "Yangilaniş töxtatilgan",
+    "holdHint": "«Jarayonlar» yoki «Unumdorlik» sahifasida qisqa töxtatiş uçun Ctrl ni bosib turing",
+    "interval": "Har {seconds} soniyada yangilanadi",
+    "version": "v{version}",
+    "versionHint": "Vazifagir {version} · {build}\nBu versiyadagi yangiliklarni köriş uçun bosing; versiya raqamini nusxalaş uçun öng tugmani bosing"
+  },
+  "star": {
+    "title": "GitHub'da Vazifagirga yulduz qöying",
+    "body": "Vazifagir bepul va kodi oçiq. GitHub'dagi yulduz uni köproq odam topişiga yordam beradi va rivojlanişini qöllab-quvvatlaydi.",
+    "open": "GitHub'da yulduz qöyiş",
+    "quiet": "Eslatilmasin",
+    "off": "Yulduz eslatmasi öçirildi. Uni Sozlamalarda qayta yoqiş mumkin.",
+    "settings": "Sozlamalarni oçiş"
+  },
+  "portable": {
+    "title": "Bu — portativ versiya",
+    "body": "Portativ versiyada ilova içida yangilaş, «Pusk» menyusidagi yorliq va Windows'dagi olib taşlaş bandi yöq. Imtiyozli xizmat, administrator nomidan işga tuşiriş yoki Task Manager örnini bosişni yoqsangiz, dastur faylini öçirişdan oldin ularni Sozlamalarda tozalang; kundalik foydalaniş uçun örnatiladigan versiya tavsiya etiladi (sozlamalar va tarix saqlanadi).",
+    "website": "Saytdan yuklab oliş",
+    "github": "GitHub'dan yuklab oliş"
+  },
+  "pickWindow": {
+    "label": "Oyna jarayonini topiş",
+    "hint": "Bosib, oyna ustiga sudrang va jarayonini topiş uçun qöyib yuboring",
+    "dragNotice": "Nişonni bosib, kerakli oyna ustiga sudrang va jarayonini topiş uçun qöyib yuboring."
+  }
+}

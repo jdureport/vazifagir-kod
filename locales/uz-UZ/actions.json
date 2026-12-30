@@ -1,0 +1,270 @@
+{
+  "endAll": "Hammasini yakunlaş",
+  "end": {
+    "title": "{name} yakunlansinmi?",
+    "body": "PID {pid}. Saqlanmagan maʼlumotlar yöqoladi.",
+    "done": "{name} yakunlandi.",
+    "failed": "{name} jarayonini yakunlab bölmadi. {error}",
+    "error": {
+      "critical": "Bu tizimning muhim jarayoni. Uni yakunlaş Windows'ni işdan çiqaradi, şuning uçun amal bloklandi.",
+      "criticalityUnknown": "Vazifagir bu tizimning muhim jarayoni yoki yöqligini tekşira olmadi, şuning uçun amal bloklandi."
+    }
+  },
+  "endGroup": {
+    "body": {
+      "one": "{name} dasturining barça {count} ta jarayoni yakunlanadi. Saqlanmagan maʼlumotlar yöqoladi.",
+      "other": "{name} dasturining barça {count} ta jarayoni yakunlanadi. Saqlanmagan maʼlumotlar yöqoladi."
+    },
+    "done": {
+      "one": "{name} dasturining {count} ta jarayoni yakunlandi.",
+      "other": "{name} dasturining {count} ta jarayoni yakunlandi."
+    },
+    "partial": "{error} ({count} tasi yakunlanmadi)"
+  },
+  "endTree": {
+    "title": "{name} jarayon daraxti yakunlansinmi?",
+    "body": {
+      "one": "PID {pid} va uning {count} ta bola jarayoni yakunlanadi. Saqlanmagan maʼlumotlar yöqoladi.",
+      "other": "PID {pid} va uning {count} ta bola jarayoni yakunlanadi. Saqlanmagan maʼlumotlar yöqoladi."
+    },
+    "bodyAlone": "PID {pid} ning bola jarayonlari yöq. Faqat şu jarayon yakunlanadi.",
+    "done": {
+      "one": "{count} ta jarayon yakunlandi.",
+      "other": "{count} ta jarayon yakunlandi."
+    },
+    "partial": {
+      "one": "{count} ta jarayon yakunlandi; {failed} tasini yakunlab bölmadi (ruxsat yöq yoki allaqaçon yakunlangan).",
+      "other": "{count} ta jarayon yakunlandi; {failed} tasini yakunlab bölmadi (ruxsat yöq yoki allaqaçon yakunlangan)."
+    },
+    "unchecked": "{count} ta jarayon yakunlandi; {failed} tasi yakunlanmadi, şundan {unchecked} tasining muhimligini tekşirib bölmadi.",
+    "failed": "{name} jarayon daraxtini yakunlab bölmadi. {error}"
+  },
+  "priority": {
+    "confirmTitle": "{name} uçun «Real vaqt» ustuvorligi belgilansinmi?",
+    "confirmBody": "Real vaqt jarayonlari tizim vazifalaridan oldin bajariladi. Bittasi butun protsessor vaqtini egallasa, siçqonça va klaviatura javob bermay qolişi mumkin.",
+    "confirm": "Real vaqt qilib belgilaş",
+    "failed": "{name} ustuvorligini özgartirib bölmadi. {error}",
+    "downgraded": "Real vaqt ustuvorligi uçun administrator huquqi kerak, örniga «Yuqori» belgilandi.",
+    "partial": {
+      "one": "{count} ta jarayonning ustuvorligi özgartirildi; {failed} tasini özgartirib bölmadi (ruxsat yöq yoki allaqaçon yakunlangan).",
+      "other": "{count} ta jarayonning ustuvorligi özgartirildi; {failed} tasini özgartirib bölmadi (ruxsat yöq yoki allaqaçon yakunlangan)."
+    },
+    "done": "{name} ustuvorligi «{priority}» qilib belgilandi."
+  },
+  "ioPriority": {
+    "failed": "{name} uçun I/O ustuvorligini özgartirib bölmadi. {error}",
+    "partial": {
+      "one": "{count} ta jarayonning I/O ustuvorligi özgartirildi; {failed} tasini özgartirib bölmadi: {error}",
+      "other": "{count} ta jarayonning I/O ustuvorligi özgartirildi; {failed} tasini özgartirib bölmadi: {error}"
+    },
+    "done": "{name} uçun I/O ustuvorligi «{priority}» qilib belgilandi."
+  },
+  "memoryPriority": {
+    "failed": "{name} uçun xotira ustuvorligini özgartirib bölmadi. {error}",
+    "partial": {
+      "one": "{count} ta jarayonning xotira ustuvorligi özgartirildi; {failed} tasini özgartirib bölmadi: {error}",
+      "other": "{count} ta jarayonning xotira ustuvorligi özgartirildi; {failed} tasini özgartirib bölmadi: {error}"
+    },
+    "done": "{name} uçun xotira ustuvorligi «{priority}» qilib belgilandi."
+  },
+  "efficiency": {
+    "on": {
+      "failed": "{name} uçun tejamkor rejimni yoqib bölmadi. {error}",
+      "partial": {
+        "one": "{count} ta jarayonda tejamkor rejim yoqildi; {failed} tasini özgartirib bölmadi (ruxsat yöq yoki jarayon yakunlangan).",
+        "other": "{count} ta jarayonda tejamkor rejim yoqildi; {failed} tasini özgartirib bölmadi (ruxsat yöq yoki jarayon yakunlangan)."
+      },
+      "done": "{name} uçun tejamkor rejim yoqildi."
+    },
+    "off": {
+      "failed": "{name} uçun tejamkor rejimni öçirib bölmadi. {error}",
+      "partial": {
+        "one": "{count} ta jarayonda tejamkor rejim öçirildi; {failed} tasini özgartirib bölmadi (ruxsat yöq yoki jarayon yakunlangan).",
+        "other": "{count} ta jarayonda tejamkor rejim öçirildi; {failed} tasini özgartirib bölmadi (ruxsat yöq yoki jarayon yakunlangan)."
+      },
+      "done": "{name} uçun tejamkor rejim öçirildi."
+    }
+  },
+  "suspend": {
+    "title": "{name} töxtatib turilsinmi?",
+    "body": "PID {pid} davom ettirilguniça işlamaydi; oynalari javob bermaydi, tarmoq ulanişlari uzilişi mumkin.",
+    "bodyGroup": {
+      "one": "{name} dasturining barça {count} ta jarayoni davom ettirilguniça işlamaydi; oynalari javob bermaydi, tarmoq ulanişlari uzilişi mumkin.",
+      "other": "{name} dasturining barça {count} ta jarayoni davom ettirilguniça işlamaydi; oynalari javob bermaydi, tarmoq ulanişlari uzilişi mumkin."
+    },
+    "confirm": "Töxtatib turiş",
+    "error": {
+      "refused": "Bu tizim jarayoni, Windows muzlatgan jarayon yoki töxtatilsa, ekran yoxud Vazifagir javob bermay qoladigan jarayon.",
+      "critical": "{name} — tizimning muhim jarayoni. Uni töxtatib turiş Windows'ni javob bermaydigan qilib qöyadi, şuning uçun amal bloklandi.",
+      "stillSuspended": "{name} hali töxtatilgan holatda bölişi mumkin: ayrim oqimlarni davom ettirib yoki holatini öqib bölmadi. Qayta urinib köring."
+    },
+    "on": {
+      "failed": "{name} jarayonini töxtatib turib bölmadi. {error}",
+      "partial": {
+        "one": "{count} ta jarayon töxtatib turildi; {failed} tasini töxtatib bölmadi: {error}",
+        "other": "{count} ta jarayon töxtatib turildi; {failed} tasini töxtatib bölmadi: {error}"
+      },
+      "done": "{name} töxtatib turildi."
+    },
+    "off": {
+      "failed": "{name} jarayonini davom ettirib bölmadi. {error}",
+      "partial": {
+        "one": "{count} ta jarayon davom ettirildi; {failed} tasini davom ettirib bölmadi: {error}",
+        "other": "{count} ta jarayon davom ettirildi; {failed} tasini davom ettirib bölmadi: {error}"
+      },
+      "done": "{name} davom ettirildi."
+    }
+  },
+  "ruleScope": {
+    "title": "Şu nomli barça jarayonlar uçun qoida qöşilsinmi?",
+    "body": "Qoidalar {name} fayl nomi böyiça qöllanadi. Qoida qaysi dastur işga tuşirgani va qayerga örnatilganidan qatʼi nazar, şu nomli barça jarayonlarga taʼsir qiladi.",
+    "confirm": "Qoida sozlamalariga ötiş"
+  },
+  "copied": "Nusxalandi: {what}.",
+  "staleProcess": "Jarayon haqidagi maʼlumot eskirgan. Yangilab, qayta urinib köring.",
+  "copyWhat": {
+    "path": "yöl",
+    "name": "nom",
+    "windowTitle": "oyna sarlavhasi",
+    "imageName": "fayl nomi",
+    "commandLine": "buyruq qatori",
+    "details": "tafsilotlar",
+    "version": "versiya raqami"
+  },
+  "dump": {
+    "writing": "{name} xotira dampi fayli yaratilmoqda…",
+    "done": "{name} xotira dampi fayli yaratildi",
+    "failed": "{name} xotira dampi faylini yaratib bölmadi. {error}",
+    "error": {
+      "accessDenied": "{name} uçun ruxsat berilmadi. Xotira dampi faylini yaratiş uçun Vazifagirni administrator nomidan işga tuşiring.",
+      "accessDeniedPrivileged": "{name} jarayonini Windows himoya qiladi, şuning uçun xotira dampi faylini yaratib bölmaydi.",
+      "refused": "{name} uçun xotira dampi faylini yaratib bölmaydi."
+    }
+  },
+  "debug": {
+    "title": "{name} debug qilinsinmi?",
+    "body": "{debugger} PID {pid} ga ulanadi. Debug paytida jarayon töxtab turişi, debug tugaganda esa yopilişi mumkin; saqlanmagan maʼlumotlar yöqoladi.",
+    "started": "{name} uçun {debugger} işga tuşirildi.",
+    "failed": "{name} jarayonini debug qilib bölmadi. {error}",
+    "error": {
+      "accessDenied": "{name} uçun ruxsat berilmadi. Debug uçun Vazifagirni administrator nomidan işga tuşiring.",
+      "accessDeniedPrivileged": "{name} jarayonini Windows himoya qiladi, uni debug qilib bölmaydi.",
+      "refused": "{name} jarayonini debug qilib bölmaydi: u töxtab turganda ekran yoki Vazifagir javob bermay qoladi.",
+      "critical": "{name} — tizimning muhim jarayoni. Debug tugaganda u yopilsa, Windows işdan çiqadi, şuning uçun amal bloklandi.",
+      "criticalityUnknown": "{name} tizimning muhim jarayoni ekanini tekşirib bölmadi. Debug bloklandi."
+    }
+  },
+  "selection": {
+    "end": {
+      "title": {
+        "one": "Tanlangan {count} ta jarayon yakunlansinmi?",
+        "other": "Tanlangan {count} ta jarayon yakunlansinmi?"
+      },
+      "body": "Şular jumlasidan: {names}. Saqlanmagan maʼlumotlar yöqoladi.",
+      "done": {
+        "one": "{count} ta jarayon yakunlandi.",
+        "other": "{count} ta jarayon yakunlandi."
+      }
+    },
+    "suspend": {
+      "title": {
+        "one": "Tanlangan {count} ta jarayon töxtatib turilsinmi?",
+        "other": "Tanlangan {count} ta jarayon töxtatib turilsinmi?"
+      },
+      "body": "Şular jumlasidan: {names}. Bu jarayonlar davom ettirilguniça işlamaydi; oynalari javob bermaydi, tarmoq ulanişlari uzilişi mumkin.",
+      "on": {
+        "failed": "Tanlangan jarayonlarni töxtatib turib bölmadi. {error}",
+        "done": {
+          "one": "{count} ta jarayon töxtatib turildi.",
+          "other": "{count} ta jarayon töxtatib turildi."
+        }
+      },
+      "off": {
+        "failed": "Tanlangan jarayonlarni davom ettirib bölmadi. {error}",
+        "done": {
+          "one": "{count} ta jarayon davom ettirildi.",
+          "other": "{count} ta jarayon davom ettirildi."
+        }
+      }
+    },
+    "priority": {
+      "confirmTitle": {
+        "one": "Tanlangan {count} ta jarayon uçun «Real vaqt» ustuvorligi belgilansinmi?",
+        "other": "Tanlangan {count} ta jarayon uçun «Real vaqt» ustuvorligi belgilansinmi?"
+      },
+      "failed": "Tanlangan jarayonlar ustuvorligini özgartirib bölmadi. {error}",
+      "done": {
+        "one": "{count} ta jarayonning ustuvorligi «{priority}» qilib belgilandi.",
+        "other": "{count} ta jarayonning ustuvorligi «{priority}» qilib belgilandi."
+      }
+    },
+    "ioPriority": {
+      "failed": "Tanlangan jarayonlarning I/O ustuvorligini özgartirib bölmadi. {error}",
+      "done": {
+        "one": "{count} ta jarayonning I/O ustuvorligi «{priority}» qilib belgilandi.",
+        "other": "{count} ta jarayonning I/O ustuvorligi «{priority}» qilib belgilandi."
+      }
+    },
+    "memoryPriority": {
+      "failed": "Tanlangan jarayonlarning xotira ustuvorligini özgartirib bölmadi. {error}",
+      "done": {
+        "one": "{count} ta jarayonning xotira ustuvorligi «{priority}» qilib belgilandi.",
+        "other": "{count} ta jarayonning xotira ustuvorligi «{priority}» qilib belgilandi."
+      }
+    },
+    "efficiency": {
+      "on": {
+        "failed": "Tanlangan jarayonlarda tejamkor rejimni yoqib bölmadi. {error}",
+        "done": {
+          "one": "{count} ta jarayonda tejamkor rejim yoqildi.",
+          "other": "{count} ta jarayonda tejamkor rejim yoqildi."
+        }
+      },
+      "off": {
+        "failed": "Tanlangan jarayonlarda tejamkor rejimni öçirib bölmadi. {error}",
+        "done": {
+          "one": "{count} ta jarayonda tejamkor rejim öçirildi.",
+          "other": "{count} ta jarayonda tejamkor rejim öçirildi."
+        }
+      }
+    },
+    "cores": {
+      "failed": "Tanlangan jarayonlar işlaydigan yadrolarni özgartirib bölmadi. {error}",
+      "done": "Tanlangan jarayonlar endi quyidagi yadrolarda işlaydi: {cores}.",
+      "lifted": "Tanlangan jarayonlar yana barça yadrolardan foydalana oladi.",
+      "undone": "Tanlangan jarayonlar uçun yadrolar özgarişi bekor qilindi.",
+      "held": "Tanlangan jarayonlarning ayrimlariga boşqa çeklov ham amal qilmoqda. Aslida foydalana oladigan yadrolari: {cores}.",
+      "confined": "Tanlangan jarayonlarning yadro çeklovi olib taşlandi, lekin ayrimlari qayta işga tuşirilguniça faqat joriy protsessor guruhidagi yadrolardan foydalana oladi."
+    }
+  },
+  "window": {
+    "failed": "{name} oynasini boşqarib bölmadi. {error}",
+    "error": {
+      "accessDenied": "Ruxsat berilmadi. Vazifagirni administrator nomidan işga tuşirib, qayta urinib köring.",
+      "accessDeniedPrivileged": "Administrator huquqi bölsa ham, oyna amalni rad etdi.",
+      "windowRejected": "Oyna amalni rad etdi.",
+      "notFound": "Oyna yopilgan yoki jarayon yakunlangan.",
+      "refused": "Vazifagir bu oynani boşqarişga ruxsat bermaydi."
+    }
+  },
+  "error": {
+    "accessDenied": "Ruxsat berilmadi. Sozlamalarda imtiyozli xizmatni yoqing yoki Vazifagirni administrator nomidan işga tuşiring.",
+    "accessDeniedPrivileged": "Administrator huquqi bölsa ham, Windows amalni rad etdi. Bu jarayonni Windows yoki xavfsizlik dasturi himoya qilayotgan bölişi mumkin.",
+    "serviceOutdated": "Ruxsat berilmadi. Imtiyozli xizmat versiyasi mos emas: xizmatni yangilab, qayta urinib köring.",
+    "refused": "Vazifagir bu jarayonda bunday amalga ruxsat bermaydi.",
+    "notFound": "Jarayon allaqaçon yakunlangan.",
+    "notFoundNamed": "{name} allaqaçon yakunlangan."
+  },
+  "cores": {
+    "failed": "{name} işlaydigan yadrolarni özgartirib bölmadi. {error}",
+    "partial": {
+      "one": "{count} ta jarayonning yadrolari özgartirildi; {failed} tasini özgartirib bölmadi: {error}",
+      "other": "{count} ta jarayonning yadrolari özgartirildi; {failed} tasini özgartirib bölmadi: {error}"
+    },
+    "done": "{name} endi quyidagi yadrolarda işlaydi: {cores}.",
+    "lifted": "{name} yana barça yadrolardan foydalana oladi.",
+    "undone": "{name} uçun yadrolar özgarişi bekor qilindi.",
+    "held": "{name} uçun boşqa çeklov ham amal qilmoqda. Aslida foydalana oladigan yadrolari: {cores}.",
+    "confined": "{name} uçun yadro çeklovi olib taşlandi, lekin u qayta işga tuşirilguniça faqat joriy protsessor guruhidagi yadrolardan foydalana oladi."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "about": "Bugun va Kun lentasi sahifalari: xotira idişi, sabab, dastur kartasi va rejimlar; yoruğ va qoronği rang, tor oyna. Qolgan sahifalarning yangi ranglari ham şu yerda köriladi. Maʼlumot: scripts/today-fixture.mjs.",
+  "window": [1280, 820],
+  "steps": [
+    {"control": {"page": "today", "theme": "light", "motion": "off"}, "wait": 1200, "capture": "today-light"},
+    {"control": {"clickAnchor": "today-bubble:3"}, "wait": 500, "capture": "today-chosen"},
+    {"control": {"clickAnchor": "today-bubble:11"}, "wait": 500, "capture": "today-rest"},
+    {"control": {"theme": "dark"}, "wait": 1200, "capture": "today-dark"},
+    {"control": {"page": "day"}, "wait": 1500, "capture": "day-dark"},
+    {"control": {"theme": "light"}, "wait": 1000, "capture": "day-light"},
+    {"control": {"clickAnchor": "day-pin:0"}, "wait": 500, "capture": "day-chosen"},
+    {"control": {"theme": "light", "page": "processes"}, "wait": 1200, "capture": "processes-light"},
+    {"control": {"page": "performance"}, "wait": 1200, "capture": "performance-light"},
+    {"control": {"page": "history"}, "wait": 1500, "capture": "history-light"},
+    {"control": {"page": "settings"}, "wait": 1000, "capture": "settings-light"},
+    {"control": {"trayFlyout": "panel"}, "wait": 1500, "captureFlyout": "panel-light"},
+    {"control": {"trayFlyout": "close", "theme": "dark"}, "wait": 800},
+    {"control": {"trayFlyout": "panel"}, "wait": 1500, "captureFlyout": "panel-dark"},
+    {"control": {"trayFlyout": "close"}, "wait": 800},
+    {"control": {"trayFlyout": "card"}, "wait": 1000, "captureFlyout": "card-dark"},
+    {"control": {"trayFlyout": "close"}, "wait": 800},
+    {"control": {"page": "processes", "theme": "dark"}, "wait": 1200, "capture": "processes-dark"},
+    {"control": {"page": "today", "theme": "light"}, "probe": "size 860 600", "wait": 1200, "capture": "today-small"}
+  ]
+}

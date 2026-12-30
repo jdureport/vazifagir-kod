@@ -1,0 +1,105 @@
+{
+  "title": "Memory vessel",
+  "hint": "A bigger bubble takes more room. Press one to choose it.",
+  "of": "/ {total}",
+  "system": "Windows and system",
+  "systemNote": "Leave this part alone",
+  "rest": "Other programs",
+  "restShort": "{count} more",
+  "restAbout": "Small programs counted together. The Processes page lists each of them.",
+  "frozen": "frozen",
+  "bubble": "{name}, {size}",
+  "slow": {
+    "title": "Why is the computer slow?",
+    "memory": "Memory is running out",
+    "memoryBy": "{name} is taking the memory",
+    "memoryWhy": "Only {free} is left. Closing this program frees {size}.",
+    "memoryWhyAlone": "Only {free} is left. Close the programs you do not need.",
+    "processor": "The processor is busy",
+    "processorBy": "{name} is keeping the processor busy",
+    "processorWhy": "The processor is {cpu}% busy, {share}% of it with this program.",
+    "processorWhyAlone": "The processor is {cpu}% busy, shared by many small processes.",
+    "disk": "The disk is busy",
+    "diskBy": "{name} is keeping the disk busy",
+    "diskWhy": "It reads and writes {rate}.",
+    "diskWhyAlone": "The disk is {disk}% busy. Windows may be updating or scanning.",
+    "uptime": "The computer has been on for {days} days",
+    "uptimeWhy": "A restart clears the memory that has piled up.",
+    "calm": "Nothing is slowing it down now",
+    "calmWhy": "{free} of memory is free, the processor is {cpu}% busy."
+  },
+  "care": {
+    "free": {
+      "title": "Safe to close",
+      "note": "No document is lost."
+    },
+    "save": {
+      "title": "Save your work first",
+      "note": "Anything not saved is lost."
+    },
+    "keep": {
+      "title": "Do not close",
+      "note": "Windows itself needs it."
+    },
+    "unknown": {
+      "title": "Check it first",
+      "note": "Unsaved work inside it would be lost."
+    },
+    "frozen": {
+      "title": "Frozen",
+      "note": "It takes no processor time, but stays in memory and does not respond."
+    }
+  },
+  "action": {
+    "end": "Close",
+    "freeze": "Freeze",
+    "thaw": "Resume",
+    "details": "Details"
+  },
+  "mode": {
+    "title": "Mode",
+    "normal": "Normal",
+    "meeting": "Meeting",
+    "design": "Design",
+    "normalNote": "Every program runs alike.",
+    "meetingNote": "Design, video, game, cloud and torrent programs run in efficiency mode, leaving power to the call.",
+    "designNote": "Browsers, chat, cloud and torrent programs run in efficiency mode, leaving power to design programs.",
+    "nothing": "No program this mode affects is open."
+  },
+  "kind": {
+    "browser": "Web browser. Each open page takes memory of its own.",
+    "design": "Design program. The bigger the open file, the more memory it takes.",
+    "video": "Works with video or sound. Editing and exporting take the most power.",
+    "office": "Documents, tables or presentations.",
+    "mail": "Mail program. Checks for new mail in the background.",
+    "chat": "Messenger. Closed, it shows no new messages.",
+    "call": "Calls and video meetings. Closing it ends the call.",
+    "cloud": "Keeps your files in step with the cloud. Closed, new files wait.",
+    "music": "Music program.",
+    "player": "Video player.",
+    "game": "A game or its launcher.",
+    "code": "Code editor.",
+    "runtime": "Another program or script runs on this.",
+    "machine": "A virtual computer. The memory given to it stays taken.",
+    "remote": "Remote control. Closing it ends the connection.",
+    "torrent": "Torrent program. Downloads and shares in the background.",
+    "pdf": "PDF reader.",
+    "assistant": "AI assistant.",
+    "notes": "Notes program.",
+    "recorder": "Screen recorder. Closing it stops the recording.",
+    "archive": "Archiver. Closing it leaves the archive unfinished.",
+    "explorer": "Shows folders, the desktop and the taskbar.",
+    "desktop": "The part of Windows that draws windows on the screen.",
+    "defender": "The Windows service that protects from viruses.",
+    "own": "This program itself. Closed, it records no history.",
+    "app": "There is no note about this program.",
+    "appBy": "A program by {company}.",
+    "system": "Part of Windows."
+  },
+  "quick": {
+    "calm": "The computer runs with ease",
+    "room": "Make room",
+    "meeting": "Meeting mode",
+    "memory": "Memory: {used} / {total}"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "state": {
+    "running": "Işlamoqda",
+    "stopped": "Töxtagan",
+    "startPending": "Işga tuşmoqda",
+    "stopPending": "Töxtatilmoqda",
+    "paused": "Töxtatib turilgan",
+    "pausePending": "Töxtatib turilmoqda",
+    "continuePending": "Davom ettirilmoqda"
+  },
+  "startType": {
+    "auto": "Avtomatik",
+    "autoDelayed": "Avtomatik (keçiktirilgan)",
+    "manual": "Qölda",
+    "disabled": "Öçirilgan",
+    "boot": "Tizim yoqilganda",
+    "system": "Tizim",
+    "pending": "Qayta yuklangaç: {type}"
+  },
+  "filter": {
+    "all": "Hammasi",
+    "running": "Işlamoqda",
+    "stopped": "Töxtagan"
+  },
+  "search": "Nom, tavsif yoki PID böyiça qidiriş",
+  "control": {
+    "start": "Xizmatni işga tuşiriş",
+    "stop": "Xizmatni töxtatiş",
+    "restart": "Xizmatni qayta işga tuşiriş",
+    "openConsoleTitle": "Windows xizmatlar konsolini oçiş"
+  },
+  "menu": {
+    "startType": "Işga tuşiş turi: {type}",
+    "copyName": "Xizmat nomini nusxalaş"
+  },
+  "delete": {
+    "title": "{name} xizmati öçirilsinmi?",
+    "body": "{service} xizmati va uning sozlamalari öçiriladi. Buni qaytarib bölmaydi; xizmatning dastur fayllari saqlanadi.",
+    "running": "Xizmat hali töxtamagan; u töxtagaç, Windows uni öçiradi.",
+    "system": "Xizmat dasturi Windows papkasida joylaşgan. Uni öçiriş tizim imkoniyatlarini işdan çiqarişi yoki Windows'ning yuklanişiga tösqinlik qilişi mumkin.",
+    "done": "{name} xizmati öçirildi.",
+    "pending": "{name} xizmati öçirişga belgilandi. U töxtagaç va undan boşqa dastur foydalanmay qolgaç, Windows uni öçiradi.",
+    "error": {
+      "accessDenied": "Ruxsat yöq: {name} xizmatini öçirib bölmadi. Sozlamalarda imtiyozli xizmatni yoqing yoki Vazifagirni administrator nomidan işga tuşiring.",
+      "notFound": "{name} xizmati topilmadi.",
+      "refused": "{name} xizmatini öçirib bölmaydi.",
+      "serviceOutdated": "Ruxsat yöq: {name} xizmatini öçirib bölmadi. Imtiyozli xizmat versiyasi mos emas; uni yangilab, qayta urinib köring.",
+      "generic": "{name} xizmatini öçirib bölmadi: {error}",
+      "accessDeniedPrivileged": "Windows «{name}» xizmatini öçiriş sörovini rad etdi. Uni Windows yoki xavfsizlik dasturi himoya qilayotgan bölişi mumkin."
+    }
+  },
+  "copied": {
+    "name": "xizmat nomi"
+  },
+  "column": {
+    "display": "Xizmat",
+    "startType": "Işga tuşiş turi",
+    "description": "Tavsif"
+  },
+  "loading": "Xizmatlar öqilmoqda…",
+  "noMatch": "Mos xizmat topilmadi",
+  "clearFilter": "Filtrlarni tozalaş",
+  "summary": "{total} tadan {running} tasi işlamoqda",
+  "manageHint": "Köp xizmatlarni boşqariş uçun imtiyozli xizmat yoki administrator huquqi kerak.",
+  "packaged": {
+    "title": "Işga tuşiş turi reyestrda özgartirilsinmi?",
+    "body": "Windows paketli «{name}» xizmatining işga tuşiş turini özgartirişni rad etdi. Vazifagir «{type}» qiymatini xizmatning reyestr kalitiga yozişi mumkin.\n\nWindows'ni qayta yuklaş kerak bölsa, bu xizmatlar röyxatida körsatiladi. Ilova yangilansa, avvalgi işga tuşiş turi tiklanişi mumkin.",
+    "confirm": "Reyestrga yoziş",
+    "done": "Işga tuşiş turi reyestrga yozildi."
+  },
+  "error": {
+    "accessDenied": "«{name}» xizmati uçun ruxsat berilmadi. Sozlamalarda imtiyozli xizmatni yoqing yoki Vazifagirni administrator nomidan işga tuşiring.",
+    "notFound": "{name} xizmati topilmadi.",
+    "refused": "Vazifagir {name} xizmatini özgartira olmaydi.",
+    "serviceOutdated": "{name} xizmatini özgartirib bölmadi: ruxsat yöq. Imtiyozli xizmat versiyasi mos emas; uni yangilab, qayta urinib köring.",
+    "accessDeniedPrivileged": "Windows «{name}» xizmatini özgartirişni rad etdi. Uni Windows yoki xavfsizlik dasturi himoya qilayotgan bölişi mumkin."
+  },
+  "failed": {
+    "start": "{name} xizmatini işga tuşirib bölmadi: {error}",
+    "stop": "{name} xizmatini töxtatib bölmadi: {error}",
+    "restart": "{name} xizmatini qayta işga tuşirib bölmadi: {error}",
+    "startType": "{name} xizmatining işga tuşiş turini özgartirib bölmadi: {error}"
+  },
+  "cause": {
+    "notFound": "Xizmat topilmadi.",
+    "refused": "Vazifagir bu xizmatda bunday amalga ruxsat bermaydi.",
+    "accessDeniedPrivileged": "Windows amalni rad etdi. Bu xizmatni Windows yoki xavfsizlik dasturi himoya qilayotgan bölişi mumkin."
+  }
+}

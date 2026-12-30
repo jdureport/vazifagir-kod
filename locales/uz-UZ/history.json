@@ -1,0 +1,415 @@
+{
+  "metric": {
+    "peak": "Eng yuqori {value}"
+  },
+  "copied": {
+    "name": "nom",
+    "namePid": "nom va PID"
+  },
+  "noRecordAt": "Bu vaqtda yozuv yöq",
+  "earliest": "Eng eski yozuv",
+  "note": "Odatda har 5 soniyada yoziladi, fondagi ölçov sekinroq bölsa, kamroq. Oxirgi 10 daqiqaning barça ölçovlari mavjud.",
+  "off": "Tarixni yozib oliş öçirilgan. <link>Sozlamalarni oçiş</link>",
+  "watch": {
+    "title": "Jarayon kuzatuvi",
+    "empty": "Jarayonning kontekst menyusi yoki tafsilotlarida «Jarayonni kuzatiş»ni tanlang: dasturning xotira, CPU, GPU, disk va tarmoq körsatkiçlari, u eng bandlar röyxatiga kirmasa ham, yozib boriladi.",
+    "openProcesses": "«Jarayonlar»ga ötiş",
+    "start": "Jarayonni kuzatiş",
+    "stop": "Yozib olişni töxtatiş",
+    "delete": "Yozuvni öçiriş",
+    "note": "Yozuvlar 7 kungaça saqlanadi; Vazifagir qayta işga tuşsa, kuzatuvni qaytadan boşlaş kerak.",
+    "metric": {
+      "memory": "Şaxsiy işçi töplam",
+      "commit": "Şaxsiy band xotira"
+    },
+    "state": {
+      "recording": "Yozib olinmoqda",
+      "gap": "Yaroqli ölçov yöq",
+      "exited": "Bu nusxa yakunlangan",
+      "stopped": "Yozib oliş töxtatilgan",
+      "interrupted": "Yozib oliş uzilgan, davom ettirilmagan",
+      "limit": "Yozib oliş çegarasiga yetildi"
+    },
+    "error": {
+      "unavailable": "Ölçov moduli vaqtida javob bermadi. Natija nomaʼlum: qayta uriniş oldidan yozib oliş holatini tekşiring.",
+      "identity": "Tanlangan nusxani tasdiqlab bölmadi. Yangilab, qayta urinib köring.",
+      "access": "Joriy ruxsat bilan bu nusxani öqib bölmaydi.",
+      "existing": "Kuzatuv allaqaçon bor. Yangisini boşlaşdan oldin uni töxtatib, öçiring.",
+      "missing": "Kuzatuv yöq.",
+      "storage": "Yozuvni öqib yoki yozib bölmadi. Yozib oliş töxtatildi.",
+      "invalid": "Yozuv buzilgan yoki formati mos emas. Uni öçiriş mumkin."
+    },
+    "runSummary": "{total} ta işga tuşişdan {shown} tasi körsatilmoqda; bunisida {points} ta nuqta saqlangan",
+    "damaged": "Ayrim yozuvlar buzilgan. Tegişli oraliqlar böş körsatilgan.",
+    "earlierRuns": "Avvalgi işga tuşişlar",
+    "latestRuns": "Oxirgi işga tuşişlar",
+    "waiting": "Keyingi işga tuşiş kutilmoqda",
+    "liveCount": "{count} tasi işlamoqda",
+    "unconfirmed": "Şu nomli {count} ta nusxani tasdiqlab bölmadi; har daqiqada qayta urinilmoqda.",
+    "column": {
+      "pid": "PID",
+      "started": "Işga tuşgan",
+      "last": "Oxirgi yozuv",
+      "duration": "Davomiyligi",
+      "points": "Yozuvlar",
+      "state": "Holati"
+    }
+  },
+  "instanceUnavailable": "{name} (PID {pid}) jarayonining yozib olingan nusxasi yakunlangan yoki uni tasdiqlab bölmadi.",
+  "range": {
+    "5m": "5 daqiqa",
+    "1h": "1 soat",
+    "3h": "3 soat",
+    "6h": "6 soat",
+    "1d": "1 kun",
+    "3d": "3 kun",
+    "7d": "7 kun",
+    "30d": "30 kun",
+    "all": "Hammasi",
+    "custom": "Özgaça",
+    "customMenu": "Özgaça…"
+  },
+  "now": "Hozir",
+  "withOffset": "{time} ({offset})",
+  "live": {
+    "on": "Jonli",
+    "onTitle": "Oxirgi körsatkiçlarni kuzatişni töxtatib turiş",
+    "off": "Oxirgisiga qaytiş",
+    "offTitle": "Oxirgi körsatkiçlarni kuzatişni davom ettiriş (grafikda öng tugmani yoki End ni bosing)"
+  },
+  "toast": {
+    "latest": "Oxirgi holatga qaytildi",
+    "paused": "Yangilaniş töxtatilgan"
+  },
+  "menu": {
+    "band": "Eng past va eng yuqori qiymat oraliğini körsatiş",
+    "settings": "Tarix sozlamalari…",
+    "needsService": "Imtiyozli xizmat kerak",
+    "notRecorded": "Yozib olinmagan",
+    "curve": "Grafikda egri çiziqni körsatiş",
+    "curveOff": "Egri çiziqni grafikdan olib taşlaş",
+    "copy": "Nom va PID'ni nusxalaş",
+    "none": "Yöq",
+    "showTitle": "Joriy yölakda körsatiş",
+    "addTitle": "Yölak qöşiş",
+    "overlayTitle": "Ikkinçi körsatkiçni ustiga qöyiş (öng öq)",
+    "byService": "Imtiyozli xizmat taqdim etadi"
+  },
+  "group": {
+    "cpu": "Protsessor",
+    "memory": "Xotira",
+    "disk": "Disklar",
+    "network": "Tarmoq",
+    "gpu": "Grafika",
+    "battery": "Batareya",
+    "system": "Tizim"
+  },
+  "reading": {
+    "long": {
+      "cpu": "CPU yuklamasi",
+      "memUsed": "Işlatilayotgan xotira",
+      "disk": "Diskda öqiş va yoziş",
+      "network": "Tarmoqda yuboriş va qabul",
+      "gpu": "GPU yuklamasi",
+      "battery": "Batareya zaryadi",
+      "cpuKernel": "CPU yadro rejimi vaqti",
+      "cpuClock": "CPU çastotasi",
+      "cpuPower": "CPU korpusi quvvati",
+      "cpuTemp": "CPU harorati",
+      "cpuVoltage": "CPU yadro kuçlanişi",
+      "commitUsed": "Band qilingan xotira",
+      "memCached": "Keşlangan xotira",
+      "memCompressed": "Siqilgan xotira",
+      "pagedPool": "Sahifalanuvçi hovuz",
+      "nonpagedPool": "Sahifalanmas hovuz",
+      "memoryTemp": "Xotira harorati",
+      "batteryRate": "Batareyaning zaryadlaniş va sarflaniş quvvati",
+      "batteryVoltage": "Batareya kuçlanişi",
+      "batteryTemp": "Batareya harorati",
+      "processes": "Jarayonlar",
+      "threads": "Oqimlar",
+      "handles": "Deskriptorlar"
+    },
+    "short": {
+      "cpuKernel": "Yadro rejimi vaqti",
+      "cpuClock": "CPU çastotasi",
+      "cpuPower": "CPU quvvati",
+      "cpuTemp": "CPU harorati",
+      "cpuVoltage": "CPU kuçlanişi",
+      "commitUsed": "Band qilingan",
+      "memCached": "Keşlangan",
+      "memCompressed": "Siqilgan",
+      "pagedPool": "Sahifalanuvçi hovuz",
+      "nonpagedPool": "Sahifalanmas hovuz",
+      "memoryTemp": "Xotira harorati",
+      "batteryRate": "Batareya quvvati",
+      "batteryVoltage": "Batareya kuçlanişi",
+      "batteryTemp": "Batareya harorati"
+    }
+  },
+  "device": {
+    "fan": "{name} ventilyatori",
+    "diskOf": "{name}: öqiş va yoziş",
+    "nicOf": "{name}: yuboriş va qabul",
+    "diskActive": "{name}: faollik vaqti",
+    "diskResponse": "{name}: örtaça javob vaqti",
+    "deviceTemp": "{name}: harorat",
+    "gpuUtil": "{name}: yuklama",
+    "gpuDedicated": "{name}: maxsus GPU xotirasi",
+    "gpuShared": "{name}: umumiy GPU xotirasi",
+    "gpuPower": "{name}: quvvat",
+    "gpuClock": "{name}: çastota",
+    "gpuHotspot": "{name}: eng issiq nuqta harorati",
+    "gpuMemoryTemp": "{name}: VRAM harorati",
+    "gpuFan": "{name}: ventilyator"
+  },
+  "part": {
+    "read": "Öqiş",
+    "write": "Yoziş",
+    "receive": "Qabul",
+    "send": "Yuboriş"
+  },
+  "gap": {
+    "sleep": "Uyqu rejimi",
+    "shutdown": "Öçirilgan yoki qayta yuklangan",
+    "notRunning": "Vazifagir işlamagan",
+    "off": "Yozib oliş öçiq",
+    "unknown": "Yozuv yöq",
+    "tip": "Yozuv yöq: {reason}",
+    "missing": "Yaroqli ölçov yöq"
+  },
+  "duration": {
+    "seconds": {
+      "one": "{count} soniya",
+      "other": "{count} soniya"
+    },
+    "minutes": {
+      "one": "{count} daqiqa",
+      "other": "{count} daqiqa"
+    },
+    "hoursMinutes": "{hours} soat {minutes} daq",
+    "daysHours": "{days} kun {hours} soat"
+  },
+  "drop": {
+    "overlay": "Şu yölak ustiga qöyiş (öng öq)",
+    "lane": "Yangi yölak",
+    "move": "Şu yerga köçiriş"
+  },
+  "lane": {
+    "add": "Yölak",
+    "addTitle": "Yölak qöşiş",
+    "grip": "Tartibini özgartiriş uçun sudrang",
+    "remove": "Bu yölakni olib taşlaş"
+  },
+  "overlay": {
+    "add": "Ustiga qöyiş",
+    "addTitle": "Ikkinçi körsatkiçni öng öqda ustiga qöyiş",
+    "shared": "Çap öq umumiy",
+    "right": "Öng öq",
+    "remove": "Ustidagini olib taşlaş",
+    "change": "Ustidagi körsatkiçni almaştiriş"
+  },
+  "unrecorded": {
+    "title": "{name} yozuvlari yöq",
+    "hint": "Kerakli qurilma yoki hisoblagiç mavjud bölmasligi mumkin.",
+    "serviceTitle": "{name} uçun imtiyozli xizmat kerak",
+    "serviceHint": "Yozib oliş xizmat yoqilgandan keyingi ölçovdan boşlanadi. Avvalgi oraliqlar böş qoladi.",
+    "install": "Imtiyozli xizmatni örnatiş…",
+    "sensorsState": "Yadro sensorlari: {state}",
+    "sensorsOff": "Yadro sensorlari öçirilgan"
+  },
+  "tip": {
+    "second": "Har soniyalik ölçov",
+    "every": "Har {seconds} soniyada ölçov",
+    "frame": "5 soniyalik yozuv",
+    "average": "Örtaça",
+    "allGpus": "Barça GPU'lardagi sarf (har bir GPU alohida yozilmaydi)",
+    "gpuMemoryPeaks": "Barça GPU adapterlari · jarayonlarning VRAM böyiça eng yuqori qiymatlari yiğindisi",
+    "hint": "Bosiş: qotiriş · Öng tugma: oxirgisi · Esc: tozalaş",
+    "otherPrograms": {
+      "one": "Yana {count} ta dastur",
+      "other": "Yana {count} ta dastur"
+    }
+  },
+  "tab": {
+    "add": "Yangi yölakda körsatiş",
+    "title": "Bosilsa, joriy yölakda çiqadi; grafikka sudralsa, ustiga qöyiladi yoki yangi yölak qöşiladi",
+    "more": "Boşqa körsatkiçlar"
+  },
+  "table": {
+    "latest": "{time} dagi jarayonlar (oxirgi)",
+    "moment": "{time} dagi jarayonlar",
+    "range": "{range} oraliğidagi jarayonlar",
+    "pid": "PID {pid}",
+    "lastSeen": "Vazifagir oxirgi marta işlayotganini körganda: {mark}",
+    "loading": "Öqilmoqda…",
+    "modeMoment": "Lahza",
+    "modeRange": "Oraliq",
+    "columns": "Ustunlar",
+    "chooser": {
+      "moment": "«Lahza» ustunlari",
+      "range": "«Oraliq» ustunlari"
+    },
+    "trend": "Kiçik trend grafiklari",
+    "resetColumns": "Standart ustunlarga qaytariş",
+    "rest": {
+      "one": "Yana {count} ta jarayon",
+      "other": "Yana {count} ta jarayon"
+    },
+    "search": "Jarayonlarni qidiriş",
+    "emptyRange": "Bu oraliqda yozib olingan jarayon yöq",
+    "netService": "Oddiy huquq bilan jarayonlar böyiça tarmoq sarfini yozib oliş uçun imtiyozli xizmat kerak.",
+    "live": "Oxirgi jarayonlar"
+  },
+  "column": {
+    "moment": {
+      "cpu": "CPU",
+      "mem": "Xotira",
+      "disk": "Disk",
+      "diskRead": "Diskdan öqiş",
+      "diskWrite": "Diskka yoziş",
+      "io": "I/O",
+      "net": "Tarmoq",
+      "gpu": "GPU",
+      "gpuMem": "Maxsus GPU xotirasi",
+      "power": "Quvvat sarfi",
+      "threads": "Oqimlar",
+      "handles": "Deskriptorlar"
+    },
+    "range": {
+      "cpu": "CPU örtaça",
+      "cpuMax": "CPU eng yuqori",
+      "mem": "Xotira, eng yuqori",
+      "disk": "Diskda öqilgan va yozilgan",
+      "diskRead": "Diskdan öqiş",
+      "diskWrite": "Diskka yozilgan",
+      "io": "I/O orqali uzatilgan",
+      "net": "Tarmoqda uzatilgan",
+      "gpu": "GPU örtaça",
+      "gpuMem": "Maxsus GPU xotirasi, eng yuqori",
+      "power": "Quvvat sarfi",
+      "seen": "Yozib olingan vaqt",
+      "threads": "Oqimlar",
+      "handles": "Deskriptorlar"
+    },
+    "trend": "Trend · {name}",
+    "trendTitle": "Tanlangan oraliqda yuqori yölakdagi körsatkiçning özgarişi"
+  },
+  "trend": {
+    "cpu": "CPU",
+    "mem": "Xotira",
+    "disk": "Disk",
+    "net": "Tarmoq",
+    "gpu": "GPU"
+  },
+  "clearCursor": "Kursorni olib taşlaş (Esc)",
+  "selection": {
+    "zoom": "Tanlanganni yiriklaştiriş"
+  },
+  "copy": {
+    "text": "{name} (PID {pids})"
+  },
+  "error": {
+    "directory": "Töliq yöli körsatilgan, yoziş mumkin bölgan papkani tanlang; yangi va joriy joylar bir-birining içida bölmasligi kerak.",
+    "standardRights": "Oddiy huquq bilan işlagan Vazifagir bu papkaga yoza olmaydi, demak, oddiy huquq bilan işga tuşganda tarix saqlanmaydi. Boşqa papka tanlang.",
+    "move": "Tarixni köçirib bölmadi. Yangi joyda bir xil nomli fayllar bor-yöqligini va ikkala papka ruxsatlarini tekşiring.",
+    "save": "Tarix sozlamalarini saqlab bölmadi.",
+    "open": "Tarix papkasini Explorer'da oçib bölmadi.",
+    "clear": "Tarixni tozalab bölmadi. Papka ruxsatlarini va fayllari band emasligini tekşiring."
+  },
+  "picker": {
+    "title": "Vaqt oraliğini tanlaş",
+    "last5m": "Oxirgi 5 daqiqa",
+    "last15m": "Oxirgi 15 daqiqa",
+    "last1h": "Oxirgi 1 soat",
+    "last6h": "Oxirgi 6 soat",
+    "last24h": "Oxirgi 24 soat",
+    "today": "Bugun",
+    "yesterday": "Keça",
+    "last7d": "Oxirgi 7 kun",
+    "last30d": "Oxirgi 30 kun",
+    "all": "Barça yozuvlar",
+    "month": "{year}, {month}",
+    "weekdays": "Du Se Ço Pa Ju Şa Ya",
+    "start": "Boşlanişi",
+    "end": "Oxiri",
+    "apply": "Qöllaş",
+    "follow": "Oxiri hozirgi vaqt bölsa, yangi yozuvlarni kuzatib boriş",
+    "overview": "30 kunlik köriniş va hodisalarni körsatiş",
+    "dayTip": {
+      "one": "{date} · {count} soat yozib olingan · CPU örtaça {cpu}",
+      "other": "{date} · {count} soat yozib olingan · CPU örtaça {cpu}"
+    },
+    "error": {
+      "format": "Vaqtni {example} körinişida kiriting",
+      "order": "Oxiri boşlanişidan keyin bölişi kerak",
+      "none": "U vaqtda heç narsa yozilmagan (birinçi yozuv: {first})",
+      "empty": "Hali yozuv yöq"
+    },
+    "heatTitle": "30 kunlik umumiy köriniş",
+    "heatHint": "Bir katak — bir soat",
+    "noRecord": "Yozuv yöq",
+    "heat": {
+      "cpu": "CPU yuklamasi",
+      "gpu": "GPU yuklamasi",
+      "mem": "Xotira sarfi",
+      "temp": "CPU harorati",
+      "net": "Tarmoqdan qabul"
+    },
+    "eventsTitle": "Hodisalar",
+    "eventsCount": {
+      "one": "{range} · {count} ta hodisa",
+      "other": "{range} · {count} ta hodisa"
+    },
+    "noEvents": "Tanlangan kunlarda hodisa yöq",
+    "eventsLoading": "Hodisalar qidirilmoqda…",
+    "filter": {
+      "all": "Hammasi",
+      "cpu": "CPU",
+      "temp": "Harorat",
+      "mem": "Xotira",
+      "gpu": "GPU",
+      "net": "Tarmoq",
+      "disk": "Disk",
+      "gap": "Yozuv yöq"
+    },
+    "event": {
+      "cpu": "CPU yuklamasi yuqori",
+      "temp": "CPU qizib ketgan",
+      "mem": "Xotira tanqisligi",
+      "gpu": "GPU uzoq vaqt band",
+      "net": "Katta hajmli yuklab oliş",
+      "disk": "Disk band"
+    },
+    "eventPeak": "{time} · eng yuqori {peak}"
+  },
+  "chooser": {
+    "search": "Körsatkiçlarni qidiriş",
+    "all": "Hammasi",
+    "empty": "Mos körsatkiç topilmadi"
+  },
+  "devicePart": {
+    "diskOf": "Öqiş va yoziş",
+    "diskActive": "Faollik vaqti",
+    "diskResponse": "Örtaça javob vaqti",
+    "deviceTemp": "Harorat",
+    "nicOf": "Yuboriş va qabul",
+    "gpuUtil": "Yuklama",
+    "gpuDedicated": "Maxsus GPU xotirasi",
+    "gpuShared": "Umumiy GPU xotirasi",
+    "gpuPower": "Quvvat",
+    "gpuClock": "Çastota",
+    "gpuHotspot": "Eng issiq nuqta harorati",
+    "gpuMemoryTemp": "VRAM harorati",
+    "gpuFan": "Ventilyator"
+  },
+  "page": {
+    "system": "Tizim tarixi"
+  },
+  "notSaved": {
+    "denied": "Tarix saqlanmayapti: Vazifagir tarix papkasiga yoza olmayapti.",
+    "full": "Tarix saqlanmayapti: tarix papkasi turgan disk tölgan.",
+    "other": "Tarix saqlanmayapti: tarix papkasiga yozib bölmadi. Tafsilotlar diagnostika jurnalida.",
+    "locate": "Joyni özgartiriş"
+  }
+}

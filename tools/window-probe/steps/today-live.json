@@ -1,0 +1,9 @@
+{
+  "about": "Bugun va Kun lentasi sahifalari haqiqiy maʼlumot bilan: idiş, belgilar va tarix özi öqiladi.",
+  "window": [1280, 820],
+  "run": {"live": true, "audit": false},
+  "steps": [
+    {"control": {"page": "today", "theme": "light"}, "wait": 9000, "capture": "live-today"},
+    {"control": {"page": "day"}, "wait": 4000, "capture": "live-day"}
+  ]
+}

@@ -1,0 +1,17 @@
+name: Qurilmani qöllaş / Hardware support
+description: Vazifagir qurilmani hali tanimasligini aytsa, hisobotni şu yerga qöying
+labels: ["qurilma"]
+body:
+  - type: input
+    id: code
+    attributes:
+      label: Qurilma kodi / Hardware code
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Hisobot / Report
+      description: Vazifagir oynasidan nusxalangan matn. Unda seriya raqami, hisob nomi yoki yöl yöq.
+    validations:
+      required: true

@@ -1,0 +1,977 @@
+{
+  "sections": {
+    "language": "Til va köriniş",
+    "startup": "Avtoyuklaniş va trey",
+    "hotkey": "Klaviatura birikmalari",
+    "privilege": "Ruxsatlar",
+    "motion": "Animatsiyalar",
+    "data": "Maʼlumot va tarix",
+    "ai": "AI kirişi",
+    "rules": "Qoidalar",
+    "update": "Yangilanişlar",
+    "transfer": "Import va eksport"
+  },
+  "toggle": {
+    "on": "Yoqiq",
+    "off": "Öçiq"
+  },
+  "refreshStatus": "Holatni yangilaş",
+  "errorHelp": "Qanday tuzatiladi",
+  "vitals": {
+    "title": "Jarayonlar umumiy köriniş tasmasi",
+    "desc": "Avtomatik rejim oynada joy yetmaganda umumiy köriniş tasmasini yiğadi.",
+    "auto": "Avtomatik",
+    "show": "Doim körsatiş",
+    "hide": "Yaşirin"
+  },
+  "visibility": {
+    "title": "Tizim jarayonlarini yaşiriş qoidalari",
+    "desc": "Doim körsatiladigan yoki qöşimça yaşiriladigan dasturlarni belgilang. «Jarayonlar» va «Ulanişlar» uçun qoidalar umumiy; yaşirişni asboblar panelidagi belgi bilan yoqing."
+  },
+  "userGroups": {
+    "title": "Jarayonlarni foydalanuvçi böyiça guruhlaş",
+    "desc": "Avtomatik rejim faqat bir neçta foydalanuvçi tizimda bölganda guruhlaydi, uzilgan seanslar ham hisobga olinadi.",
+    "auto": "Avtomatik",
+    "on": "Doim guruhlaş",
+    "off": "Heç qaçon guruhlamaslik"
+  },
+  "holdOrder": {
+    "title": "Siçqonça ustida turganda saralaşni töxtatib turiş",
+    "desc": "Körsatkiçlar yangilanaveradi; siçqonça röyxatdan çiqqaç, qatorlar qayta saralanadi."
+  },
+  "language": {
+    "title": "Interfeys tili",
+    "notSaved": "Til özgardi, lekin uni saqlab bölmadi; keyingi safar Vazifagir avvalgi til bilan oçilişi mumkin. {error}"
+  },
+  "theme": {
+    "title": "Mavzu",
+    "system": "Windows'dagidek",
+    "light": "Yoruğ",
+    "dark": "Qoronği",
+    "notSaved": "Mavzu özgardi, lekin uni saqlab bölmadi; keyingi safar Vazifagir avvalgi mavzu bilan oçilişi mumkin. {error}"
+  },
+  "navigation": {
+    "title": "Navigatsiya joylaşuvi",
+    "desc": "Yon panelni yuqori çap burçakdagi ☰ tugmasi yiğadi va yoyadi.",
+    "side": "Yon tomon",
+    "top": "Yuqorida"
+  },
+  "startup": {
+    "autostart": {
+      "title": "Windows'ga kirganda işga tuşiriş",
+      "desc": "Tizim treyida jimgina işga tuşadi.",
+      "portableNote": "Portativ versiya şu faylning yölini avtoyuklanişga yozadi; faylni köçiriş yoki öçirişdan oldin buni öçirib qöying.",
+      "error": "Avtoyuklaniş sozlamasini özgartirib bölmadi: {error}"
+    },
+    "startPage": {
+      "title": "Boşlanğiç sahifa"
+    },
+    "trayPage": {
+      "title": "Treydan qayta oçiş",
+      "desc": "Trey yoki tugmalar birikmasi orqali qayta oçilganda qöllanadi.",
+      "current": "Joriy sahifani saqlaş",
+      "default": "Boşlanğiç sahifani oçiş"
+    },
+    "closeToTray": {
+      "title": "Yopilganda fonda işlaşda davom etiş",
+      "desc": "Oyna yopilsa ham Vazifagir fonda qoladi; vazifalar paneli va iş stoli monitorlari, tarix va qoidalar işlayveradi.",
+      "off": "Oyna yopilsa, Vazifagirdan çiqiladi; vazifalar paneli va iş stoli monitorlari, tarix va qoidalar ham töxtaydi.",
+      "error": "Sozlamani saqlab bölmadi: {error}"
+    }
+  },
+  "shortcuts": {
+    "title": "Klaviatura birikmalari",
+    "view": "Birikmalarni köriş",
+    "scope": "Kundalik amallar, navigatsiya va röyxat birikmalari.",
+    "global": "Global",
+    "globalHint": "Joriy sozlama. Boşqa ilovalarda işlayotganda ham amal qiladi.",
+    "inputHint": "Ilova içidagi birikmalar boşqa ilovalarga taʼsir qilmaydi. Jarayonni yakunlaş birikmalari matn maydoni, oyna va menyularda işlamaydi.",
+    "disabled": "Yoqilmagan",
+    "navigation": "Sahifalarni almaştiriş",
+    "cyclePages": "Keyingi / oldingi sahifa",
+    "pauseTitle": "Bosib turganda töxtatiş",
+    "searchTitle": "Qidiruv",
+    "search": "Joriy sahifada qidiradi, sahifada qidiruv bölmasa, jarayonlar qidiruviga ötadi. Matn yozmayotganda / tugmasi ham işlaydi; «Jarayonlar» sahifasida harf yoki raqam yozilsa, qidiruv boşlanadi.",
+    "runTask": "Istalgan sahifadan dasturni işga tuşiriş, fayl yoki papkani oçiş. Matn yozayotganda işlamaydi.",
+    "pause": "Bosib turilsa, «Jarayonlar» yoki «Unumdorlik»dagi yangilaniş töxtab turadi; qöyib yuborilsa, avvalgi holatga qaytadi.",
+    "end": "Tanlangan jarayon yoki ilova guruhini tasdiqlab yakunlaş.",
+    "taskManager": "Task Manager örnini bosiş yoqilganda Vazifagirni oçadi.",
+    "close": "Yordamni yopiş",
+    "table": "Röyxat fokusda bölganda",
+    "select": "Oldingi / keyingi bandni tanlaş",
+    "page": "Bir sahifa yuqoridagi / pastdagi bandni tanlaş",
+    "ends": "Birinçi / oxirgi bandni tanlaş",
+    "selectRange": "Jarayonlar: tanlovni yuqoriga / pastga kengaytiriş",
+    "selectAll": "Jarayonlar: hammasini tanlaş",
+    "pickRow": "Jarayonlar: bandni tanlovga qöşiş yoki undan çiqariş",
+    "pickRange": "Jarayonlar: oxirgi bosilgan banddan şu bandgaça hammasini tanlaş",
+    "expand": "Jarayonlar: guruh yoki toifani yiğiş / yoyiş, ota yoki bola jarayonni tanlaş",
+    "details": "Jarayonlar: tafsilotlarni oçiş",
+    "copyName": "Tanlangan band nomini nusxalaş",
+    "copyDetails": "Tanlangan band tafsilotlarini nusxalaş",
+    "endTable": "Jarayonlar: tanlanganni tasdiqlab yakunlaş",
+    "endDirect": "Jarayonlar: tanlanganni tasdiqsiz yakunlaş",
+    "clear": "Tanlovni bekor qiladi; jarayon qidiruvi faol bölsa, avval uni tozalaydi. Tozalanadigan narsa bölmasa, oynani vazifalar paneliga yiğadi.",
+    "scrollSideways": "Siçqonça röyxat ustida turganda yon ustunlarga suriş",
+    "history": "Tarix grafigi fokusda bölganda",
+    "time": "Oldingi / keyingi vaqt nuqtasini tanlaş",
+    "timeJump": "Kattaroq qadam bilan orqaga / oldinga ötiş",
+    "timeFirst": "Grafikdagi eng eski nuqtani tanlaş",
+    "latest": "Oxirgi körsatkiçlarga qaytib, yangilanişni davom ettiriş",
+    "zoom": "Kattalaştiriş / kiçraytiriş",
+    "zoomReset": "Butun oraliqni körsatiş",
+    "clearCursor": "Kursor va tanlovni tozalaş",
+    "historyMouse": "Tarix grafigida siçqonça",
+    "mouse": {
+      "hover": "Ustiga boriş",
+      "hoverText": "Şu vaqtdagi körsatkiç va jarayonlarni körsatadi",
+      "click": "Bosiş",
+      "clickText": "Kursorni qotiradi; egri çiziq örtaça qiymatlarni körsatsa, bosilgan oraliqni tanlaydi",
+      "drag": "Grafikda sudraş",
+      "dragText": "Oraliqni tanlaydi",
+      "right": "Grafikda öng tugmani bosiş",
+      "rightText": "Oxirgi körsatkiçlarga qaytib, yangilanişni davom ettiriş",
+      "pin": "Kursor belgisini bosiş",
+      "pinText": "Kursor va tanlovni tozalaş",
+      "wheel": "Ğildirak",
+      "wheelText": "Vaqt oraliği masştabini özgartiradi; oxirgi körsatkiçlar körsatilayotganda öng çet joyida qoladi",
+      "shiftWheel": "Shift + ğildirak",
+      "shiftWheelText": "Vaqt oraliğini suradi va yangilanişni töxtatib turadi",
+      "ctrlClick": "Ctrl + bosiş",
+      "shiftClick": "Shift + bosiş",
+      "double": "Grafikni ikki marta bosiş",
+      "doubleText": "Butun oraliqni körsatiş",
+      "navigator": "Navigatorni sudraş",
+      "navigatorText": "Suradi yoki masştabni özgartiradi; bu faqat yangilanişni töxtatib turadi, oxirgi holatga özi qaytmaydi",
+      "divider": "Yölaklar orasidagi çiziqni sudraş",
+      "dividerText": "Yölaklar balandligini özgartiradi",
+      "grip": "Yölak nomining çapidagi tutqiçni sudraş",
+      "gripText": "Yölaklar tartibini özgartiradi",
+      "reading": "Körsatkiçni grafikka sudraş",
+      "readingText": "Yölak ustiga qöyadi yoki yangi yölak qöşadi"
+    }
+  },
+  "hotkey": {
+    "title": "Vazifagirni körsatiş yoki yaşiriş",
+    "help": "Saqlaş uçun tugmalar birikmasini bosib, qöyib yuboring. Esc bekor qiladi; Backspace birikmani öçiradi.",
+    "recording": "Yangi tugmalar birikmasini bosing…",
+    "change": "Özgartiriş",
+    "reset": "Standart holatga qaytariş",
+    "retry": "Qayta uriniş",
+    "confirmUse": "Bari bir işlatiş",
+    "rerecord": "Qayta yozib oliş",
+    "done": {
+      "saved": "Saqlandi. Endi tugmalar birikmasi: {keys}",
+      "off": "Tugmalar birikmasi öçirildi; uni tugmaça bilan qayta yoqiş mumkin."
+    },
+    "unknownKey": "Bu tugma",
+    "hint": {
+      "order": "Avval yordamçi tugmani (Ctrl, Alt, Shift yoki Win) bosib turing, keyin boşqasini bosing.",
+      "multipleKeys": "Global birikmada faqat bitta oddiy tugma bölişi mumkin.",
+      "lockKey": "Caps Lock, Num Lock va Scroll Lock birikmaga kirmaydi va eʼtiborga olinmaydi.",
+      "maybeTaken": "Birikmani bosganda heç narsa bölmasa, uni Windows yoki boşqa ilova band qilgan bölişi mumkin."
+    },
+    "warning": {
+      "common": "{shortcut} köp ilovalarda öz vazifasiga ega. Global birikma qilinsa, u yerda işlamay qoladi.",
+      "inApp": "{shortcut} Vazifagirda sahifa almaştiradi yoki qidiradi. Global birikma qilinsa, bu işlamay qoladi.",
+      "imeSwitch": "Ctrl+Space odatda kiritiş usulini almaştiradi. Global birikma qilinsa, bu işlamay qoladi.",
+      "numpad": "Raqamli klaviatura raqamlari va kasr nuqtasi birikmani faqat Num Lock yoqilganda işga tuşiradi.",
+      "printScreen": "{shortcut} Windows skrinşoti yoki skrinşot ilovasi bilan töqnaşişi mumkin."
+    },
+    "error": {
+      "invalid": "{shortcut} birikmasini işlatib bölmaydi: {reason}",
+      "taken": "{shortcut} birikmasi Windows yoki boşqa ilovada band (ehtimol, işlab turgan boşqa Vazifagirda). Boşqasini tanlang.",
+      "failed": "{shortcut} birikmasini röyxatdan ötkazib bölmadi (xato {code}).",
+      "saveFailed": "Sozlamani saqlab bölmadi. Tugmalar birikmasi özgarmadi."
+    },
+    "issue": {
+      "invalid": "Birikma tanilmadi.",
+      "noKey": "Yordamçi tugmalarning özi birikma böla olmaydi; oddiy tugma qöşing.",
+      "unsupported": "{key} tugmasini global birikmada işlatib bölmaydi.",
+      "lockKey": "Caps Lock, Num Lock va Scroll Lock birikma qismi böla olmaydi.",
+      "needsModifier": "Birikmada Ctrl, Alt yoki Win bölişi kerak (F13–F24 va Shift+F1–F11 bundan mustasno). Faqat Shift bilan birikma barça ilovalarda yozişga xalaqit beradi.",
+      "reserved": "{shortcut} birikmasini Windows yoki köpçilik ilovalar işlatadi.",
+      "taskManager": "Ctrl+Shift+Esc Task Manager'ni oçadi. Vazifagir oçilişi uçun «Sozlamalar → Ruxsatlar»da “Replace Task Manager” ni yoqing.",
+      "editing": "{shortcut} nusxalaş, qöyiş va boşqa tahrirlaş amallari uçun işlatiladi."
+    }
+  },
+  "privilege": {
+    "desc": "Oddiy foydalanuvçi nomidan işlayotgan Vazifagirga tizim jarayonlari va xizmatlarini boşqariş hamda administrator ruxsati kerak bölgan maʼlumotni yiğiş imkonini beradi.",
+    "statusDesc": "Xizmat işlab turganda Vazifagir unga avtomatik ulanadi.",
+    "state": {
+      "busy": "Administrator ruxsati kutilmoqda yoki xizmat ustida amal bajarilmoqda…",
+      "checking": "Xizmat holati tekşirilmoqda…",
+      "unknown": "Hozir holatni öqib bölmaydi",
+      "notInstalled": "Örnatilmagan",
+      "connected": "Ulangan · {version}",
+      "incompatible": "Işlamoqda, versiyasi mos emas",
+      "unreachable": "Işlamoqda, lekin hozir ulanib bölmaydi",
+      "stopped": "Töxtagan",
+      "startPending": "Işga tuşmoqda",
+      "stopPending": "Töxtatilmoqda",
+      "unavailable": "Mavjud emas",
+      "broken": "Buzilgan",
+      "deletePending": "Olib taşlanmoqda"
+    },
+    "outdated": "Xizmat versiyasi ({service}) Vazifagir {app} ga mos emas. «Xizmatni yangilaş»ni bosing.",
+    "incompatible": "Vazifagirga mos versiyani örnatiş uçun «Xizmatni yangilaş»ni bosing; şundan keyin Vazifagir unga ulanadi.",
+    "install": {
+      "title": "Imtiyozli xizmat yoqilsinmi?",
+      "body": "Fondagi xizmat Windows bilan birga işga tuşadi va joriy Windows hisobiga qayta ruxsat söramasdan quyidagilarga yöl qöyadi:\n· istalgan foydalanuvçi jarayonlarini (tizimning muhim jarayonlaridan taşqari) yakunlaş, töxtatib turiş yoki davom ettiriş, ularning ustuvorligi, CPU yadrolari va tejamkor rejimini özgartiriş;\n· istalgan Windows xizmatini, jumladan, xavfsizlik dasturlari va Windows Update xizmatlarini işga tuşiriş, töxtatiş, öçiriş va işga tuşiş turini özgartiriş;\n· istalgan IPv4 TCP ulanişini yopiş, har bir jarayonning fayl bandligi, tarmoq trafigi hamda disk öqiş va yozişlarini köriş;\n· disk SMART va yadro sensorlari maʼlumotini faqat öqiş.\n\nŞu hisobdagi boşqa dasturlar ham xizmatga murojaat qila oladi, bu amalda qisman administrator huquqini beradi. Uni faqat şaxsiy hisobga örnating. Örnatiş uçun administrator ruxsati kerak, istalgan vaqtda Sozlamalarda olib taşlaş mumkin.",
+      "portableWarning": "Siz portativ versiyani işlatyapsiz, u Windows'dagi olib taşlaş röyxatida yöq. Örnatilsa, Program Files\\Argus Privileged içida avtomatik işga tuşadigan xizmat röyxatga olinadi; bu faylni öçirişdan oldin xizmatni olib taşlang yoki Sozlamalardagi «Tizim komponentlarini tozalaş»dan foydalaning. Kundalik foydalaniş uçun örnatiladigan versiya tavsiya etiladi.",
+      "action": "Örnatiş va yoqiş"
+    },
+    "uninstall": {
+      "title": "Imtiyozli xizmat olib taşlansinmi?",
+      "body": "{lead} Şundan keyin tizim jarayonlari va xizmatlari ustidagi amallar Vazifagirning joriy ruxsatlari bilan çeklanadi. Olib taşlaş uçun administrator ruxsati kerak.",
+      "confirm": "Xizmatni olib taşlaş",
+      "action": "Olib taşlaş",
+      "leadRestore": "Avval Windows Task Manager tiklanadi, keyin fondagi xizmat töxtatilib, olib taşlanadi.",
+      "leadNative": "Fondagi xizmat töxtatilib, olib taşlanadi.",
+      "leadOther": "Fondagi xizmat töxtatilib, olib taşlanadi; boşqa dasturning Task Manager sozlamasi özgarmaydi.",
+      "leadUnknown": "Vazifagir Task Manager örnini bosgan bölsa, avval Windows Task Manager tiklanadi, keyin fondagi xizmat töxtatilib, olib taşlanadi."
+    },
+    "start": "Xizmatni işga tuşiriş",
+    "update": "Xizmatni yangilaş",
+    "ready": "Imtiyozli xizmat tayyor.",
+    "uninstalled": "Imtiyozli xizmat olib taşlandi.",
+    "broken": {
+      "repair": "Xizmat fayllarini qayta örnatiş va ulaniş uçun «Xizmatni tuzatiş»ni yoki xizmatning qolgan yozuvini öçiriş uçun «Olib taşlaş»ni bosing. Ikkalasiga ham administrator ruxsati kerak.",
+      "remove": "Xizmatning qolgan yozuvini öçiriş uçun «Olib taşlaş»ni bosing; şundan keyin xizmatni qayta örnatiş mumkin. Olib taşlaş uçun administrator ruxsati kerak.",
+      "notice": "Imtiyozli xizmat buzilgan va işga tuşa olmaydi. «Sozlamalar → Ruxsatlar»ga qarang.",
+      "view": "Köriş"
+    },
+    "stopped": "Imtiyozli xizmat töxtagan, şuning uçun yadro sensorlari körsatkiçlari mavjud emas. Uni «Sozlamalar → Ruxsatlar»da qayta işga tuşiring.",
+    "deletePending": "Xizmat olib taşlandi. Xizmatlar konsoli kabi xizmatni körsatib turgan dasturlar yopilgaç, Windows uni butunlay öçiradi; tekşiriş uçun holatni yangilang. Windows'ni qayta yuklaş ham öçirişni yakunlaydi.",
+    "repair": {
+      "title": "Imtiyozli xizmat tuzatilsinmi?",
+      "body": "Ruxsat yozuvi yöq, şuning uçun avval ruxsat berilgan hisobni tekşirib bölmaydi. Tuzatişda xizmat fayllari qayta örnatiladi va joriy Windows hisobiga ruxsat beriladi (şu hisobdagi boşqa dasturlar ham unga murojaat qila oladi; faqat şaxsiy hisobda davom eting). Task Manager örni bosilgan bölsa, avval u tiklanadi. Administrator ruxsati kerak.",
+      "confirm": "Tuzatiş va yoqiş",
+      "action": "Xizmatni tuzatiş"
+    }
+  },
+  "taskManager": {
+    "title": "Task Manager örnini bosiş",
+    "desc": "Ctrl+Shift+Esc va Task Manager'ning boşqa tugmalari Vazifagirni oçadigan böladi.",
+    "confirm": {
+      "title": "Task Manager örni bosilsinmi?",
+      "body": "Ctrl+Shift+Esc va Task Manager'ni oçişning boşqa usullari Vazifagirni oçadi. Özgariş butun kompyuterga taalluqli; boşqa hisoblarda esa Windows Task Manager oçilaveradi. Yoqiş uçun administrator ruxsati kerak. Vazifagir işga tuşa olmasa, Windows'ning öz Task Manager'ini oçişga urinadi. Interfeys yoki xizmat işlamay qolsa, özgarişni bekor qila oliş uçun alohida tiklaş vositasini saqlab qöying.",
+      "portableWarning": "Siz portativ versiyani işlatyapsiz, u Windows'dagi olib taşlaş röyxatida yöq. Almaştiriş yoqilgan paytda bu faylni yoki Argus Privileged papkasini öçirmang, aks holda Task Manager tugmalari oçilmay qoladi; avval Windows Task Manager'ni tiklang yoki «Tizim komponentlarini tozalaş»dan foydalaning."
+    },
+    "enable": "Almaştirişni yoqiş",
+    "restore": "Windows Task Manager'ni tiklaş",
+    "openNative": "Windows Task Manager'ni bir marta oçiş",
+    "openingNative": "Oçilmoqda…",
+    "openNativeHint": "Windows Task Manager'ni bir marta oçadi, joriy almaştiriş sozlamasi saqlanadi.",
+    "openNativeFailed": "Windows Task Manager'ni oçib bölmadi: {error}",
+    "enabled": "Task Manager örnini bosiş yoqildi.",
+    "restored": "Windows Task Manager tiklandi.",
+    "busy": "Task Manager sozlamalari qöllanmoqda…",
+    "checking": "Task Manager sozlamalari tekşirilmoqda…",
+    "unknown": "Almaştiriş holatini öqib bölmadi",
+    "state": {
+      "disabled": "Windows Task Manager işlatilmoqda",
+      "revoked": "Almaştiriş olib taşlangan",
+      "enabled": "Örnini Vazifagir bosgan",
+      "recoveryNeeded": "Tiklaş kerak",
+      "conflict": "Boşqa dastur sozlagan"
+    },
+    "retry": "Holatni yangilab, qayta urinib köring.",
+    "recovery": "Interfeys oçilmasa, alohida tiklaş vositasini işga tuşiring: {path}"
+  },
+  "motion": {
+    "window": {
+      "title": "Oyna ötişlari",
+      "desc": "Oyna körsatilganda, yaşirilganda, yiğilganda yoki tiklanganda asta paydo böladi. Odatda Windows'ning animatsiya sozlamasiga amal qiladi."
+    },
+    "ui": {
+      "title": "Interfeys animatsiyasi",
+      "desc": "Sahifa va oynalar ötişi, tanlov belgisining siljişi va belgilar harakati. Odatda Windows'ning animatsiya sozlamasiga amal qiladi."
+    },
+    "chart": {
+      "title": "Grafik animatsiyasi",
+      "desc": "Kadrlar soni köp bölsa, grafik silliqroq böladi, lekin köproq resurs ketadi.",
+      "fluid": "Silliq ({fps} kadr/s)",
+      "balanced": "Muvozanatli ({fps} kadr/s)",
+      "pixel": "Quvvat tejaş (pikselli qadam)",
+      "off": "Öçiq (har ölçovda bir qadam)"
+    },
+    "acceleration": {
+      "title": "Apparat tezlaştirişi",
+      "desc": "Öçirilsa, interfeysni GPU örniga CPU çizadi va CPU yuklamasi ortadi.",
+      "error": "Apparat tezlaştirişini özgartirib bölmadi: {error}",
+      "recovery": "Avvalgi işga tuşiş interfeysni çizayotganda töxtab qolgan. Bu seansda Vazifagir CPU'dan foydalanmoqda. Takrorlansa, apparat tezlaştirişini öçiring."
+    },
+    "gpu": {
+      "title": "Çizuvçi GPU",
+      "desc": "Apparat tezlaştirişi yoqilganda interfeysni qaysi GPU çizişini tanlang. Odatda tizim tanloviga amal qiladi; tanlangan GPU mavjud bölmasa, boşqasiga ötadi.",
+      "auto": "Avtomatik",
+      "numbered": "{name} #{index}",
+      "unavailable": "{name} (mavjud emas)",
+      "error": "Çizuvçi GPU'ni özgartirib bölmadi: {error}"
+    },
+    "taskManager": {
+      "title": "Task Manager tugmalari orqali asta oçiliş",
+      "desc": "Vazifagir Ctrl+Shift+Esc, vazifalar paneli menyusi yoki Task Manager'ning boşqa tugmasi orqali oçilganda oyna asta paydo böladi. Öçirilsa, tizim sekin paytda ham oyna darhol çiqadi."
+    }
+  },
+  "data": {
+    "intervalDesc": "Oraliq qisqa bölsa, grafik aniqroq çiqadi, lekin Vazifagirning özi köproq resurs oladi.",
+    "minimized": {
+      "title": "Oyna yiğilgandagi yangilaniş oraliği",
+      "desc": "Oyna vazifalar paneliga yiğilganda qöllanadi. Uzoqroq oraliq fondagi sarfni kamaytiradi, lekin yangi jarayonlarga qoidalar va tarix ölçovi ham şunga yaraşa sekinlaşadi."
+    },
+    "tray": {
+      "title": "Treydagi yangilaniş oraliği",
+      "desc": "Oyna yopilib yoki treyga yaşirilib, Vazifagir fonda işlaganda qöllanadi, yiğilgan oynaga taalluqli emas. Uzoqroq oraliq fondagi sarfni kamaytiradi, lekin yangi jarayonlarga qoidalar va tarix ölçovi ham şunga yaraşa sekinlaşadi."
+    },
+    "background": {
+      "error": "Yangilaniş oraliğini saqlab bölmadi: {error}",
+      "fastHint": "5 soniyadan qisqa oraliq fondagi CPU yuklamasi va quvvat sarfini oşiradi."
+    },
+    "releaseHidden": {
+      "title": "Yaşirinda xotirani böşatiş",
+      "desc": "Oyna şunça vaqt yiğilgan yoki treyda tursa, Vazifagir grafiklar egallagan xotirani böşatadi. Şundan keyin oyna biroz keçikib oçilişi mumkin.",
+      "option": "{minutes} daqdan keyin",
+      "never": "Heç qaçon"
+    },
+    "byteUnit": {
+      "title": "Bayt birliklari",
+      "desc": "Xotira, disk hajmi, uzatiş tezligi va baytdagi boşqa miqdorlar birligi. Bitdagi tezlik doim 1000 karrali hisoblanadi.",
+      "iec": "Ikkilik IEC (1 MiB = 1024 KiB)",
+      "si": "Önlik SI (1 MB = 1000 KB)",
+      "traditional": "Anʼanaviy (1 MB = 1024 KB)"
+    },
+    "netUnit": {
+      "title": "Tarmoq tezligi birligi",
+      "desc": "Bayt disk tezligi birligiga, bit esa tarmoq adapteri tezligi va internet tarifiga mos keladi."
+    },
+    "history": {
+      "title": "Tarixni yozib oliş",
+      "on": "Odatda har 5 soniyada resurslar sarfi va eng band jarayonlarni yozib boradi. Maʼlumot şu kompyuterda qoladi.",
+      "off": "Öçiq. Mavjud yozuvlar bari bir saqlaş çegaralari böyiça öçib boradi yoki ularni hozir tozalaş mumkin.",
+      "error": "Tarix sozlamasini özgartirib bölmadi: {error}",
+      "saved": "Saqlangan tarix",
+      "counting": "Hisoblanmoqda…",
+      "size": "Egallagan joyi: {size}.",
+      "sizeSince": "Egallagan joyi: {size}, yozuvlar {date} dan beri.",
+      "empty": "Hali yozuv yöq.",
+      "clear": "Tozalaş",
+      "confirm": {
+        "title": "Tarix tozalansinmi?",
+        "body": "Barça yozib olingan tarix ({size}) öçiriladi. Buni qaytarib bölmaydi."
+      },
+      "cleared": "Tarix tozalandi.",
+      "clearError": "Tarixni tozalab bölmadi: {error}",
+      "record": {
+        "title": "Nimalar yozib olinadi",
+        "desc": "Imtiyozli xizmat talab qiladigan körsatkiçlar u mavjud bölganda yoziladi.",
+        "always": "Tizim körsatkiçlari",
+        "alwaysDesc": "CPU, xotira, disk, tarmoq, GPU va batareyaning umumiy qiymatlari",
+        "alwaysBadge": "Doim yoziladi",
+        "cpuExtra": "Protsessor",
+        "cpuExtraDesc": "Yadro rejimi vaqti, çastota, korpus quvvati",
+        "sensors": "Sensorlar",
+        "sensorsDesc": "CPU harorati, yadro kuçlanişi, ventilyator tezligi va qurilmalar harorati",
+        "memoryDetail": "Xotira tafsilotlari",
+        "memoryDetailDesc": "Band qilingan, keşlangan, siqilgan, sahifalanuvçi va sahifalanmas hovuz",
+        "counts": "Tizimdagi sonlar",
+        "countsDesc": "Jarayonlar, oqimlar, deskriptorlar",
+        "disks": "Har bir disk",
+        "disksDesc": "Öqiş va yoziş tezligi, faollik vaqti, örtaça javob vaqti",
+        "nics": "Har bir tarmoq adapteri",
+        "nicsDesc": "Qabul va yuboriş tezligi",
+        "gpus": "Har bir GPU",
+        "gpusDesc": "Yuklama, maxsus GPU xotirasi, quvvat",
+        "batteryDetail": "Batareya tafsilotlari",
+        "batteryDetailDesc": "Kuçlaniş va harorat",
+        "processDisk": "Jarayonlar: disk",
+        "processDiskDesc": "Yozib olingan har bir jarayonning disk öqiş va yoziş tezligi",
+        "processNetwork": "Jarayonlar: tarmoq",
+        "processNetworkDesc": "Yozib olingan har bir jarayonning yuboriş va qabul tezligi",
+        "processGpu": "Jarayonlar: GPU xotirasi va sonlar",
+        "processGpuDesc": "Maxsus GPU xotirasi, oqimlar, deskriptorlar",
+        "processes": "Har yozuvdagi jarayonlar",
+        "processesDesc": "Jarayonlar köp bölsa, oraliq reytingi töliqroq, yozuv hajmi esa kattaroq böladi",
+        "processes20": "Taxminan 20 ta (standart)",
+        "processes40": "Taxminan 40 ta",
+        "processes0": "Barça faol jarayonlar",
+        "estimate": "Bu tanlov bilan bir kunlik töliq yozuv taxminan {size} joy oladi."
+      },
+      "limit": {
+        "title": "Saqlaş çegaralari",
+        "time": "Vaqt",
+        "space": "Probel",
+        "none": "Çeklovsiz",
+        "year": "1 yil",
+        "days": {
+          "one": "{count} kun",
+          "other": "{count} kun"
+        },
+        "desc": "Ikkalasi ham belgilansa, birinçi yetilgan çegara qöllanadi; avval eng eski kunlar öçiriladi.",
+        "estimate": {
+          "one": "Hozirgi yozib olişda taxminan {count} kun saqlanadi ({by}, taxminan {size}).",
+          "other": "Hozirgi yozib olişda taxminan {count} kun saqlanadi ({by}, taxminan {size})."
+        },
+        "byTime": "vaqt böyiça",
+        "bySpace": "hajm böyiça",
+        "unbounded": "Ikkalasida ham çegara bölmasa, tarix hajmi ösaveradi.",
+        "confirmTitle": "Saqlaş çegarasi kamaytirilsinmi?",
+        "confirmBody": "Yangi çegaradan oşgan tarix öçiriladi, eng eski kunlardan boşlab. Buni qaytarib bölmaydi.",
+        "apply": "Qöllaş"
+      },
+      "detail": {
+        "title": "Eski yozuvlar aniqligi",
+        "full": "Barça 5 soniyalik yozuvlarni saqlaş",
+        "minute7": "7 kundan keyin daqiqada bitta",
+        "minute30": "30 kundan keyin daqiqada bitta",
+        "mergedDesc": "Birlaştirilgan kunlarda har daqiqaning örtaça va eng yuqori qiymati hamda eng band jarayonlari qoladi, hajmi esa taxminan sakkizdan birga tuşadi.",
+        "confirmTitle": "Eski yozuvlar birlaştirilsinmi?",
+        "confirmBody": {
+          "one": "{count} kundan eski yozuvlar daqiqasiga bittadan qilib birlaştiriladi, faqat örtaça va eng yuqori qiymatlar hamda eng band jarayonlar qoladi. Buni qaytarib bölmaydi.",
+          "other": "{count} kundan eski yozuvlar daqiqasiga bittadan qilib birlaştiriladi, faqat örtaça va eng yuqori qiymatlar hamda eng band jarayonlar qoladi. Buni qaytarib bölmaydi."
+        },
+        "merge": "Birlaştiriş"
+      },
+      "place": {
+        "title": "Joylaşuvi",
+        "default": "(standart)",
+        "open": "Oçiş",
+        "change": "Özgartiriş…",
+        "pick": "Tarix uçun papka tanlang",
+        "reset": "Standart joyga qaytariş",
+        "new": "Yangi joy",
+        "records": "Mavjud yozuvlar ({size}) ham köçirilsin; aks holda yangi joyda yozib oliş boşidan boşlanadi",
+        "pause": "Köçiriş paytida yozib oliş töxtab turadi va keyin davom etadi.",
+        "moveAndChange": "Köçiriş va özgartiriş",
+        "changeOnly": "Faqat joyni özgartiriş",
+        "moved": "Tarix joylaşuvi özgartirildi.",
+        "leftBehind": {
+          "one": "Tarix joylaşuvi özgartirildi. Avvalgi joydagi {count} ta faylni öçirib bölmadi, ularni qölda öçiriş mumkin: {dir}",
+          "other": "Tarix joylaşuvi özgartirildi. Avvalgi joydagi {count} ta faylni öçirib bölmadi, ularni qölda öçiriş mumkin: {dir}"
+        }
+      },
+      "part": "{name} {size}",
+      "parts": {
+        "system": "Tizim körsatkiçlari",
+        "processes": "Jarayonlar",
+        "watch": "Kuzatuvlar"
+      }
+    },
+    "monitorPace": {
+      "desktop": "Iş stoli monitori yoqilgan: bu oraliq qöllanmaydi, ölçov har {seconds} soniyada boradi.",
+      "taskbar": "Vazifalar paneli monitori yoqilgan: bu oraliq qöllanmaydi, ölçov har {seconds} soniyada boradi.",
+      "both": "Iş stoli va vazifalar paneli monitorlari yoqilgan: bu oraliq qöllanmaydi, ölçov har {seconds} soniyada boradi."
+    }
+  },
+  "rules": {
+    "error": "Qoidalarni saqlab bölmadi: {error}",
+    "efficiency": {
+      "off": "Tejamkor rejim öçiq",
+      "desc": "Quvvatni tejaydi va, yuqorida alohida tanlanmagan bölsa, CPU ustuvorligini pasaytiradi."
+    },
+    "toggle": "{name} qoidasini yoqiş",
+    "delete": "Qoidani öçiriş",
+    "deleteLabel": "{name} qoidasini öçiriş",
+    "summary": {
+      "disabled": "Öçirilgan.",
+      "notSeen": "Dastur hali aniqlanmagan.",
+      "applied": {
+        "one": "{count} ta jarayonga qöllandi",
+        "other": "{count} ta jarayonga qöllandi"
+      },
+      "denied": {
+        "one": "{count} ta jarayon ruxsat bermadi; imtiyozli xizmatni yoqing",
+        "other": "{count} ta jarayon ruxsat bermadi; imtiyozli xizmatni yoqing"
+      },
+      "failed": {
+        "one": "{count} ta jarayonga qöllab bölmadi; imtiyozli xizmat holatini tekşirib, qoidalarni qayta saqlang",
+        "other": "{count} ta jarayonga qöllab bölmadi; imtiyozli xizmat holatini tekşirib, qoidalarni qayta saqlang"
+      },
+      "separator": ". ",
+      "sentence": "{parts}.",
+      "limited": {
+        "one": "{count} ta jarayonni boşqa narsa boşqa yadrolarda uşlab turibdi",
+        "other": "{count} ta jarayonni boşqa narsa boşqa yadrolarda uşlab turibdi"
+      },
+      "noAction": "Nima qöllanişini quyida tanlang."
+    },
+    "window": "Jarayon qoidalari",
+    "title": "Dastur işga tuşganda ustuvorlik, tejamkor rejim va CPU yadrolarini qöllaş",
+    "none": "Hali qoida yöq.",
+    "count": {
+      "one": "{count} ta qoida, {enabled} tasi yoqilgan.",
+      "other": "{count} ta qoida, {enabled} tasi yoqilgan."
+    },
+    "manage": "Qoidalarni boşqariş…",
+    "filter": "Qoidalarni saralaş",
+    "noMatch": "Mos qoida topilmadi.",
+    "keep": "Özgarişsiz",
+    "cpu": "CPU ustuvorligi",
+    "io": "Past bölsa, diskda öqiş va yozişda boşqa dasturlarga yöl beradi.",
+    "memory": "Past bölsa, xotira yetişmaganda uning xotirasi avvalroq qaytarib olinadi.",
+    "cores": {
+      "custom": "Özgaça",
+      "missing": "Bu protsessorda qoida söragan yadrolar yöq, şuning uçun ular qöllanmaydi.",
+      "elsewhere": "Bu yadrolar boşqa protsessorda tanlangan va bu yerda qöllanmaydi. Qaytadan tanlang."
+    },
+    "brief": {
+      "priority": "Ustuvorlik: {level}",
+      "io": "I/O: {level}",
+      "memory": "Xotira: {level}",
+      "none": "Heç narsa belgilanmagan",
+      "off": "Öçiq"
+    },
+    "shared": "{name} nomli dasturlar köp. Bu qoida şu nomli barça jarayonlarga taʼsir qiladi.",
+    "note": "Qoida dastur har safar işga tuşganda, özgartirilgandan keyin esa işlayotgan jarayonlarga ham qöllanadi. Uni öçiriş yoki olib taşlaş avvalgi taʼsirini qaytarmaydi; buning uçun dasturni qayta işga tuşiriş kerak.",
+    "removed": "{name} qoidasi öçirildi.",
+    "programs": {
+      "hint": "Işlayotgan dasturni tanlang yoki nomini yozing. Qoida fayl nomi böyiça işlaydi va şu nomli barça jarayonlarga taʼsir qiladi.",
+      "placeholder": "Dastur nomi yoki yöli, masalan, chrome.exe",
+      "none": "Mos dastur topilmadi.",
+      "ruled": "Qoidasi bor"
+    }
+  },
+  "update": {
+    "error": "Yangilaniş sozlamalarini saqlab bölmadi: {error}",
+    "status": {
+      "loading": "Yangilaniş holati öqilmoqda…",
+      "disabled": "Yangilaniş tekşirilmayapti",
+      "idle": "Yangilaniş hali tekşirilmagan",
+      "checking": "Yangilaniş tekşirilmoqda…",
+      "upToDate": "Vazifagirning oxirgi versiyasi örnatilgan",
+      "available": "Yangi versiya bor: {version}",
+      "downloading": "{version} yuklab olinmoqda",
+      "downloadingPercent": "{version} yuklab olinmoqda · {percent}%",
+      "ready": "Vazifagir {version} tayyor",
+      "installing": "{version} örnatuvçisi işga tuşmoqda…",
+      "error": "Yangilab bölmadi"
+    },
+    "current": "Joriy versiya {version} · {build}",
+    "detail": {
+      "ready": "Örnatiş uçun administrator ruxsati kerak. Örnatiş paytida Vazifagir yopiladi va tugagaç qayta işga tuşadi.",
+      "downloaded": "{source} dan {received} yuklab olindi.",
+      "downloadedOf": "{source} dan {total} hajmning {received} qismi yuklab olindi.",
+      "checked": "Oxirgi tekşiruv: {time}.",
+      "checkedFrom": "Oxirgi tekşiruv: {time}, manba: {source}.",
+      "source": "Yangilanişlar GitHub Releases yoki Vazifagirning rasmiy közgusidan olinadi. Vazifagir örnatişdan oldin örnatuvçi imzosini tekşiradi."
+    },
+    "restart": "Qayta işga tuşirib yangilaş",
+    "download": "Yuklab oliş",
+    "check": "Yangilanişni tekşiriş",
+    "auto": {
+      "title": "Yangilanişni avtomatik tekşiriş",
+      "desc": "Kuniga bir marta tekşiradi. Yangi versiya fonda yuklab olinadi va faqat tasdiqdan keyin örnatiladi. Diqqat: rasmiy yangilaniş bu özbekça nusxaning örnini egallaydi."
+    },
+    "whatsNew": {
+      "title": "Yangilangandan keyin yangiliklarni körsatiş",
+      "desc": "Öçirilsa, Vazifagir yangilangani haqida faqat öng pastki burçakda xabar çiqadi.",
+      "view": "Bu versiyadagi özgarişlarni köriş"
+    },
+    "channel": {
+      "label": "Yangilaniş kanali",
+      "desc": "Beta yangi imkoniyatlarni ertaroq oladi, lekin barqarordan köra beqarorroq bölişi mumkin. Betadan barqarorga ötilgaç, Vazifagir faqat joriysidan yangiroq barqaror versiya çiqqanda yangilanadi.",
+      "stable": "Barqaror",
+      "beta": "Beta"
+    },
+    "route": {
+      "label": "Yuklab oliş manbasi",
+      "desc": "GitHub proksilarini uçinçi tomonlar yuritadi, ular bu kompyuterning IP manzili va yuklab olinayotgan fayllarni köra oladi. Örnatuvçi imzo va versiya tekşiruvidan ötişi kerak.",
+      "auto": "Avtomatik (GitHub, rasmiy közgu, keyin proksilar)",
+      "direct": "Faqat GitHub",
+      "proxy": "Faqat GitHub proksisi"
+    },
+    "proxy": {
+      "label": "GitHub proksisi",
+      "fallback": "GitHub va rasmiy közgu mavjud bölmasa, Vazifagir avval bu proksini, keyin boşqa tayyor proksilarni sinab köradi.",
+      "only": "Barça yangilaniş sörovlari şu proksi orqali ötadi.",
+      "custom": "Özgaça…"
+    },
+    "custom": {
+      "title": "Özgaça proksi",
+      "desc": "GitHub manzillari oldiga qöşiladigan old qism. https bölişi şart, masalan, https://example.com/.",
+      "label": "Özgaça proksi manzili",
+      "save": "Saqlaş"
+    },
+    "star": {
+      "title": "Yulduz eslatmasi",
+      "desc": "Kuniga bir marta oynaning öng pastki burçagida GitHub'da yulduz qöyişni söragan kartoçka çiqaradi."
+    },
+    "notify": {
+      "title": "Yangilaniş çiqqanda xabar beriş",
+      "desc": "Oyna treyda yaşirilgan yoki oldinda bölmasa, yangi versiya haqida Windows bildirişnomasi çiqadi. Yangiliklarni köriş uçun uni bosing. Öçirilsa, xabar faqat oynada körsatiladi.",
+      "manual": "Avtomatik tekşiruv öçirilgan: yangi versiya haqida faqat «Yangilanişni tekşiriş» bosilganda xabar beriladi.",
+      "trayHidden": "Trey belgisi yaşirilgan: yangi versiya haqida oyna oçilganda xabar beriladi."
+    }
+  },
+  "about": {
+    "tagline": "Tezkor, zamonaviy va maʼlumotga boy Windows vazifalar dispetçeri. Argus dasturi asosida yaratilgan.",
+    "admin": "Administrator nomidan işlamoqda.",
+    "service": "Oddiy foydalanuvçi nomidan işlamoqda. Imtiyozli xizmat ulangan va administrator huquqi kerak bölgan amallarni bajaradi.",
+    "standard": "Oddiy foydalanuvçi nomidan işlamoqda. Ayrim tizim jarayonlari böyiça maʼlumot va amallar çeklangan.",
+    "whatsNew": "Yangiliklar",
+    "quit": "Vazifagirdan çiqiş",
+    "support": "Loyiha va yordam",
+    "links": {
+      "website": {
+        "title": "Vazifagir sayti",
+        "download": "Yuklab oliş",
+        "guide": "Foydalanuvçi qöllanmasi",
+        "changelog": "Özgarişlar tarixi"
+      },
+      "repository": {
+        "title": "Vazifagir manba kodi",
+        "issues": "Muammolar",
+        "discussions": "Muhokamalar",
+        "releases": "Relizlar"
+      }
+    },
+    "onboarding": {
+      "title": "Taniştiruv qöllanmasi",
+      "desc": "Asosiy sozlama va maslahatlarni qaytadan körib çiqiş.",
+      "open": "Qöllanmani oçiş"
+    },
+    "community": {
+      "title": "Fikr-mulohaza va hamjamiyat",
+      "groupTitle": "QQ guruhi (xitoyça)",
+      "desc": "Muammo haqida xabar beriş, taklif bildiriş yoki tajriba almaşiş uçun {group} QQ guruhiga qöşiling (xitoy tilida).",
+      "join": "QQ guruhiga qöşiliş",
+      "copy": "Guruh raqamini nusxalaş",
+      "number": "guruh raqami"
+    },
+    "channel": {
+      "title": "Telegram kanali",
+      "desc": "Reliz va loyiha yangiliklari uçun {channel} Telegram kanaliga qöşiling.",
+      "join": "Kanalga qöşiliş",
+      "copy": "Havolani nusxalaş",
+      "link": "kanal havolasi"
+    },
+    "license": {
+      "title": "Litsenziya",
+      "desc": "Vazifagir — Argus (© 2026 Argus contributors) dasturining özgartirilgan nusxasi. U GNU Affero General Public License 3-versiyasi yoki keyingi versiyalari (AGPL-3.0-or-later) asosida tarqatiladi, şu şartlar böyiça uni tarqatiş va özgartiriş mumkin. Dastur heç qanday kafolatsiz taqdim etiladi.",
+      "view": "Litsenziyani köriş"
+    },
+    "notices": {
+      "title": "Uçinçi tomon komponentlari",
+      "view": "Bildirişlarni köriş",
+      "dialog": "Uçinçi tomon bildirişlari"
+    },
+    "log": {
+      "title": "Jurnal",
+      "desc": "Diagnostika jurnali şu kompyuterda qoladi, unda buyruq qatorlari, parollar va fayl mazmuni yöq. Muammo haqida xabar berganda jurnalni ilova qiling; oçiq eʼlon qilişdan oldin yöllarda foydalanuvçi nomi yöqligini tekşiring.",
+      "open": "Jurnal papkasini oçiş"
+    },
+    "diagnostics": {
+      "title": "Diagnostika maʼlumoti",
+      "desc": "Joriy versiya, işlaş holati, qurilmalar va ekran sozlamalarini nusxalab, xato haqidagi xabarga qöyişingiz mumkin.",
+      "copy": "Diagnostika maʼlumotini nusxalaş",
+      "unknown": "Nomaʼlum",
+      "version": "Vazifagirning töliq versiyasi",
+      "windows": "Windows versiyasi",
+      "build": "Yiğma turi",
+      "installation": "Örnatiliş turi",
+      "installed": "Örnatilgan versiya",
+      "portable": "Portativ versiya",
+      "source": "Işlab çiquvçi yiğmasi",
+      "permission": "Joriy ruxsatlar",
+      "administrator": "Administrator",
+      "standard": "Oddiy foydalanuvçi",
+      "sampleTime": "Ölçov vaqti (UTC)",
+      "cpuCores": "CPU yadro / oqim",
+      "board": "Ona plata va BIOS",
+      "display": "Ekranning joriy aniqligi",
+      "window": "Oynaning işçi maydoni",
+      "systemScale": "Windows masştabi",
+      "fontSize": "Şrift ölçami",
+      "language": "Interfeys tili",
+      "refresh": "Oyna oçiqdagi yangilaniş oraliği",
+      "paused": "Ölçov töxtatib turilgan",
+      "sensorReadings": "Ölçovdagi sensorlar holati",
+      "row": "{name}: {value}"
+    },
+    "discord": {
+      "title": "Rasmiy Discord serveri",
+      "join": "Serverga qöşiliş",
+      "link": "Discord taklif havolasi"
+    }
+  },
+  "sensors": {
+    "title": "Yadro sensorlari",
+    "desc": "CPU harorati, har bir yadro çastotasi va kuçlanişi, quvvat çeklovlari va ona plata ventilyatorlari tezligini öqiydi (PawnIO drayveri kerak; öçirilganda drayver örnatilganiça qoladi).",
+    "off": "Öçiq; Windows sensorlari işlayveradi.",
+    "resume": "PawnIO'ni sozlaş yakunlanmagan. Boşqa dasturlarda ham sensor körsatkiçlari yöqolişi mumkin. Windows'ni qayta yuklagaç, yadro sensorlarini yana yoqing.",
+    "driver": "PawnIO sayti",
+    "repair": "Drayverni tuzatiş",
+    "preparing": "Drayver tayyorlanmoqda. Administrator sörovi çiqsa, tasdiqlang; birinçi örnatişda paket yuklab olinadi.",
+    "needService": "Avval imtiyozli xizmatni örnating, keyin buni yoqing.",
+    "driverUnavailable": "PawnIO drayveri mavjud emas yoki unga ruxsat yöq. Qayta tekşiriş, qayta örnatiş yoki işga tuşiriş uçun «Drayverni tuzatiş»ni bosing.",
+    "moduleRejected": "PawnIO sensor modulini rad etdi. Rasmiy drayverni tekşiriş yoki yangilaş uçun «Drayverni tuzatiş»ni bosing.",
+    "portableConfirm": {
+      "title": "Portativ versiyada yadro sensorlari yoqilsinmi?",
+      "body": "Yadro sensorlari yoqilganda, kerak bölsa, umumiy tizim drayveri PawnIO örnatiladi. Undan boşqa qurilma monitorlari ham foydalanişi mumkin, şuning uçun bu sozlamani öçiriş yoki portativ faylni öçiriş PawnIO'ni olib taşlamaydi; kerak bölmasa, uni Windows'ning «Sozlamalar → Ilovalar» bölimidan alohida olib taşlang.",
+      "confirm": "Davom etiş"
+    }
+  },
+  "administrator": {
+    "title": "Administrator nomidan işga tuşiriş",
+    "allow": "Administrator nomidan işga tuşişga ruxsat beriş",
+    "desc": "Bir marta ruxsat bersangiz, Vazifagir tizimga kirganda, yorliqlar va Task Manager tugmalari orqali administrator nomidan işga tuşadi.",
+    "authorized": "Ruxsat berilgan",
+    "off": "Öçiq",
+    "busy": "Bajarilmoqda",
+    "repair": "Ruxsatni tuzatiş",
+    "currentAdmin": "Joriy jarayon: administrator",
+    "currentStandard": "Joriy jarayon: oddiy huquq",
+    "restart": "Almaştirilgandan keyin Vazifagir qayta işga tuşadi, sozlamalar va tarix saqlanadi.",
+    "afterOnboarding": "Ruxsat bergaç, sozlaşni davom ettiring. Sozlaş tugagaç, Vazifagir tanlangan huquq bilan qayta işga tuşadi.",
+    "portableConfirm": {
+      "title": "Portativ versiyada administrator nomidan işga tuşiriş yoqilsinmi?",
+      "body": "Bunda Task Scheduler'da doimiy vazifa yaratiladi va Program Files\\Argus Privileged içida himoyalangan nusxa saqlanadi. Portativ versiya Windows'dagi olib taşlaş röyxatida yöq; bu faylni köçiriş yoki öçirişdan oldin buni öçiring yoki «Tizim komponentlarini tozalaş»dan foydalaning. Kundalik foydalaniş uçun örnatiladigan versiya tavsiya etiladi.",
+      "confirm": "Bari bir yoqiş"
+    }
+  },
+  "appearance": {
+    "scaleTitle": "Interfeys masştabi",
+    "scaleDesc": "Matn, belgi va tugmalar ölçami: 80% dan 150% gaça.",
+    "fontTitle": "Şrift ölçami",
+    "fontDesc": "Asosiy şrift ölçami: 11–20 px. Sarlavha va ikkilamçi matn mutanosib özgaradi.",
+    "familyTitle": "Interfeys şrifti",
+    "familyDesc": "Interfeysdagi barça matn uçun. Şriftda yöq belgilar tizim şriftida çiqadi.",
+    "monoTitle": "Teng kenglikdagi şrift",
+    "monoDesc": "Yöllar, buyruq qatorlari, tarmoq manzillari va portlar uçun.",
+    "fontDefault": "Standart ({name})",
+    "fontMissing": "{name} şrifti örnatilmagan. Standart şrift işlatilmoqda.",
+    "fontUnsuitable": "{name} şrifti interfeys matnini çiqara olmaydi. Standart şrift işlatilmoqda.",
+    "reset": "Qaytariş",
+    "saveFailed": "Interfeys sozlamalarini saqlab bölmadi. Sozlamalar papkasiga yoziş mumkinligini tekşiring."
+  },
+  "leaks": {
+    "title": "Resurs sizişi ogohlantirişlari",
+    "desc": "«Jarayonlar» sahifasida deskriptor yoki jarayon sizdirayotganga öxşagan dasturlarni belgilaydi.",
+    "restore": {
+      "one": "Eʼtiborsiz qoldirilgan {count} ta dasturni qaytariş",
+      "other": "Eʼtiborsiz qoldirilgan {count} ta dasturni qaytariş"
+    }
+  },
+  "ai": {
+    "title": "AI mijozlarga ruxsat beriş",
+    "desc": "Şu kompyuterdagi AI mijozlar jarayonlar, unumdorlik, tarix, xizmatlar va avtoyuklaniş bandlarini MCP orqali öqiy oladi. Ular jarayonlarni yakunlay olmaydi va sozlamalarni özgartira olmaydi.",
+    "scope": "Buyruq qatorlari, hisob nomlari, tarmoq ulanişlari va manzillar berilmaydi; yöllardagi foydalanuvçi papkalari muhit özgaruvçilari körinişida çiqadi.",
+    "guide": "Qöllanma",
+    "error": "Sozlamani saqlab bölmadi: {error}",
+    "state": {
+      "on": "Yoqiq",
+      "off": "Öçiq",
+      "failed": "Xato",
+      "checking": "Tekşirilmoqda"
+    },
+    "status": {
+      "title": "Kiriş holati",
+      "off": "Öçiq; AI mijozlar ulana olmaydi.",
+      "waiting": "AI mijoz ulanişi kutilmoqda.",
+      "last": "Oxirgi murojaat: {client}, {time}",
+      "unknownClient": "AI mijoz",
+      "failed": "Mahalliy kanalni yaratib bölmadi (xato {code}). Qayta uriniş uçun sozlamani öçirib, yana yoqing."
+    },
+    "client": {
+      "title": "Mijozni sozlaş",
+      "desc": "Bu buyruqni AI mijozning MCP sozlamalariga qöşing (stdio). Mijoz maʼlumot öqiyotganda Vazifagir işlab turişi kerak.",
+      "copyConfig": "Sozlamani nusxalaş",
+      "copyCommand": "Buyruqni nusxalaş",
+      "config": "MCP sozlamasi",
+      "command": "buyruq"
+    },
+    "prompt": {
+      "title": "AI mijozning özi sozlasin",
+      "desc": "Bu yöriqnomani nusxalab, buyruq bajara oladigan yoki faylni tahrirlay oladigan AI mijozga yuboring; mijoz Vazifagirni öz MCP sozlamasiga qöşadi.",
+      "copy": "Yöriqnomani nusxalaş",
+      "what": "yöriqnoma",
+      "text": "Vazifagirni mahalliy MCP server sifatida (nomi argus, transporti stdio, buyruği `{program}`, argumentlari `{args}`) şu AI mijozning MCP sozlamasiga qöş va özgariş kuçga kirişi uçun uni qanday qayta yuklaşni tuşuntir."
+    }
+  },
+  "fonts": {
+    "monoDesc": "Yöllar, buyruq qatorlari va tarmoq manzillari uçun şrift tanlang. Röyxatda faqat teng kenglikdagi şriftlar bor.",
+    "search": "Şrift qidiriş",
+    "loading": "Örnatilgan şriftlar öqilmoqda…",
+    "noMatch": "Mos şrift topilmadi",
+    "sampleTitle": "Jarayonlar va unumdorlik",
+    "sample": "Jarayonlar, unumdorlik va tarixni jonli kuzating, resurs oladigan dasturlarni toping: ö ğ ş ç ʼ.",
+    "lacksScript": "Bu şriftda interfeys tilining ayrim belgilari yöq. Ular tizim şriftida çiqadi.",
+    "proportionalDigits": "Bu şriftda raqamlar kengligi har xil, şuning uçun özgaruvçi körsatkiçlar yonga siljişi mumkin.",
+    "notMonospaced": "Bu şrift teng kenglikda emas, şuning uçun yöl va manzil belgilari ustun böyiça tekis turmaydi.",
+    "apply": "Qöllaş"
+  },
+  "unread": {
+    "title": "Sozlamalar faylini öqib bölmadi",
+    "notice": "Bu seans standart sozlamalar bilan işlaydi va özgarişlarni saqlamaydi; tarix, klaviatura birikmasi va yangilaniş tekşiruvi töxtatib turilgan. Sozlamalarni tiklaş uçun fayldan foydalanayotgan dasturni yopib, Vazifagirni qayta işga tuşiring."
+  },
+  "search": {
+    "placeholder": "Sozlamalarni qidiriş",
+    "noMatch": "Mos sozlama topilmadi"
+  },
+  "transfer": {
+    "title": "Sozlamalar fayli",
+    "desc": "Sozlamalar va interfeys tanlovlarini faylga eksport qilib, boşqa kompyuterda yoki qayta örnatgaç import qiling. Importdan keyin Vazifagir qayta işga tuşadi.",
+    "excluded": "Tarix va şu kompyuterga xos bandlar kirmaydi (tizimga kirganda işga tuşiş, ruxsatlar, AI kirişi, GPU, papkalar va oyna joylaşuvi).",
+    "export": "Eksport…",
+    "import": "Import…",
+    "filter": "Vazifagir sozlamalari",
+    "fileStem": "Vazifagir-sozlamalar",
+    "exported": "Sozlamalar fayli eksport qilindi.",
+    "confirm": {
+      "title": "Sozlamalarni import qiliş",
+      "body": "Bu joriy sozlamalar va interfeys tanlovlarini almaştiradi va Vazifagirni qayta işga tuşiradi.\n\nVazifagir {version} dan eksport qilingan, {time}",
+      "action": "Import va qayta işga tuşiriş"
+    },
+    "error": {
+      "export": "Sozlamalar faylini eksport qilib bölmadi: {error}",
+      "read": "Sozlamalar faylini öqib bölmadi: {error}",
+      "tooLarge": "Sozlamalar fayli 4 MiB dan katta, uni import qilib bölmaydi.",
+      "notConfig": "Tanlangan fayl Vazifagir sozlamalari fayli emas.",
+      "newerVersion": "Bu sozlamalar fayli Vazifagirning yangiroq versiyasidan eksport qilingan. Avval Vazifagirni yangilang.",
+      "corrupt": "Sozlamalar fayli buzilgan, uni import qilib bölmaydi.",
+      "apply": "Sozlamalarni import qilib bölmadi: {error}",
+      "restart": "Sozlamalar import qilindi, lekin Vazifagir qayta işga tuşa olmadi: {error}"
+    }
+  },
+  "confirmEnd": {
+    "title": "Jarayonni yakunlaşdan oldin tasdiq söraş"
+  },
+  "portable": {
+    "useInstaller": "Örnatuvçini oliş"
+  },
+  "portableCleanup": {
+    "title": "Portativ versiyani olib taşlaş",
+    "desc": "Dastur faylini öçirişdan oldin Task Manager'ni tiklaydi, imtiyozli xizmatni, rejalaştirilgan vazifa va avtoyuklaniş bandini bir qadamda olib taşlaydi.",
+    "activeSummary": "Hozir faol: {items}. Xizmat qolib ketmasligi va Task Manager tugmalari buzilmasligi uçun faylni öçirişdan oldin ularni tozalang.",
+    "cleanSummary": "Tizim darajasidagi faol komponent yöq. Vazifagirdan çiqib, dastur faylini bemalol öçiriş mumkin.",
+    "open": "Tizim komponentlarini tozalaş",
+    "dialogTitle": "Portativ versiyaning tizim komponentlarini tozalaş",
+    "dialogLead": "Faol tizim bandlari xavfsiz tartibda tiklanadi va olib taşlanadi (kerak bölsa, administrator ruxsati bir marta söraladi):",
+    "sharedScope": "Task Manager örnini bosiş va imtiyozli xizmat butun kompyuterga taalluqli, şuning uçun ularni boşqa hisob yoki örnatilgan Vazifagir yoqqan bölsa ham olib taşlanadi. Administrator nomidan işga tuşiriş va tizimga kirganda işga tuşiş faqat şu hisob uçun tozalanadi.",
+    "statusWillRestore": "Windows Task Manager tiklanadi",
+    "statusWillUninstall": "Xizmat töxtatiladi, u va himoyalangan fayllar olib taşlanadi",
+    "statusWillRemove": "Olib taşlanadi",
+    "statusDeletePending": "Windows olib taşlaşni yakunlaşi kutilmoqda",
+    "statusNotEnabled": "Yoqilmagan",
+    "statusChecking": "Tekşirilmoqda…",
+    "statusUnknown": "Tekşirib bölmadi",
+    "pawnioNote": "Umumiy PawnIO drayveri bu yerda olib taşlanmaydi; undan boşqa dastur foydalanmasa, uni Windows'ning «Sozlamalar → Ilovalar» bölimidan alohida olib taşlang.",
+    "openApps": "Ilovalar sozlamasini oçiş",
+    "deleteData": "Sozlamalar, tarix va diagnostika jurnallari ham öçirilsin",
+    "deleteDataHint": "Şu hisobning sozlama va tarix papkalarini butunlay öçiradi.",
+    "run": "Tozalaş",
+    "running": "Tizim komponentlari tozalanmoqda; administrator sörovi çiqsa, tasdiqlang…",
+    "doneTitle": "Tizim komponentlari tozalandi",
+    "doneBody": "Endi Vazifagirdan çiqib, portativ dastur faylini öçirişingiz mumkin.",
+    "doneDeletePending": "Imtiyozli xizmat olib taşlaşga belgilandi; uni körsatib turgan dasturlar yopilgaç yoki Windows qayta yuklangaç, tozalaş yakunlanadi. Endi çiqib, portativ dastur faylini öçirişingiz mumkin.",
+    "doneCopyLocked": "Xizmat, rejalaştirilgan vazifa va Task Manager almaştirişi olib taşlandi; hozir işlayotgan himoyalangan nusxa Windows keyingi safar yuklanganda öçiriladi. Endi çiqib, portativ dastur faylini öçirişingiz mumkin.",
+    "doneDataLeft": "Quyidagi maʼlumot papkalaridagi ayrim fayllar hali band, ularni Vazifagirdan çiqqaç öçiriş mumkin: {paths}",
+    "nothingToClean": "Tozalanadigan tizim komponenti yöq. Çiqib, dastur faylini bemalol öçiriş mumkin.",
+    "uncertain": "Ayrim tizim komponentlarini tekşirib bölmadi. Faylni öçirişdan oldin tozalaşni işga tuşiring; u komponentlarni qayta tekşiradi va hali faollarini olib taşlaydi.",
+    "revealAndQuit": "Faylni körsatib çiqiş",
+    "quitOnly": "Vazifagirdan çiqiş",
+    "failed": "Tozalab bölmadi: {error}"
+  },
+  "nameMarks": {
+    "title": "Nom yonidagi belgilar",
+    "desc": "«Jarayonlar» va «Tarix» sahifalarida dastur nomidan keyin uning holati va turini belgilaydi.",
+    "hung": "Javob bermayotgan dasturlar",
+    "hungDesc": "Jarayon oynasi javob bermay qolganda. Töxtatib turilgan jarayonlar kirmaydi.",
+    "x86": "32 bitli dasturlar",
+    "elevated": "Administrator nomidan işlayotganlar",
+    "elevatedDesc": "Faqat foydalanuvçi seansidagi, tizimga oid bölmagan jarayonlar.",
+    "signature": "Raqamli imzo",
+    "signatureDesc": "Imzosi yöq yoki imzosi yaroqsiz dasturlarni belgilaydi. Öçirilsa, imzo faqat «Raqamli imzo» ustuni körsatilganda yoki tafsilotlar oçiq bölganda tekşiriladi.",
+    "summary": "{total} tadan {on} tasi yoqiq"
+  },
+  "hardwareSupport": {
+    "title": "Qurilmalar mosligi",
+    "none": "Mos kelmaydigan qurilma topilmadi.",
+    "found": "Hali qöllab-quvvatlanmaydi: {items}",
+    "idle": "Mos kelmaydigan protsessor, ona plata va xotira yadro sensorlari ulangandan keyin aniqlanadi.",
+    "disks": "Disklar tafsilotlar sahifasi oçilganda tekşiriladi.",
+    "view": "Köriş",
+    "submit": "Qurilma maʼlumotini yuboriş",
+    "table": "Bu protsessorning kengaytirilgan sensorlari hali qöllab-quvvatlanmaydi ({version}). Quvvat çeklovlari, taʼminot liniyalari va xotira çastotalari yöq; boşqa körsatkiçlarga taʼsir qilmaydi.",
+    "tableModel": "Kengaytirilgan sensorlar ({version}) faqat boşqa protsessor modellarida tekşirilgan; bu model hali qöllab-quvvatlanmaydi. Quvvat çeklovlari, taʼminot liniyalari va xotira çastotalari yöq; boşqa körsatkiçlarga taʼsir qilmaydi.",
+    "vendor": "Bu işlab çiqaruvçining protsessorlari hali qöllab-quvvatlanmaydi. Harorat va kuçlaniş kabi körsatkiçlar mavjud emas.",
+    "module": "Hygon protsessorlarida harorat va kuçlaniş kabi körsatkiçlar mavjud emas: buning uçun kerakli PawnIO drayver moduli hozir faqat AMD protsessorlarini qöllab-quvvatlaydi.",
+    "family": "Bu protsessor oilasi hali qöllab-quvvatlanmaydi. Harorat va kuçlaniş kabi körsatkiçlar mavjud emas.",
+    "sockets": "Bir neçta protsessorli tizimlar hali qöllab-quvvatlanmaydi. Harorat va kuçlaniş kabi körsatkiçlar mavjud emas.",
+    "boardChip": "Bu ona platadagi sensor çipi hali qöllab-quvvatlanmaydi ({id}). Ona plata ventilyatorlari tezligi yöq; boşqa körsatkiçlarga taʼsir qilmaydi.",
+    "memory": "Bu platformaning xotira kontrolleri hali qöllab-quvvatlanmaydi ({kind}). Xotira taymingi yöq; boşqa körsatkiçlarga taʼsir qilmaydi.",
+    "disk": "Bu SSD modeli hali qöllab-quvvatlanmaydi ({model}). Qolgan xizmat muddati, jami öqilgan va yozilgan maʼlumot kabi raqamlar yöq; SMART atributlari bari bir körsatiladi.",
+    "usbBridge": "Bu USB diskning köprik çipi hali qöllab-quvvatlanmaydi ({id}). Disk holati maʼlumotini öqib bölmaydi.",
+    "intro": "Bu — hisobotning töliq matni. Unda seriya raqamlari, hisob nomlari yoki yöllar yöq. Vazifagir heç narsa yubormaydi: hisobotni nusxalab, GitHub formasiga özingiz qöying.",
+    "load": "Yuqori yuklama ostida yana ölçang: hisobotda ikkala töplam ham saqlanadi, böş va yuklangan holatdagi qiymatlarni tekşiriş osonroq böladi.",
+    "sampling": "Ölçanmoqda…",
+    "resample": "Qayta ölçaş",
+    "copy": "Hisobotni nusxalaş",
+    "open": "GitHub formasini oçiş",
+    "report": "Qurilmalar mosligi hisoboti",
+    "updateService": "Imtiyozli xizmat versiyasi Vazifagir versiyasiga teng emas. Avval xizmatni «Sozlamalar → Ruxsatlar»da yangilang.",
+    "updateArgus": "Yangiroq versiya bor va u bu qurilmani qöllab-quvvatlaşi mumkin. Avval Vazifagirni yangilang.",
+    "sampleMissing": "Hisobotda sensorlarning xom maʼlumoti yöq. Bari bir yuboriş mumkin.",
+    "sampleBusy": "Ölçovlar orasida 10 soniya kuting, keyin qayta urinib köring.",
+    "clear": "Ölçovlarni tozalaş",
+    "kept": "Bu hisobotdagi xom ölçovlar: {groups}. Har ölçovdagi kadrlar: {frames}.",
+    "retryFailed": "Ölçab bölmadi. Hisobotda avvalgi xom maʼlumot saqlangan.",
+    "recopy": "Hisobot özgardi. Uni körib çiqib, qayta nusxalang."
+  },
+  "plugins": {
+    "title": "Til plaginlari",
+    "desc": "Uçinçi tomonlar tayyorlagan, Vazifagir tekşirmagan interfeys tarjimalari. Plagin faqat interfeys matnini almaştiradi va heç narsani işga tuşira olmaydi. Ruxsat beriş yoki öçiriş kabi muhim oynalar doim Vazifagirning öz matnini körsatadi.",
+    "add": "Qöşiş…",
+    "template": "Şablonni eksport qiliş…",
+    "follow": "Jonli köriş…",
+    "use": "Işlatiş",
+    "stop": "Işlatişni töxtatiş",
+    "inUse": "Işlatilmoqda",
+    "export": "Nusxasini eksport qiliş…",
+    "copyReport": "Tekşiruv natijasini nusxalaş",
+    "choice": "{name} (til plagini)",
+    "details": "Muallif: {authors} · Versiya {version} · Til {tag} · {percent}% tarjima qilingan",
+    "refused": "Tekşiruvdan ötmagan va körsatilmaydigan tarjimalar: {texts}",
+    "stale": "Inglizça matn özgargani uçun körib çiqiladigan tarjimalar: {texts}",
+    "unreadable": "Yaroqsiz plagin",
+    "interrupted": "Til plagini bilan oxirgi işga tuşiş yakunlanmadi, şuning uçun bu safar u ötkazib yuborildi. Uni qayta işlatiş yoki öçiriş mumkin.",
+    "unusable": "Tanlangan til plaginini işlatib bölmadi, şuning uçun tayyor til körsatilgan. {error}",
+    "followTitle": "Plagin fayli jonli körilmoqda",
+    "following": "Fayl saqlanganda interfeys yangilanadi. Vazifagirdan çiqilgaç, fayl boşqa işlatilmaydi.",
+    "unfollow": "Köruvni töxtatiş",
+    "filter": "Vazifagir til plagini",
+    "askTitle": "«{name}» işlatilsinmi?",
+    "askBody": "Bu plaginni uçinçi tomon yozgan, Vazifagir uni tekşirmagan, şuning uçun tarjimada xato bölişi mumkin. Plagin faqat interfeys matnini almaştiradi va heç narsani işga tuşira olmaydi.",
+    "keepTitle": "Şu til qoldirilsinmi?",
+    "keepBody": "Qoldirmasangiz, {seconds} soniyadan keyin avvalgi til qaytadi.",
+    "keep": "Qoldiriş",
+    "removeTitle": "«{name}» öçirilsinmi?",
+    "removeBody": "Plagin Vazifagirdan öçiriladi. Asl faylingizga tegilmaydi.",
+    "templateName": "Faylni til tegi böyiça nomlang, masalan, nl-NL.argusplugin.",
+    "exported": "Plagin fayli eksport qilindi.",
+    "reportCopied": "Tekşiruv natijasi nusxalandi.",
+    "error": {
+      "tooLarge": "Fayl hajmi 1 MB dan katta.",
+      "encoding": "Fayl BOM'siz UTF-8 kodirovkasida emas.",
+      "malformed": "Fayl yaroqli JSON emas. Xato {line}-qator, {column}-ustunda.",
+      "newer": "Bu plagin uçun Vazifagirning yangiroq versiyasi kerak.",
+      "kind": "Bu fayl til plagini emas.",
+      "field": "Plagin maʼlumotida «{field}» yöq yoki yaroqsiz.",
+      "tooMany": "Tarjimalar soni juda köp.",
+      "duplicate": "Bitta tarjima bir neçta marta uçraydi.",
+      "missing": "Plagin topilmadi.",
+      "full": "Köpi bilan {most} ta plagin qöşiş mumkin. Avval işlatmaydiganingizni öçiring.",
+      "linked": "Plagin papkasi yoki fayli havola ekan. Xavfsizlik uçun u işlatilmadi."
+    },
+    "templateHint": "Tarjimonlar uçun: töldiriladigan plagin faylini eksport qiling.",
+    "followHint": "Tarjimonlar uçun: tahrirlayotgan plagin faylini tanlang. Saqlaşingiz bilan interfeys yangilanadi."
+  },
+  "typeGroups": {
+    "title": "Jarayonlarni turi böyiça guruhlaş",
+    "desc": "«Ilovalar» va «Röyxat» körinişlarida jarayonlarni ilovalar, fon va Windows jarayonlariga ajratadi. Avtomatik rejim faqat nom böyiça saralanganda guruhlaydi.",
+    "auto": "Avtomatik",
+    "on": "Doim guruhlaş",
+    "off": "Heç qaçon guruhlamaslik"
+  }
+}

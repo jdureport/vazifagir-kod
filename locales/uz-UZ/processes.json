@@ -1,0 +1,717 @@
+{
+  "treemap": {
+    "unattributed": "Taqsimlanmagan (yadro / keş / umumiy)",
+    "idle": "Böş",
+    "mode": {
+      "cpu": "CPU",
+      "memory": "Xotira",
+      "sideBySide": "Yonma-yon",
+      "stacked": "Ustma-ust"
+    },
+    "other": "Boşqa",
+    "filtered": "Mos kelmadi"
+  },
+  "visibility": {
+    "toggle": "Tizim jarayonlarini yaşiriş",
+    "show": "Tizim jarayonlarini körsatiş",
+    "processHint": "Windows komponentlari va qöşimça yaşiriş röyxatidagi jarayonlarni yaşiradi, doim körsatiladiganlar qoladi. Faqat körinadigan röyxat özgaradi.",
+    "networkHint": "Tizim jarayonlariga tegişli va egasi yöq (PID 0) ulanişlarni yaşiradi. Faqat körinadigan röyxat özgaradi.",
+    "edit": "Yaşiriş qoidalarini tahrirlaş",
+    "description": "«Jarayonlar» va «Ulanişlar» uçun qoidalar umumiy. Körsatiş-yaşiriş tugmasi har sahifada alohida.",
+    "keep": "Doim körsatiş",
+    "keepHint": "Tizim jarayonlari filtri va qöşimça yaşiriş röyxatidan ustun turadi.",
+    "hide": "Bularni ham yaşiriş",
+    "hideHint": "Faqat «Tizim jarayonlarini yaşiriş» yoqilganda qöllanadi.",
+    "namesHint": "Fayl nomlarini vergul yoki nuqtali vergul bilan ajratib yozing, har röyxatga köpi bilan 128 ta. Katta-kiçik harf farqi yöq.",
+    "invalid": "Yöl va örinbosar belgilarsiz töğri fayl nomlarini kiriting, har röyxatga köpi bilan 128 ta.",
+    "reset": "Standart qoidalarga qaytariş",
+    "empty": "Joriy filtrlarga mos band yöq.",
+    "clear": "Hammasini körsatib, filtrlarni tozalaş"
+  },
+  "identityPending": "Jarayon tasdiqlanmoqda. Birozdan keyin qayta urinib köring.",
+  "countersPending": "Bu jarayon uçun resurs maʼlumoti yiğilmoqda.",
+  "refreshPending": "Jarayon maʼlumoti yangilanmoqda. Oxirgi muvaffaqiyatli ölçov körsatilgan.",
+  "diskUnavailable": {
+    "pending": "Yangi jarayonning disk körsatkiçlari odatda keyingi yangilanişdan keyin çiqadi.",
+    "enable": "Jarayonlar böyiça disk körsatkiçlari uçun Sozlamalarda imtiyozli xizmatni yoqing.",
+    "update": "Imtiyozli xizmat mos emas. Disk körsatkiçlari uçun uni Sozlamalarda yangilang.",
+    "start": "Imtiyozli xizmat töxtagan. Disk körsatkiçlari uçun uni Sozlamalarda işga tuşiring.",
+    "service": "Disk maʼlumotini öqib bölmadi. Sozlamalarda imtiyozli xizmatni tekşiring.",
+    "unavailable": "Bu jarayon uçun disk körsatkiçlari mavjud emas.",
+    "requests": "Imtiyozli xizmat eskirgan va disk öqiş-yozişlarini bera olmaydi. Köriş uçun uni Sozlamalarda yangilang."
+  },
+  "serviceHost": "Xizmatlar xosti: {names}",
+  "webView": {
+    "host": "WebView2: {name}",
+    "role": {
+      "browser": "Brauzer jarayoni",
+      "renderer": "Render jarayoni",
+      "gpu": "GPU jarayoni",
+      "network": "Tarmoq xizmati",
+      "storage": "Saqlaş xizmati",
+      "audio": "Audio xizmati",
+      "utility": "Yordamçi jarayon",
+      "crashpad": "Nosozliklarni qayta işlovçi"
+    }
+  },
+  "total": {
+    "one": "{count} ta jarayon",
+    "other": "{count} ta jarayon"
+  },
+  "totalHidden": {
+    "one": "{total} ({count} tasi yaşirin)",
+    "other": "{total} ({count} tasi yaşirin)"
+  },
+  "filtered": "Röyxat qidiruv böyiça saralangan",
+  "orderHeld": "Saralaş töxtatib turilgan, körsatkiçlar yangilanmoqda. Davom ettiriş uçun siçqonçani çetga oling yoki menyu yoxud oynani yoping.",
+  "groupIn": "{user} · {group}",
+  "groupPlace": "{index} / {total}",
+  "column": {
+    "name": {
+      "label": "Nomi",
+      "title": "Ilova nomi yoki fayl tavsifi; ikkilamçi matnda fayl nomi körsatiladi."
+    },
+    "pid": {
+      "label": "PID",
+      "title": "Jarayon identifikatori"
+    },
+    "cpu": {
+      "label": "CPU",
+      "title": "Protsessorning umumiy quvvatidagi uluşi"
+    },
+    "mem": {
+      "label": "Xotira",
+      "title": "Şaxsiy işçi töplam: faqat şu jarayon işlatayotgan jismoniy xotira"
+    },
+    "diskRead": {
+      "label": "Diskdan öqiş",
+      "title": "Diskdan soniyasiga öqilgan baytlar; tarmoq va boşqa qurilmalar I/O'si kirmaydi"
+    },
+    "diskWrite": {
+      "label": "Diskka yoziş",
+      "title": "Diskka soniyasiga yozilgan baytlar; tarmoq va boşqa qurilmalar I/O'si kirmaydi"
+    },
+    "io": {
+      "label": "I/O",
+      "title": "Barça öqiş, yoziş va boşqa I/O, jumladan, fayllar, tarmoq va qurilmalar"
+    },
+    "gpu": {
+      "label": "GPU",
+      "title": "Jarayon eng band GPU dvigatelidan foydalangan vaqt uluşi"
+    },
+    "net": {
+      "label": "Tarmoq",
+      "title": "Soniyasiga yuborilgan va qabul qilingan baytlar, loopback'siz"
+    },
+    "threads": {
+      "label": "Oqimlar",
+      "title": "Oqimlar soni"
+    },
+    "handles": {
+      "label": "Deskriptorlar",
+      "title": "Deskriptorlar soni"
+    },
+    "imageName": {
+      "label": "Fayl nomi",
+      "title": "Dastur faylining nomi."
+    },
+    "ppid": {
+      "label": "Ota PID",
+      "title": "Yaratilganda qayd etilgan ota jarayon identifikatori."
+    },
+    "path": {
+      "label": "Fayl yöli",
+      "title": "Dastur faylining töliq yöli."
+    },
+    "description": {
+      "label": "Tavsif",
+      "title": "Dastur fayli tavsifi yoki paketli ilova nomi."
+    },
+    "company": {
+      "label": "Kompaniya",
+      "title": "Dastur faylining versiya maʼlumotidagi kompaniya nomi."
+    },
+    "version": {
+      "label": "Fayl versiyasi",
+      "title": "Dastur faylining versiya maʼlumotidagi fayl versiyasi."
+    },
+    "architecture": {
+      "label": "Arxitektura",
+      "title": "Jarayon qaysi protsessor arxitekturasida işlayotgani."
+    },
+    "elevated": {
+      "label": "Administrator huquqi",
+      "title": "Jarayon administrator huquqi bilan işlayaptimi."
+    },
+    "commandLine": {
+      "label": "Buyruq qatori",
+      "title": "Jarayon işga tuşirilgan töliq buyruq qatori, argumentlari bilan."
+    },
+    "sessionId": {
+      "label": "Seans ID",
+      "title": "Jarayon tegişli bölgan Windows seansi."
+    },
+    "createTime": {
+      "label": "Işga tuşgan vaqti",
+      "title": "Jarayon yaratilgan vaqt, mahalliy vaqt mintaqasida."
+    },
+    "suspended": {
+      "label": "Töxtatib turilgan",
+      "title": "Jarayonning barça oqimlari töxtatib turilgan holatda kutmoqda."
+    },
+    "efficiency": {
+      "label": "Tejamkor rejim",
+      "title": "Jarayonning EcoQoS quvvat tejaş holati."
+    },
+    "power": {
+      "label": "Quvvat sarfi",
+      "title": "CPU, GPU va disk faolligi asosida baholangan joriy quvvat sarfi."
+    },
+    "powerTrend": {
+      "label": "Quvvat sarfi trendi",
+      "title": "Taxminan oxirgi ikki daqiqadagi örtaça quvvat sarfi bahosi."
+    },
+    "cpuTime": {
+      "label": "CPU vaqti",
+      "title": "Foydalanuvçi va yadro rejimida sarflangan jami CPU vaqti."
+    },
+    "cpuUserTime": {
+      "label": "Foydalanuvçi rejimi CPU vaqti",
+      "title": "Foydalanuvçi rejimida sarflangan jami CPU vaqti."
+    },
+    "cpuKernelTime": {
+      "label": "Yadro rejimi CPU vaqti",
+      "title": "Yadro rejimida sarflangan jami CPU vaqti."
+    },
+    "basePriority": {
+      "label": "Bazaviy ustuvorlik",
+      "title": "Odatda ustuvorlik sinfi körsatiladi. Sinflar orasidagi qiymatlar raqam bilan çiqadi."
+    },
+    "workingSet": {
+      "label": "Işçi töplam",
+      "title": "Jismoniy xotirada turgan hajm, umumiy sahifalar bilan."
+    },
+    "peakWorkingSet": {
+      "label": "Eng yuqori işçi töplam",
+      "title": "Jarayon işga tuşgandan beri işçi töplamning eng yuqori qiymati."
+    },
+    "commit": {
+      "label": "Band qilingan hajm",
+      "title": "Jarayonning şaxsiy band qilingan xotirasi."
+    },
+    "virtualSize": {
+      "label": "Virtual manzil maydoni",
+      "title": "Bitta jarayonning zaxiralangan va band qilingan manzil oraliqlari. Şaxsiy band xotira «Band qilingan hajm»da körsatiladi."
+    },
+    "pageFaults": {
+      "label": "Sahifa xatolari",
+      "title": "Jami sahifa xatolari, yumşoq va qattiq xatolar bilan."
+    },
+    "memoryPriority": {
+      "label": "Xotira ustuvorligi",
+      "title": "Xotira yetişmaganda Windows jarayon sahifalarini qança tez qaytarib olişi; ustuvorligi pasti birinçi ketadi."
+    },
+    "ioRead": {
+      "label": "I/O öqiş",
+      "title": "I/O orqali soniyasiga öqilgan baytlar, jumladan, fayllar, tarmoq va qurilmalar."
+    },
+    "ioWrite": {
+      "label": "I/O yoziş",
+      "title": "I/O orqali soniyasiga yozilgan baytlar, jumladan, fayllar, tarmoq va qurilmalar."
+    },
+    "ioOther": {
+      "label": "Boşqa I/O",
+      "title": "Boşqa I/O amallari orqali soniyasiga uzatilgan baytlar."
+    },
+    "ioReadTotal": {
+      "label": "Jami I/O öqilgan",
+      "title": "Jarayon işlagan davrda I/O orqali öqilgan jami baytlar."
+    },
+    "ioWriteTotal": {
+      "label": "Jami I/O yozilgan",
+      "title": "Jarayon işlagan davrda I/O orqali yozilgan jami baytlar."
+    },
+    "ioOtherTotal": {
+      "label": "Jami boşqa I/O",
+      "title": "Jarayon işlagan davrda boşqa I/O orqali uzatilgan jami baytlar."
+    },
+    "ioPriority": {
+      "label": "I/O ustuvorligi",
+      "title": "Jarayonning disk va boşqa I/O sörovlari uçun ustuvorlik darajasi."
+    },
+    "netReceived": {
+      "label": "Tarmoqdan qabul",
+      "title": "Jarayon soniyasiga qabul qilgan tarmoq trafigi, loopback'siz."
+    },
+    "netSent": {
+      "label": "Tarmoqqa yuboriş",
+      "title": "Jarayon soniyasiga yuborgan tarmoq trafigi, loopback'siz."
+    },
+    "gpuEngine": {
+      "label": "GPU dvigateli",
+      "title": "Jarayonning eng band GPU dvigateli."
+    },
+    "gpuDedicated": {
+      "label": "Maxsus GPU xotirasi",
+      "title": "Jarayonning hozir band qilib turgan maxsus GPU xotirasi."
+    },
+    "gpuShared": {
+      "label": "Umumiy GPU xotirasi",
+      "title": "Jarayonning hozir band qilib turgan umumiy GPU xotirasi."
+    },
+    "peakThreads": {
+      "label": "Eng köp oqimlar",
+      "title": "Jarayon işga tuşgandan beri bir vaqtda işlagan eng köp oqimlar soni."
+    },
+    "children": {
+      "label": "Bola jarayonlar",
+      "title": "Bu jarayon işga tuşirgan va hozir işlayotgan jarayonlar."
+    },
+    "runtime": {
+      "label": "Işlagan vaqti",
+      "title": "Jarayon işga tuşgandan beri ötgan vaqt."
+    },
+    "cpuKernel": {
+      "label": "CPU (yadro)",
+      "title": "CPU yuklamasining yadro rejimidagi qismi."
+    },
+    "cpuUser": {
+      "label": "CPU (foydalanuvçi)",
+      "title": "CPU yuklamasining foydalanuvçi rejimidagi qismi."
+    },
+    "contextSwitchRate": {
+      "label": "Kontekst almaşişlari/s",
+      "title": "Jarayon oqimlarining bir soniyadagi kontekst almaşişlari."
+    },
+    "contextSwitches": {
+      "label": "Kontekst almaşişlari",
+      "title": "Jarayonning joriy oqimlari töplagan kontekst almaşişlari."
+    },
+    "sharedWs": {
+      "label": "Umumiy işçi töplam",
+      "title": "Işçi töplamning boşqa jarayonlar bilan baham köriş mumkin bölgan qismi."
+    },
+    "peakCommit": {
+      "label": "Eng yuqori band hajm",
+      "title": "Jarayon işga tuşgandan beri şaxsiy band qilingan xotiraning eng yuqori qiymati."
+    },
+    "peakVirtualSize": {
+      "label": "Eng yuqori virtual manzil maydoni",
+      "title": "Işga tuşgandan beri zaxiralangan va band qilingan manzil maydonining eng yuqori qiymati."
+    },
+    "pagedPool": {
+      "label": "Sahifalanuvçi hovuz",
+      "title": "Jarayon hisobidagi yadroning sahifalanuvçi hovuzi."
+    },
+    "nonPagedPool": {
+      "label": "Sahifalanmas hovuz",
+      "title": "Jarayon hisobidagi yadroning sahifalanmas hovuzi (doim jismoniy xotirada turadi)."
+    },
+    "pageFaultRate": {
+      "label": "Sahifa xatolari/s",
+      "title": "Bir soniyadagi sahifa xatolari (yumşoq va qattiq)."
+    },
+    "hardFaults": {
+      "label": "Qattiq xatolar",
+      "title": "Diskdan öqib hal qilingan jami qattiq sahifa xatolari."
+    },
+    "hardFaultRate": {
+      "label": "Qattiq xatolar/s",
+      "title": "Bir soniyadagi qattiq sahifa xatolari; doim yuqori bölsa, odatda jismoniy xotira yetişmayotganini bildiradi."
+    },
+    "diskReadOps": {
+      "label": "Diskdan öqiş amallari/s",
+      "title": "Diskdan soniyasiga öqiş sörovlari; tarmoq va boşqa qurilmalar I/O'si kirmaydi."
+    },
+    "diskWriteOps": {
+      "label": "Diskka yoziş amallari/s",
+      "title": "Diskka soniyasiga yoziş sörovlari; tarmoq va boşqa qurilmalar I/O'si kirmaydi."
+    },
+    "diskReadTotal": {
+      "label": "Diskdan jami öqilgan",
+      "title": "Jarayon işlagan davrda diskdan öqilgan jami baytlar."
+    },
+    "diskWriteTotal": {
+      "label": "Diskka jami yozilgan",
+      "title": "Jarayon işlagan davrda diskka yozilgan jami baytlar."
+    },
+    "diskReadOpsTotal": {
+      "label": "Jami diskdan öqiş amallari",
+      "title": "Jarayon işlagan davrdagi jami diskdan öqiş sörovlari."
+    },
+    "diskWriteOpsTotal": {
+      "label": "Jami diskka yoziş amallari",
+      "title": "Jarayon işlagan davrdagi jami diskka yoziş sörovlari."
+    },
+    "ioReadOps": {
+      "label": "I/O öqiş amallari/s",
+      "title": "Soniyasiga I/O öqiş amallari, jumladan, fayllar, tarmoq va qurilmalar."
+    },
+    "ioWriteOps": {
+      "label": "I/O yoziş amallari/s",
+      "title": "Soniyasiga I/O yoziş amallari, jumladan, fayllar, tarmoq va qurilmalar."
+    },
+    "ioOtherOps": {
+      "label": "Boşqa I/O amallari/s",
+      "title": "Öqiş va yozişdan boşqa I/O amallari, soniyasiga; masalan, qurilmani boşqariş sörovlari."
+    },
+    "ioReadOpsTotal": {
+      "label": "Jami I/O öqiş amallari",
+      "title": "Jarayon işlagan davrdagi jami I/O öqiş amallari."
+    },
+    "ioWriteOpsTotal": {
+      "label": "Jami I/O yoziş amallari",
+      "title": "Jarayon işlagan davrdagi jami I/O yoziş amallari."
+    },
+    "ioOtherOpsTotal": {
+      "label": "Jami boşqa I/O amallari",
+      "title": "Jarayon işlagan davrdagi jami boşqa I/O amallari."
+    },
+    "type": {
+      "label": "Turi",
+      "title": "Task Manager tasnifi: ilova, fon jarayoni yoki Windows jarayoni."
+    },
+    "signature": {
+      "label": "Raqamli imzo",
+      "title": "Dastur faylini kim imzolagani yoki imzo yöqligi yoxud tekşiruvdan ötmagani."
+    },
+    "netLoopback": {
+      "label": "Loopback",
+      "title": "Şu kompyuterdagi dasturlar bilan soniyasiga almaşilgan baytlar. Bu trafik tarmoq adapteridan ötmaydi va «Tarmoq» ustuniga kirmaydi."
+    },
+    "cores": {
+      "label": "CPU yadrolari",
+      "title": "CPU Sets yoki CPU bağlanişi çeklovi böyiça jarayon foydalana oladigan yadrolar; çeklov bölmasa, barça yadrolar."
+    }
+  },
+  "noMatch": "«{query}» böyiça jarayon topilmadi",
+  "efficiencyCount": {
+    "one": "{count} ta jarayon tejamkor rejimda",
+    "other": "{count} ta jarayon tejamkor rejimda"
+  },
+  "suspended": "Töxtatib turilgan",
+  "netRates": "Yuboriş {sent}, qabul {received}",
+  "netLoopbackRates": "Loopback: yuboriş {sent}, qabul {received}",
+  "netLoopbackUnavailable": "Imtiyozli xizmat eskirgan va loopback trafigini ajrata olmaydi, şuning uçun u «Tarmoq» ustuniga qöşilgan. Alohida köriş uçun xizmatni Sozlamalarda yangilang.",
+  "section": {
+    "apps": "Ilovalar",
+    "background": "Fon jarayonlari",
+    "windows": "Windows jarayonlari"
+  },
+  "user": {
+    "system": "Tizim",
+    "disconnected": "Uzilgan",
+    "manage": "Foydalanuvçi hisoblarini boşqariş",
+    "manageFailed": "Boşqaruv panelidagi foydalanuvçi hisoblarini oçib bölmadi.",
+    "signOut": {
+      "action": "Tizimdan çiqariş",
+      "title": "{name} tizimdan çiqarilsinmi?",
+      "body": "Bu foydalanuvçining işlayotgan barça dasturlari yopiladi. Saqlanmagan maʼlumotlar yöqolişi mumkin.",
+      "bodyCurrent": "Joriy hisobdagi barça dasturlar, jumladan, Vazifagir ham yopiladi. Saqlanmagan maʼlumotlar yöqolişi mumkin.",
+      "needsAdmin": "Administrator huquqi kerak",
+      "done": "{name} tizimdan çiqarildi",
+      "denied": "{name} foydalanuvçisini tizimdan çiqarib bölmadi: ruxsat yöq. Vazifagirni administrator nomidan işga tuşirib, qayta urinib köring.",
+      "gone": "{name} endi tizimda emas.",
+      "failed": "{name} foydalanuvçisini tizimdan çiqarib bölmadi: {error}"
+    }
+  },
+  "sectionSearching": "Qidiruv paytida barça mos natijalar körinadi; guruhlarni yiğiş uçun qidiruvni tozalang",
+  "servicesSummary": "{names} va boşqalar ({count} ta xizmat)",
+  "pidExited": "PID {pid} allaqaçon yakunlangan.",
+  "priority": {
+    "realtime": "Real vaqt",
+    "high": "Yuqori",
+    "aboveNormal": "Oddiydan yuqori",
+    "normal": "Oddiy",
+    "belowNormal": "Oddiydan past",
+    "idle": "Past"
+  },
+  "ioPriority": {
+    "veryLow": "Juda past",
+    "low": "Past",
+    "normal": "Oddiy",
+    "high": "Yuqori",
+    "critical": "Kritik"
+  },
+  "memoryPriority": {
+    "veryLow": "Juda past",
+    "low": "Past",
+    "medium": "Örta",
+    "belowNormal": "Oddiydan past",
+    "normal": "Oddiy"
+  },
+  "power": {
+    "veryLow": "Juda past",
+    "low": "Past",
+    "moderate": "Örtaça",
+    "high": "Yuqori",
+    "veryHigh": "Juda yuqori"
+  },
+  "menu": {
+    "endAll": {
+      "one": "Barça {count} ta jarayonni yakunlaş",
+      "other": "Barça {count} ta jarayonni yakunlaş"
+    },
+    "setPriority": "Ustuvorlikni belgilaş",
+    "priorityAndCores": "Ustuvorlik va yadrolar",
+    "ioPriority": "I/O ustuvorligi",
+    "memoryPriority": "Xotira ustuvorligi",
+    "cores": "CPU yadrolari",
+    "suspend": "Jarayonni töxtatib turiş",
+    "resume": "Jarayonni davom ettiriş",
+    "advanced": "Qöşimça",
+    "addRule": "Qoida qöşiş",
+    "debug": "Debug",
+    "createDump": "Xotira dampi faylini yaratiş",
+    "dumpCredentials": "Kiriş maʼlumotlarini saqlaydi",
+    "copyPid": "PID'ni nusxalaş",
+    "copyPidWhat": "PID",
+    "copyColumn": "«{column}» ni nusxalaş",
+    "columnWhat": "«{column}»",
+    "details": "Tafsilotlar"
+  },
+  "tree": {
+    "expandAll": "Hammasini yoyiş",
+    "collapseAll": "Hammasini yiğiş"
+  },
+  "vitals": {
+    "open": "{device}: «Unumdorlik»da köriş",
+    "diskActive": "Faollik {value}%",
+    "netTitle": "Q: qabul, Y: yuboriş",
+    "netRates": "Q: {received} Y: {sent}"
+  },
+  "memoryScope": {
+    "vital": "Tizimdagi jismoniy xotira sarfi — jami xotiradan mavjud xotirani ayirgani. Unga işlatilayotgan va özgartirilgan xotira kiradi.",
+    "header": "Foiz — butun tizimdagi jismoniy xotira sarfi. Qatorlarda şaxsiy işçi töplam, guruhlarda ularning yiğindisi körsatiladi.",
+    "section": "Bu toifadagi şaxsiy işçi töplamlar yiğindisi. Umumiy va tizim xotirasi alohida hisoblanadi."
+  },
+  "columns": {
+    "choose": "Ustunlarni tanlaş",
+    "autoWidth": "Avtomatik kenglik",
+    "fullWidth": "Töliq kenglik",
+    "fitWidth": "Şu ustunni avtomatik moslaş",
+    "edgeHint": "Kengligini özgartiriş uçun sudrang, avtomatik moslaş uçun ikki marta bosing",
+    "yes": "Ha",
+    "no": "Yöq",
+    "reset": "Standart ustunlarga qaytariş",
+    "apply": "OK",
+    "chooseMore": "Ustunlarni tanlaş…",
+    "sortAscending": "Ösiş tartibida saralaş",
+    "sortDescending": "Kamayiş tartibida saralaş",
+    "hide": "«{name}» ustunini yaşiriş",
+    "description": "Ustunlar tartibini özgartiriş uçun öngdagi röyxat bandlarini yoki ustun sarlavhalarini sudrang.",
+    "networkUnavailable": "Tanlangan tarmoq ustunlari trafik maʼlumoti mavjud bölganda çiqadi.",
+    "networkSlotsFull": "Windows'da böş hodisa kuzatuvi seansi qolmagan, şuning uçun jarayonlar böyiça tarmoq trafigini hozirça ölçab bölmaydi. Vazifagir avtomatik qayta urinadi; boşqa dasturlardan qolgan seanslar ham joy egallaydi, kompyuterni qayta yuklaş ularni böşatadi.",
+    "gpuUnavailable": "GPU topilmadi. Tanlangan GPU ustunlari yaşirilgan.",
+    "category": {
+      "general": "Umumiy",
+      "cpu": "CPU",
+      "memory": "Xotira",
+      "io": "Disk va I/O",
+      "network": "Tarmoq",
+      "gpu": "GPU",
+      "all": "Hammasi"
+    },
+    "order": "Ustunlar tartibi",
+    "moveUp": "Yuqoriga suriş",
+    "moveDown": "Pastga suriş",
+    "remove": "Olib taşlaş",
+    "search": "Ustun yoki tavsifni qidiriş",
+    "selectAll": "Hammasini belgilaş",
+    "clear": "Tozalaş",
+    "noMatch": "Mos ustun topilmadi",
+    "fixed": "Qotirilgan",
+    "selectionSummary": "{count} ta tanlandi",
+    "virtualAliases": "virtual xotira virtual baytlar manzil zaxira virtual memory"
+  },
+  "basePriorityBetween": "Windows belgilagan bazaviy ustuvorlik: {below} va {above} oraliğida.",
+  "basePriorityCustom": "Windows bu jarayon uçun belgilagan bazaviy ustuvorlik.",
+  "leak": {
+    "kind": {
+      "handles": "Deskriptor sizişi",
+      "children": "Bola jarayonlar köpaymoqda",
+      "orphans": "Qolib ketgan jarayon"
+    },
+    "mark": {
+      "one": "{count} ta ehtimoliy resurs sizişi",
+      "other": "{count} ta ehtimoliy resurs sizişi"
+    },
+    "handlesExtreme": "{handles} ta deskriptor band, bu odatdagidan ança köp",
+    "handlesExtremeGrowing": "{handles} ta deskriptor band, bu odatdagidan ança köp; {span} içida yana {growth} ta qöşilgan",
+    "handlesGrowing": "Deskriptorlar soni {span} davomida ösib bordi: {growth} ta qöşilib, {handles} taga yetdi",
+    "childrenGrowing": "{span} içida yakunlanmagan {growth} ta bola jarayon işga tuşirgan; hozir {children} tasi işlamoqda",
+    "orphansIdle": "{instances} ta {name} jarayoni ota jarayonidan keyin ham qolgan va kamida {span} davomida protsessordan foydalanmagan",
+    "brief": {
+      "handles": "{handles} ta deskriptor",
+      "children": "{children} ta bola jarayon",
+      "orphans": "{instances} ta qolib ketgan nusxa"
+    },
+    "title": {
+      "handles": "Deskriptor sizişi ehtimoli",
+      "children": "Bola jarayonlar töxtovsiz köpaymoqda",
+      "orphans": "Qolib ketgan jarayonlar"
+    },
+    "advice": {
+      "handles": "Jarayonni yakunlaş yoki qayta işga tuşiriş bu deskriptorlarni böşatadi. Takrorlansa, tegişli dasturni yangilang yoki olib taşlang.",
+      "children": "Jarayonni yoyib, bola jarayonlarini köring va keraksizlarini yakunlang. Takrorlansa, tegişli dasturni yangilang yoki olib taşlang.",
+      "orphans": "Bular odatda yopilgan terminal yoki vositalardan qoladi. Keraksizligiga işonç hosil qilgaç, ularni yakunlang."
+    },
+    "trend": {
+      "handles": "Deskriptorlar · oxirgi {span}",
+      "children": "Bola jarayonlar · oxirgi {span}"
+    },
+    "ignore": "Dasturni eʼtiborsiz qoldiriş",
+    "ignored": "{name} dasturidagi resurs sizişi boşqa körsatilmaydi. Buni Sozlamalarda qaytariş mumkin.",
+    "undo": "Bekor qiliş",
+    "settings": "Siziş ogohlantirişlari sozlamalari"
+  },
+  "selection": {
+    "end": {
+      "one": "Tanlangan {count} ta jarayonni yakunlaş",
+      "other": "Tanlangan {count} ta jarayonni yakunlaş"
+    },
+    "names": {
+      "one": "{names} va boşqalar, jami {count} ta",
+      "other": "{names} va boşqalar, jami {count} ta"
+    },
+    "count": {
+      "one": "{count} ta tanlangan",
+      "other": "{count} ta tanlangan"
+    },
+    "items": "Tanlanganlar ({count})",
+    "only": "Faqat şuni tanlaş"
+  },
+  "window": {
+    "label": "Oyna",
+    "bringToFront": "Oldinga çiqariş",
+    "restore": "Tiklaş",
+    "minimize": "Kiçraytiriş",
+    "maximize": "Kattalaştiriş",
+    "close": "Oynani yopiş",
+    "copyTitle": "Sarlavhani nusxalaş"
+  },
+  "type": {
+    "apps": "Ilova",
+    "background": "Fon jarayoni",
+    "windows": "Windows jarayoni"
+  },
+  "appMark": {
+    "windows": {
+      "one": "Ilova: vazifalar panelida {count} ta oyna",
+      "other": "Ilova: vazifalar panelida {count} ta oyna"
+    },
+    "suspended": "Ilova: Windows töxtatib turibdi"
+  },
+  "featured": {
+    "title": "Tanlangan jarayonlar",
+    "description": "Köz oldingizda turişi kerak bölgan dasturlarni bittadan qöşing. Fayl nomida yozuv uçrasa, jarayon tanlangan hisoblanadi, katta-kiçik harf farqi yöq: argus yozuvi argus.exe va argus-helper.exe ni qamraydi.",
+    "entryHint": "Fayl nomi yoki uning bir qismi; bir neçtasini | bilan ajrating, masalan, argus|code.exe",
+    "addEntry": "Qöşiş",
+    "removeEntry": "«{name}» ni olib taşlaş",
+    "emptyList": "Hali tanlangan jarayon yöq",
+    "notRunning": "Işlamayapti",
+    "duplicate": "Bu yozuv röyxatda bor.",
+    "full": "Köpi bilan 100 ta yozuv qöşiş mumkin.",
+    "done": "Tayyor",
+    "showOnly": "Faqat tanlangan jarayonlarni körsatiş",
+    "showAll": "Barça jarayonlarni körsatiş",
+    "manage": "Tanlangan jarayonlar…",
+    "manageHint": "Tanlangan jarayonlarni «Boşqa amallar» menyusida boşqaring.",
+    "addProcess": "Tanlanganlarga qöşiş",
+    "removeProcess": "Tanlanganlardan olib taşlaş",
+    "none": "Tanlangan jarayonlarning birortasi ham işlamayapti."
+  },
+  "subprocess": {
+    "more": "{title} (+{count})",
+    "role": {
+      "extension": "Kengaytma jarayoni",
+      "media": "Media xizmati",
+      "plugin": "Plagin jarayoni"
+    }
+  },
+  "marks": {
+    "hung": "Javob bermayapti",
+    "hungFor": "Oyna taxminan {span} dan beri javob bermayapti",
+    "hungMember": "{name} oynasi taxminan {span} dan beri javob bermayapti",
+    "hungCount": {
+      "one": "{count} ta jarayonning oynasi javob bermayapti, eng uzoği taxminan {span}",
+      "other": "{count} ta jarayonning oynasi javob bermayapti, eng uzoği taxminan {span}"
+    },
+    "x86": "32 bitli",
+    "x86Hint": "32 bitli dastur",
+    "x86Count": {
+      "one": "{count} ta 32 bitli jarayon",
+      "other": "{count} ta 32 bitli jarayon"
+    },
+    "elevated": "Administrator nomidan işlamoqda",
+    "elevatedCount": {
+      "one": "{count} ta jarayon administrator nomidan işlamoqda",
+      "other": "{count} ta jarayon administrator nomidan işlamoqda"
+    },
+    "invalid": "Yaroqsiz imzo",
+    "invalidHint": "Raqamli imzo tekşiruvdan ötmadi",
+    "invalidReason": "Raqamli imzo tekşiruvdan ötmadi: {reason}",
+    "invalidCount": {
+      "one": "{count} ta jarayonning raqamli imzosi tekşiruvdan ötmadi",
+      "other": "{count} ta jarayonning raqamli imzosi tekşiruvdan ötmadi"
+    },
+    "unsigned": "Imzosiz",
+    "unsignedHint": "Dastur faylida raqamli imzo yöq, şuning uçun noşirini tasdiqlab bölmaydi",
+    "unsignedCount": {
+      "one": "{count} ta jarayonning dastur faylida raqamli imzo yöq",
+      "other": "{count} ta jarayonning dastur faylida raqamli imzo yöq"
+    }
+  },
+  "cores": {
+    "all": "Barça yadrolar",
+    "performance": "Faqat P-yadrolar",
+    "efficient": "Faqat E-yadrolar",
+    "cache": "{index}-keş guruhi",
+    "group": "{index}-protsessor guruhi",
+    "large": "Kattaroq keş",
+    "current": "Hozir: {cores}",
+    "currentAffinity": "Bağlaniş: {cores}",
+    "choose": "Yadrolarni tanlaş…",
+    "title": "CPU yadrolarini tanlaş",
+    "recommended": "Tavsiya etiladi",
+    "sets": {
+      "name": "CPU Sets",
+      "desc": "Windows tanlangan yadrolarni afzal köradi. Dastur köradigan bağlaniş özgarmaydi, uning özi bağlagan oqimlariga tegilmaydi."
+    },
+    "affinity": {
+      "name": "CPU bağlanişi",
+      "desc": "Işlatiş mumkin bölgan yadrolarni qatʼiy çeklaydi. Dastur bu çeklovni köradi, keyin işga tuşirgan bola jarayonlari ham uni meros oladi."
+    },
+    "invert": "Teskarisi",
+    "single": "Har yadroda bitta oqim",
+    "numbers": "CPU raqamlari",
+    "none": "Yadro tanlanmagan",
+    "chosen": "Tanlangan: {cores}",
+    "hint": "Bir neçtasini tanlaş uçun sudrang; bitta oqim uçun Alt ni bosib turing",
+    "hintCores": "Bir neçtasini tanlaş uçun sudrang",
+    "note": {
+      "all": "Çeklov yöq: Windows barça yadrolardan foydalanadi.",
+      "sets": "Odatda faqat tanlangan yadrolarda işlaydi. Jarayon yakunlanguniça amal qiladi.",
+      "affinity": "Dastur özi bağlagan oqimlar tanlangan yadrolarga köçadi, standart holatga qaytarilganda bu bağlanişlar tiklanmaydi.",
+      "group": "CPU bağlanişi bitta protsessor guruhi içida işlaydi. Belgilangaç, jarayon qayta işga tuşirilguniça boşqa guruhlardan foydalana olmaydi.",
+      "differ": "Bu jarayonlar hozir turli yadrolarda işlaydi; qöllansa, hammasi bir xil böladi.",
+      "unread": "Hozir işlatilayotgan yadrolarni öqib bölmadi."
+    },
+    "other": {
+      "affinity": "CPU bağlanişi ham amal qilmoqda: {cores}. Faqat ikkalasida bor yadrolar işlatiladi.",
+      "affinityOnly": "CPU bağlanişi ham amal qilmoqda: {cores}. Tanlovingiz bilan umumiy yadro yöq, şuning uçun CPU Sets taʼsir qilmaydi.",
+      "sets": "CPU Sets ham amal qilmoqda: {cores}. Faqat ikkalasida bor yadrolar işlatiladi.",
+      "setsIgnored": "CPU Sets ham amal qilmoqda: {cores}. Tanlovingiz bilan umumiy yadro yöq, şuning uçun bağlaniş ustun turadi.",
+      "liftAffinity": "Bağlaniş çeklovini ham olib taşlaş",
+      "liftSets": "CPU Sets çeklovini ham olib taşlaş"
+    },
+    "error": {
+      "unreadable": "Raqam yoki oraliq kiriting, masalan, 0–7, 16.",
+      "beyond": "Eng katta raqam — {most}.",
+      "groups": "CPU bağlanişi faqat bitta protsessor guruhi yadrolarini oladi.",
+      "none": "Kamida bitta yadro tanlang."
+    },
+    "reset": "Standart holatga qaytariş",
+    "apply": "Qöllaş"
+  }
+}

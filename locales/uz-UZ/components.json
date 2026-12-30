@@ -1,0 +1,584 @@
+{
+  "sections": {
+    "tray": "Tizim treyi",
+    "desktop": "Iş stoli monitori",
+    "taskbar": "Vazifalar paneli monitori",
+    "thresholds": "Çegaralar",
+    "planned": "Boşqa komponentlar"
+  },
+  "tray": {
+    "icon": {
+      "title": "Trey belgisi",
+      "desc": "«Ilova belgisi»dan boşqa barça uslublar jonli CPU yuklamasini körsatadi. «Trend», «Uluş» va «Raqam» rangi «Çegaralar»dagi CPU yuklamasi qatoriga qarab özgaradi; «Yuguruvçi» rangi xotirani bildiradi: 70% dan sariq, 90% dan qizil.",
+      "logo": "Ilova belgisi",
+      "load": "Trend",
+      "share": "Uluş",
+      "number": "Raqam",
+      "runner": "Yuguruvçi"
+    },
+    "card": {
+      "title": "Qalquvçi kartoçka",
+      "desc": "Siçqonça trey belgisi ustida turganda CPU, xotira, GPU va tarmoqning jonli körsatkiçlari çiqadi. Öçirilsa, örniga tizim izohi çiqadi."
+    },
+    "menu": {
+      "title": "Trey belgisida öng tugma bosilganda",
+      "desc": "Tezkor panel jonli körsatkiçlar, eng band jarayonlar va köp işlatiladigan amallarni körsatadi; menyuda faqat amallar böladi.",
+      "panel": "Tezkor panel",
+      "menu": "Menyu"
+    },
+    "moved": {
+      "title": "Trey va komponentlar",
+      "desc": "Trey belgisi, tezkor panel, oyna yopilganda nima bölişi va treydagi yangilaniş oraliği.",
+      "open": "«Komponentlar»ni oçiş"
+    },
+    "show": {
+      "title": "Trey belgisini körsatiş",
+      "desc": "Öçirilsa, Vazifagir fonda işlayveradi; ölçov, tarix va qoidalar davom etadi.",
+      "exits": "Belgini yaşiriş ölçov, tarix va qoidalarga taʼsir qilmaydi. Oyna yopilsa, Vazifagir fonda qolmaydi, butunlay yopiladi.",
+      "onlyRelaunch": "Global tugmalar birikmasi, vazifalar paneli va iş stoli monitorlari öçirilgan: oyna yopilgaç, uni faqat Vazifagirni qayta işga tuşirib oçiş mumkin."
+    },
+    "hide": {
+      "title": "Trey belgisi yaşirilsinmi?",
+      "confirm": "Belgini yaşiriş",
+      "body": "Belgi yaşirilgaç, oynani qayta oçiş uçun Vazifagirni yana işga tuşiring. Fondagi ölçov va qoidalar odatdagidek işlayveradi.",
+      "toast": "Trey belgisi yaşirildi. Uni istalgan vaqtda «Komponentlar» sahifasida qayta körsatişingiz mumkin."
+    },
+    "closeQuit": {
+      "title": "Vazifagirdan çiqilsinmi?",
+      "body": {
+        "both": "Vazifalar paneli va iş stoli monitorlari Vazifagir bilan birga yopiladi. «Işlaşda davom etiş» «Yopilganda fonda işlaşda davom etiş» sozlamasini yoqadi.",
+        "taskbar": "Vazifalar paneli monitori Vazifagir bilan birga yopiladi. «Işlaşda davom etiş» «Yopilganda fonda işlaşda davom etiş» sozlamasini yoqadi.",
+        "desktop": "Iş stoli monitori Vazifagir bilan birga yopiladi. «Işlaşda davom etiş» «Yopilganda fonda işlaşda davom etiş» sozlamasini yoqadi."
+      },
+      "keep": "Işlaşda davom etiş",
+      "quit": "Bari bir çiqiş",
+      "dontAsk": "Boşqa söralmasin"
+    }
+  },
+  "metrics": {
+    "title": "Körsatiladigan qiymatlar",
+    "group": {
+      "cpu": "CPU",
+      "memory": "Xotira",
+      "gpu": "GPU",
+      "disk": "Disk",
+      "network": "Tarmoq",
+      "board": "Ona plata",
+      "other": "Boşqa"
+    },
+    "all": {
+      "disk": "Diskni aqlli körsatiş",
+      "diskDetail": "Umumiy tezlik, eng yuqori faollik va harorat",
+      "network": "Barça tarmoq adapterlari",
+      "networkDetail": "Umumiy tezlik",
+      "board": "Barça ona plata ventilyatorlari",
+      "boardDetail": "Eng yuqori tezlik"
+    },
+    "gpuMemory": "{memory} maxsus xotira",
+    "gpuMain": "{memory} · asosiy GPU",
+    "diskNumber": "{index}-disk",
+    "absent": "Ulanmagan"
+  },
+  "metric": {
+    "cpu": {
+      "name": "CPU",
+      "short": "CPU",
+      "option": "Yuklama",
+      "tag": "Yuklama"
+    },
+    "cpuTemperature": {
+      "name": "CPU harorati",
+      "short": "CPU",
+      "option": "Harorat",
+      "tag": "Temp."
+    },
+    "cpuClock": {
+      "name": "CPU çastotasi",
+      "short": "CPU",
+      "option": "Çastota",
+      "tag": "Çastota"
+    },
+    "cpuPower": {
+      "name": "CPU quvvati",
+      "short": "CPU",
+      "option": "Quvvat",
+      "tag": "Quvvat"
+    },
+    "memory": {
+      "name": "Xotira",
+      "short": "RAM",
+      "option": "Foiz"
+    },
+    "memoryUsed": {
+      "name": "Işlatilayotgan xotira",
+      "short": "RAM",
+      "option": "Işlatilmoqda"
+    },
+    "gpu": {
+      "name": "GPU",
+      "short": "GPU",
+      "option": "Yuklama",
+      "tag": "Yuklama"
+    },
+    "gpuTemperature": {
+      "name": "GPU harorati",
+      "short": "GPU",
+      "option": "Harorat",
+      "tag": "Temp."
+    },
+    "gpuMemory": {
+      "name": "GPU xotirasi",
+      "short": "VRAM",
+      "option": "Xotira",
+      "tag": "VRAM"
+    },
+    "gpuClock": {
+      "name": "GPU çastotasi",
+      "short": "GPU",
+      "option": "Çastota",
+      "tag": "Çastota"
+    },
+    "gpuPower": {
+      "name": "GPU quvvati",
+      "short": "GPU",
+      "option": "Quvvat",
+      "tag": "Quvvat"
+    },
+    "gpuFan": {
+      "name": "GPU ventilyatori",
+      "short": "Ventilyator",
+      "option": "Ventilyator",
+      "tag": "Ventilyator"
+    },
+    "disk": {
+      "name": "Disk",
+      "option": "Öqiş va yoziş"
+    },
+    "diskActive": {
+      "name": "Disk faollik vaqti",
+      "short": "Disk",
+      "option": "Faollik vaqti"
+    },
+    "diskTemperature": {
+      "name": "Disk harorati",
+      "short": "Disk",
+      "option": "Harorat"
+    },
+    "network": {
+      "name": "Tarmoq",
+      "option": "Qabul va yuboriş"
+    },
+    "battery": {
+      "name": "Batareya",
+      "short": "Bat.",
+      "option": "Zaryad darajasi",
+      "tag": "Zaryad"
+    },
+    "batteryPower": {
+      "name": "Batareya quvvati",
+      "short": "Bat.",
+      "option": "Batareya quvvati",
+      "tag": "Quvvat"
+    },
+    "uptime": {
+      "name": "Işlaş vaqti",
+      "short": "Işlaş",
+      "option": "Işlaş vaqti"
+    },
+    "read": "Ö",
+    "write": "Y",
+    "onDevice": "{device}: {metric}",
+    "gpuHotspot": {
+      "name": "GPU'ning eng issiq nuqtasi",
+      "short": "Issiq nuqta",
+      "option": "Issiq nuqta",
+      "tag": "Issiq nuqta"
+    },
+    "gpuMemoryTemperature": {
+      "name": "VRAM harorati",
+      "short": "VRAM",
+      "option": "VRAM harorati",
+      "tag": "VRAM temp."
+    },
+    "memoryTemperature": {
+      "name": "Xotira harorati",
+      "short": "RAM",
+      "option": "Harorat"
+    },
+    "boardFan": {
+      "name": "Ona plata ventilyatori",
+      "numbered": "Vent. {index}",
+      "short": "Ventilyator",
+      "option": "Ventilyator"
+    }
+  },
+  "desktop": {
+    "title": "Iş stoli monitori",
+    "desc": "Tanlangan körsatkiçlarni iş stolidagi kiçik oynada körsatadi. Vazifagirni oçiş uçun ikki marta bosing, menyu uçun öng tugmani bosing.",
+    "color": {
+      "title": "Qiymat rangi",
+      "desc": "Oddiy holatdagi qiymat rangi; çegaradan oşganda rang çegaraga qarab özgaradi.",
+      "default": "Bir rangli",
+      "custom": "Özgaça",
+      "pick": "Rang"
+    },
+    "layout": {
+      "title": "Joylaşuv",
+      "panel": "Panel",
+      "strip": "Tasma"
+    },
+    "style": {
+      "title": "Uslub",
+      "tiles": "Plitkalar",
+      "matrix": "Matritsa",
+      "list": "Röyxat",
+      "curves": "Çiziqlar",
+      "gauges": "Datçiklar",
+      "classic": "Klassik"
+    },
+    "grouping": {
+      "title": "Guruhlaş",
+      "cards": "Kartalar",
+      "stripes": "Rangli yöl-yöl",
+      "rules": "Ajratgiçlar"
+    },
+    "topmost": {
+      "title": "Doim ustda"
+    },
+    "locked": {
+      "title": "Joyini qotiriş"
+    },
+    "clickThrough": {
+      "title": "Bosişni ötkazib yuboriş",
+      "desc": "Bosiş va sudraş ostidagi oynaga ötadi. Yoqilgandan keyin uni Vazifagir oynasidan öçirasiz."
+    },
+    "opacity": {
+      "title": "Şaffoflik"
+    },
+    "menu": {
+      "open": "Vazifagirni oçiş",
+      "topmost": "Doim ustda",
+      "locked": "Joyini qotiriş",
+      "settings": "Iş stoli monitorini tahrirlaş…",
+      "hide": "Iş stoli monitorini öçiriş",
+      "look": "Joylaşuv",
+      "tiles": "Plitkalar paneli",
+      "matrix": "Matritsa paneli",
+      "list": "Röyxat paneli",
+      "curves": "Çiziqlar paneli",
+      "gauges": "Datçiklar paneli",
+      "strip": "Tasma"
+    },
+    "background": {
+      "title": "Fon şaffofligi",
+      "fixed": "Vazifagir şaffof bölmagan oynalar bilan işlayapti, şuning uçun bu sozlama taʼsir qilmaydi."
+    },
+    "zoom": {
+      "title": "Masştab"
+    },
+    "width": {
+      "title": "Kenglik",
+      "brief": "Qisqa",
+      "full": "Töliq",
+      "double": "Ikki ustun"
+    },
+    "graph": {
+      "title": "Grafik",
+      "desc": "Plitkalarda qiymat bilan birga nima çiqişi. Bu yerdagi özgariş barça qurilmalarga taalluqli; bittasi uçun «Tarkib» bölimida alohida tanlang.",
+      "curve": "Çiziq",
+      "bar": "Ustun",
+      "none": "Yöq"
+    },
+    "devices": {
+      "swap": "Ikki körsatkiç örnini almaştiriş"
+    },
+    "card": {
+      "title": "Ustiga borganda çiqadigan kartoçka",
+      "desc": "Siçqonça körsatkiçlar guruhi ustida turganda yonida qurilma haqida umumiy maʼlumot va eng band ilovalar çiqadi. «Bosişni ötkazib yuboriş» yoqilganda körsatilmaydi."
+    }
+  },
+  "taskbar": {
+    "title": "Vazifalar paneli monitori",
+    "desc": "Tanlangan körsatkiçlarni vazifalar panelida körsatadi. Bosilsa oyna oçiladi yoki yaşirinadi; öng tugma uslub va körsatkiçlarni özgartiriş panelini oçadi.",
+    "place": {
+      "title": "Joylaşuvi",
+      "desc": "«Çap tomon» vertikal vazifalar panelining tepasini bildiradi. Windows 11 vazifalar paneli tugmalari çapga tekislangan bölsa, monitor bari bir trey yonida çiqadi.",
+      "tray": "Trey yonida",
+      "start": "Çap tomon"
+    },
+    "display": {
+      "title": "Ekran",
+      "desc": "Tanlangan ekran uzilgan yoki unda vazifalar paneli bölmasa, monitor asosiy ekranda çiqadi.",
+      "primary": "Asosiy ekran",
+      "item": "{name} ({width} × {height})",
+      "unnamed": "{index}-ekran",
+      "absent": "Uzilgan ekran"
+    },
+    "style": {
+      "title": "Uslub",
+      "labels": "Yorliqlar",
+      "graphs": "Ikki qatorli çiziqlar",
+      "curves": "Çiziqlar",
+      "capsules": "Kapsulalar",
+      "figures": "Yirik raqamlar"
+    },
+    "panel": {
+      "settings": "Vazifalar paneli monitorini tahrirlaş…",
+      "adjust": "Joyini sozlaş",
+      "hide": "Vazifalar paneli monitorini öçiriş"
+    },
+    "rows": {
+      "title": "Qatorlar",
+      "two": "Ikki qator",
+      "one": "Bir qator"
+    },
+    "color": {
+      "title": "Qiymat rangi",
+      "desc": "Oddiy holatdagi qiymat rangi; çegaradan oşganda rang çegaraga qarab özgaradi.",
+      "ink": "Bir rangli",
+      "tone": "Rangli",
+      "custom": "Özgaça",
+      "pick": "Rang"
+    },
+    "labelColor": {
+      "title": "Yozuv rangi",
+      "system": "Bir rangli",
+      "device": "Rangli",
+      "custom": "Özgaça",
+      "pick": "Rang"
+    },
+    "size": {
+      "title": "Matn ölçami",
+      "small": "Kiçik",
+      "medium": "Örta",
+      "large": "Katta"
+    },
+    "opacity": {
+      "title": "Şaffoflik"
+    },
+    "format": {
+      "title": "Son körinişi",
+      "standard": {
+        "title": "Oddiy",
+        "desc": "Iş stoli monitoridagidek"
+      },
+      "compact": {
+        "title": "Ixçam",
+        "desc": "Tezlik birlikning boş harfi bilan"
+      },
+      "steady": {
+        "title": "Barqaror",
+        "desc": "Oxirgi 3 ta ölçovning örtaçasi"
+      },
+      "custom": "Özgaça",
+      "brief": {
+        "title": "Tezlik körinişi",
+        "desc": "Qisqa körinişda B va /s tuşirib qoldiriladi, birlikning faqat boş harfi qoladi."
+      },
+      "megabytes": {
+        "title": "Eng kiçik tezlik birligi",
+        "desc": "{unit} tanlansa, 1 {unit} dan past tezlik ham {unit} da körsatiladi.",
+        "auto": "Avto"
+      },
+      "decimals": {
+        "title": "Kasr xonalari",
+        "desc": "Foiz, harorat va tezlikdagi kasr xonalari; «Avto» iş stoli monitoriga moslaşadi.",
+        "auto": "Avto",
+        "none": "0",
+        "one": "1"
+      },
+      "percent": {
+        "title": "Foiz belgisi",
+        "show": "Körsatiş",
+        "hide": "Yaşiriş"
+      },
+      "average": {
+        "title": "Silliqlaş",
+        "desc": "Oxirgi ölçovlarning örtaçasini körsatadi; ölçov, çegara va tarixga taʼsir qilmaydi.",
+        "off": "Öçiq",
+        "two": "2 tasining örtaçasi",
+        "three": "3 tasining örtaçasi"
+      },
+      "summary": {
+        "brief": "Qisqa tezlik",
+        "megabytes": "Kamida {unit}",
+        "whole": "Butun sonlar",
+        "tenths": "1 ta kasr xona",
+        "bare": "% belgisisiz"
+      }
+    },
+    "cut": {
+      "title": {
+        "one": "Vazifalar panelida yana {count} ta körsatkiçga joy yöq",
+        "other": "Vazifalar panelida yana {count} ta körsatkiçga joy yöq"
+      },
+      "hint": "Tartibini özgartiriş yoki olib taşlaş uçun öng tugmani bosing",
+      "note": {
+        "one": "Vazifalar panelida joy yetmaydi: punktir bilan belgilangan {count} ta körsatkiç çiqmaydi",
+        "other": "Vazifalar panelida joy yetmaydi: punktir bilan belgilangan {count} ta körsatkiç çiqmaydi"
+      },
+      "tag": "Körinmaydi"
+    },
+    "detail": {
+      "stat": {
+        "temperature": "Harorat",
+        "clock": "Çastota",
+        "power": "Quvvat",
+        "used": "Işlatilmoqda",
+        "available": "Mavjud",
+        "committed": "Band qilingan",
+        "memory": "Xotira",
+        "read": "Öqiş",
+        "write": "Yoziş",
+        "connection": "Ulaniş",
+        "kind": "Turi",
+        "link": "Ulaniş tezligi"
+      },
+      "received": "olindi",
+      "sent": "yuborildi",
+      "busiestDisk": "Eng band: {disk}",
+      "rest": {
+        "one": "Yana {count} ta jarayon",
+        "other": "Yana {count} ta jarayon"
+      },
+      "idle": "Heç bir jarayon foydalanmayapti",
+      "allDiskRates": "Ilovalar tezligi barça disklar böyiça jamlangan.",
+      "allNetworkRates": "Ilovalar tezligi barça tarmoq adapterlari böyiça jamlangan.",
+      "networkUnavailable": "Jarayonlar böyiça tarmoq trafigi maʼlumoti mavjud emas.",
+      "more": "Boşqa amallar",
+      "performance": "«Unumdorlik»da oçiş",
+      "history": "Tarixni köriş"
+    },
+    "font": {
+      "title": "Şrift",
+      "unsuitable": "{name} şrifti körsatkiçlarni çiqara olmaydi. Standart şrift işlatilmoqda."
+    },
+    "fontWeight": {
+      "title": "Şrift qalinligi",
+      "standard": "Oddiy",
+      "bold": "Qalin"
+    },
+    "offset": {
+      "title": "Surilma",
+      "trayDesc": "Vazifalar panelidagi boşqa vidjetlarga joy qoldiriş uçun treydan masofa (100% masştabda).",
+      "startDesc": "Boşqa vidjetlarga joy qoldiriş uçun vazifalar panelining çap çetidan masofa (100% masştabda).",
+      "topDesc": "Boşqa vidjetlarga joy qoldiriş uçun vazifalar panelining yuqori çetidan masofa (100% masştabda).",
+      "unit": "px",
+      "pixels": "Piksel",
+      "reset": "Standart holatga qaytariş",
+      "roomLeft": "Körsatkiçlar yaşirinişigaça çapga {count} px joy bor (belgi hammasi siğadigan eng uzoq joyni körsatadi).",
+      "roomRight": "Körsatkiçlar yaşirinişigaça öngga {count} px joy bor (belgi hammasi siğadigan eng uzoq joyni körsatadi).",
+      "roomUp": "Körsatkiçlar yaşirinişigaça yuqoriga {count} px joy bor (belgi hammasi siğadigan eng uzoq joyni körsatadi).",
+      "roomDown": "Körsatkiçlar yaşirinişigaça pastga {count} px joy bor (belgi hammasi siğadigan eng uzoq joyni körsatadi).",
+      "farthest": "Barça körsatkiçlar siğadigan eng uzoq nuqtada.",
+      "cut": {
+        "one": "Joy yetmaydi: {count} ta körsatkiç yaşirildi (+{count}).",
+        "other": "Joy yetmaydi: {count} ta körsatkiç yaşirildi (+{count})."
+      },
+      "unknown": "Vazifalar paneli monitori çiqqaç, barça körsatkiçlar siğadigan eng uzoq nuqta şu yerda belgilanadi."
+    },
+    "adjust": {
+      "title": "Vazifalar paneli monitorining joyini sozlaş",
+      "fromTray": "Treydan",
+      "fromStart": "Vazifalar panelining çap çetidan",
+      "fromTop": "Vazifalar panelining tepasidan",
+      "hint": "Monitorni suriş uçun sudrang: u çetga va barça körsatkiçlar siğadigan eng uzoq nuqtaga yopişadi. Boşqa joyni bossangiz ham yakunlanadi.",
+      "done": "Tayyor"
+    },
+    "card": {
+      "title": "Ustiga borganda çiqadigan kartoçka",
+      "desc": "Siçqonça körsatkiç ustida turganda qurilma haqida umumiy maʼlumot va eng band ilovalar çiqadi; «+N» ustida esa körinmay qolgan körsatkiçlar röyxati çiqadi."
+    }
+  },
+  "planned": {
+    "state": "Rejalaştirilgan",
+    "lookout": {
+      "title": "Kuzatuv minorasi",
+      "desc": "Ekran tepasidagi kapsulada jonli körsatkiçlar va bildirişnomalar."
+    }
+  },
+  "panel": {
+    "label": "Vazifagir tezkor paneli",
+    "open": "Vazifagirni oçiş",
+    "busiest": "Eng bandlari",
+    "update": "{version} versiya tayyor",
+    "updateHint": "Özgarişlarni köriş va örnatiş",
+    "install": "Yangilaş",
+    "settings": "Trey sozlamalari",
+    "quit": "Vazifagirdan çiqiş"
+  },
+  "card": {
+    "click": "Bosiş: oynani körsatiş yoki yaşiriş",
+    "rightPanel": "Öng tugma: tezkor panelni oçiş",
+    "rightMenu": "Öng tugma: menyuni oçiş",
+    "update": "{version} versiya"
+  },
+  "thresholds": {
+    "title": "Yuqori va kritik qiymatlar",
+    "desc": "Iş stoli va vazifalar paneli monitorlari uçun umumiy; trey belgisi ham («Yuguruvçi»dan taşqari) CPU yuklamasi qatoriga amal qiladi. Qiymat «Yuqori»da sariq, «Kritik»da qizil böladi; «Kutiş» qiymat çegaradan qança vaqt oşib turişi kerakligini belgilaydi.",
+    "reading": "Körsatkiç",
+    "now": "Hozir",
+    "high": "Yuqori",
+    "critical": "Kritik",
+    "hold": "Kutiş",
+    "atOnce": "Darhol",
+    "seconds": "{seconds} son",
+    "reported": "Avto",
+    "reset": "Standartga qaytariş",
+    "resetAll": "Hammasini standartga qaytariş",
+    "note": "Disk harorati uçun standart qiymat — diskning ogohlantiriş harorati (yoki 70 °C); batareya çegarasi faqat batareyada işlaganda amal qiladi."
+  },
+  "editor": {
+    "edit": "Tahrirlaş…",
+    "shows": "{style} · {names}",
+    "showsMore": {
+      "one": "{style} · {names} va boşqalar (jami {count} ta)",
+      "other": "{style} · {names} va boşqalar (jami {count} ta)"
+    },
+    "at": "{monitor} › {tab}",
+    "openAt": "Tahrirlagiçda oçiş",
+    "tab": {
+      "content": "Tarkib",
+      "look": "Köriniş",
+      "window": "Oyna",
+      "place": "Joylaşuvi"
+    },
+    "show": "Körsatiş",
+    "nothing": "Körsatkiç tanlanmagan",
+    "remove": "Olib taşlaş",
+    "empty": "Hali qurilma yöq. Quyida qöşing.",
+    "add": "Qurilma qöşiş",
+    "back": "Orqaga",
+    "device": {
+      "readings": "Körsatkiçlar",
+      "names": "Nomlar",
+      "graph": "Grafik",
+      "device": "Qurilma",
+      "single": "Oddiy",
+      "double": "Ikkilangan"
+    },
+    "look": {
+      "size": "Ölçam",
+      "colors": "Rang va şaffoflik",
+      "text": "Matn"
+    },
+    "place": {
+      "end": "Yon tomon",
+      "drag": "Vazifalar panelida sudrang",
+      "adjust": "Joyini sozlaş"
+    },
+    "stage": {
+      "zoomed": "Masştab {zoom}%",
+      "width": "Haqiqiy ölçam · kengligi {width}",
+      "actual": "Haqiqiy ölçam",
+      "night": "Qoronği fon",
+      "day": "Yoruğ fon",
+      "white": "Oq fon",
+      "taskbar": "Vazifalar paneli · {display}"
+    },
+    "title": {
+      "desktop": "Iş stoli monitorini tahrirlaş",
+      "taskbar": "Vazifalar paneli monitorini tahrirlaş"
+    }
+  }
+}

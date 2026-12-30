@@ -1,0 +1,64 @@
+{
+  "filter": {
+    "all": {
+      "label": "Hammasi"
+    },
+    "listen": {
+      "label": "Tinglamoqda"
+    },
+    "established": {
+      "label": "Ulangan"
+    }
+  },
+  "protocolFilter": {
+    "tcp": "TCP",
+    "tcp6": "TCPv6",
+    "udp": "UDP",
+    "udp6": "UDPv6"
+  },
+  "state": {
+    "listen": "Tinglamoqda",
+    "established": "Ulangan",
+    "synSent": "SYN yuborildi",
+    "synReceived": "SYN olindi",
+    "finWait1": "Yopilmoqda",
+    "finWait2": "Yopilmoqda",
+    "closeWait": "Yopiliş kutilmoqda",
+    "closing": "Yopilmoqda",
+    "lastAck": "Yopilmoqda",
+    "timeWait": "Vaqt kutilmoqda",
+    "closed": "Yopilgan"
+  },
+  "menu": {
+    "end": "{name} jarayonini yakunlaş",
+    "close": "Bu ulanişni yopiş",
+    "copyLocal": "Mahalliy manzilni nusxalaş",
+    "copyRemote": "Masofaviy manzilni nusxalaş"
+  },
+  "copied": {
+    "local": "mahalliy manzil",
+    "remote": "masofaviy manzil"
+  },
+  "search": "Port, manzil yoki jarayon, masalan, 8080",
+  "column": {
+    "process": "Jarayon",
+    "protocol": "Protokol",
+    "localAddress": "Mahalliy manzil",
+    "localPort": "Mahalliy port",
+    "remoteAddress": "Masofaviy manzil",
+    "remotePort": "Masofaviy port"
+  },
+  "exited": "Yakunlangan",
+  "unowned": "Egasi bölgan jarayon yöq",
+  "loading": "Ulanişlar öqilmoqda…",
+  "noMatch": "Mos ulaniş topilmadi",
+  "noMatchPort": "Mos ulaniş yöq: {port}-portdan heç bir dastur foydalanmayapti",
+  "clearFilter": "Filtrlarni tozalaş",
+  "note": "Jarayoniga ötiş uçun ulanişni ikki marta bosing.",
+  "close": {
+    "failed": "{local} → {remote} ulanişini yopib bölmadi. {error}",
+    "error": {
+      "accessDeniedPrivileged": "Administrator huquqi bölsa ham, Windows amalni rad etdi."
+    }
+  }
+}

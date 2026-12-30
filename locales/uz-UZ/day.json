@@ -1,0 +1,52 @@
+{
+  "title": {
+    "today": "Bugun {count} marta sekinlaşdi",
+    "yesterday": "Keça {count} marta sekinlaşdi"
+  },
+  "calm": {
+    "today": "Bugun sekinlaşmadi",
+    "yesterday": "Keça sekinlaşmadi"
+  },
+  "hint": "Nima bölganini biliş uçun tomçini bosing.",
+  "calmHint": "Protsessor, xotira va disk yetarli bölgan.",
+  "range": {
+    "today": "Bugun",
+    "yesterday": "Keça"
+  },
+  "loading": "Kun öqilmoqda…",
+  "empty": "Bu kun uçun yozuv yöq",
+  "emptyHint": "Vazifagir oçiq turgan vaqt şu yerda körinadi.",
+  "off": "Tarix yozilmayapti",
+  "offHint": "Kun lentasi uçun tarixni yoqing.",
+  "offAction": "Sozlamani oçiş",
+  "when": "{time} dan, {duration}",
+  "ribbon": "Kun davomida protsessor bandligi",
+  "pin": "{time}, {title}",
+  "cpu": {
+    "title": "Protsessor band böldi",
+    "by": "{name} protsessorni band qildi",
+    "text": "Protsessor {peak}% gaça çiqdi. Bu payt boşqa oğir dasturlarni yopib turiş yordam beradi."
+  },
+  "memory": {
+    "title": "Xotira yetmadi",
+    "by": "{name} xotirani tölatdi",
+    "text": "Xotira {peak}% töldi, şuning uçun Windows diskdan foydalana boşlagan. Keraksiz dastur va sahifalarni yoping."
+  },
+  "disk": {
+    "title": "Disk band böldi",
+    "by": "{name} diskni band qildi",
+    "text": "Diskda soniyasiga {peak} gaça öqib-yozildi. Bu payt fayl oçiş va saqlaş sekinlaşadi."
+  },
+  "heat": {
+    "title": "Kompyuter qizib ketdi",
+    "by": "{name} kompyuterni qizdirdi",
+    "text": "Protsessor {peak} °C gaça qizigan. Havo teşiklari oçiq turganini tekşiring."
+  },
+  "update": "Bu Windows yangilanişi. Windows sozlamalarida faol soatlarni belgilasangiz, u iş vaqtingizga töğri kelmaydi.",
+  "defender": "Bu Windows himoyasining tekşiruvi. U odatda kompyuter böş turganda ötadi.",
+  "startup": "Avtoyuklanişni köriş",
+  "history": "Tarixda köriş",
+  "busiest": "Eng köp band qilgan",
+  "busiestEmpty": "Hali maʼlumot yiğilmagan.",
+  "share": "{cpu}%"
+}

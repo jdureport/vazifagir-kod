@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Microsoft Store paketi. Identity qiymatlari Partner Center'dagi Product identity sahifasidan. VERSIYA yiğişda qöyiladi.
+     Paket nomi va vazifa nomi crates/argus-core/src/store.rs faylida ham bor. -->
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:uap5="http://schemas.microsoft.com/appx/manifest/uap/windows10/5"
+  xmlns:uap10="http://schemas.microsoft.com/appx/manifest/uap/windows10/10"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+  IgnorableNamespaces="uap uap5 uap10 rescap">
+  <Identity Name="Jamoliddin.Vazifagir" Publisher="CN=9AFF0C0A-1591-4DDB-831A-D3FC428EDBC7" Version="VERSIYA.0" ProcessorArchitecture="x64" />
+  <Properties>
+    <DisplayName>Vazifagir</DisplayName>
+    <PublisherDisplayName>Jamoliddin</PublisherDisplayName>
+    <Logo>rasm\StoreLogo.png</Logo>
+  </Properties>
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+  <Resources>
+    <Resource Language="uz-Latn-UZ" />
+    <Resource Language="en-US" />
+  </Resources>
+  <Applications>
+    <Application Id="Vazifagir" Executable="argus.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements DisplayName="Vazifagir" Description="Özbekça vazifalar dispetçeri" BackgroundColor="transparent"
+        Square150x150Logo="rasm\Square150x150Logo.png" Square44x44Logo="rasm\Square44x44Logo.png">
+        <uap:DefaultTile Wide310x150Logo="rasm\Wide310x150Logo.png" />
+      </uap:VisualElements>
+      <Extensions>
+        <uap5:Extension Category="windows.startupTask" Executable="argus.exe" EntryPoint="Windows.FullTrustApplication" uap10:Parameters="--hidden">
+          <uap5:StartupTask TaskId="VazifagirStartup" Enabled="false" DisplayName="Vazifagir" />
+        </uap5:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+  <Capabilities>
+    <Capability Name="internetClient" />
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+</Package>

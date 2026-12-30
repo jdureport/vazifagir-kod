@@ -1,0 +1,81 @@
+{
+  "location": {
+    "hkcuRun": "Reyestr (joriy foydalanuvçi)",
+    "hklmRun": "Reyestr (barça foydalanuvçilar)",
+    "hklmRun32": "Reyestr (barça foydalanuvçilar, 32 bitli)",
+    "userFolder": "Avtoyuklaniş papkasi (joriy foydalanuvçi)",
+    "commonFolder": "Avtoyuklaniş papkasi (barça foydalanuvçilar)",
+    "package": "Ilova paketi (joriy foydalanuvçi)",
+    "userTask": "Rejalaştirilgan vazifa (joriy foydalanuvçi)",
+    "commonTask": "Rejalaştirilgan vazifa (barça foydalanuvçilar)",
+    "systemTask": "Rejalaştirilgan vazifa (SYSTEM)",
+    "otherTask": "Rejalaştirilgan vazifa (boşqa foydalanuvçi)"
+  },
+  "menu": {
+    "copyCommand": "Buyruqni nusxalaş"
+  },
+  "delete": {
+    "title": "{name} avtoyuklaniş bandi öçirilsinmi?",
+    "registry": "«{entry}» quyidagi joydan öçiriladi: {location}. Buni qaytarib bölmaydi; dasturning özi saqlanadi.",
+    "file": "{location}: «{entry}» çiqindi qutisiga köçiriladi; dasturning özi saqlanadi.",
+    "program": "{location}: «{entry}» çiqindi qutisiga köçiriladi. Aynan şu fayl tizim yoqilganda işlaydigan dastur yoki skriptdir.",
+    "task": "«{entry}» rejalaştirilgan vazifasi Task Scheduler'dan öçiriladi. Buni qaytarib bölmaydi; dasturning özi saqlanadi.",
+    "done": "{name} avtoyuklaniş bandi öçirildi.",
+    "error": {
+      "accessDenied": "Ruxsat yöq: {name} avtoyuklaniş bandini öçirib bölmadi. Barça foydalanuvçilar uçun bölgan bandlarga Vazifagirni administrator nomidan işga tuşiriş kerak; boşqalari fayl yoki reyestr ruxsatlari bilan himoyalangan bölişi mumkin.",
+      "taskAccessDenied": "Ruxsat yöq: {name} rejalaştirilgan vazifasini öçirib bölmadi. Vazifagirni administrator nomidan işga tuşirib, qayta urinib köring.",
+      "taskAccessDeniedElevated": "Ruxsat yöq: Vazifagir administrator nomidan işlayotgan bölsa ham, {name} rejalaştirilgan vazifasini öçirib bölmadi.",
+      "notFound": "{name} avtoyuklaniş bandi topilmadi.",
+      "refused": "{name} avtoyuklaniş bandini öçirib bölmaydi. Ilova paketlarining avtoyuklaniş vazifalarini faqat öçirib qöyiş mumkin.",
+      "generic": "{name} avtoyuklaniş bandini öçirib bölmadi: {error}"
+    },
+    "disableOnly": "Faqat öçirib qöyiş mumkin"
+  },
+  "copied": {
+    "command": "buyruq"
+  },
+  "search": "Nom, noşir yoki buyruq böyiça qidiriş",
+  "column": {
+    "publisher": "Noşir",
+    "location": "Joylaşuvi",
+    "trigger": "Tuşirgiç"
+  },
+  "missing": {
+    "label": "Fayl yöq",
+    "title": "Bu buyruq körsatgan dastur endi mavjud emas; bandni öçirib qöyiş mumkin"
+  },
+  "toggle": {
+    "enable": "{name} ni yoqiş",
+    "disable": "{name} ni öçirib qöyiş",
+    "error": {
+      "accessDenied": "Ruxsat yöq: {name} avtoyuklaniş bandini özgartirib bölmadi. Barça foydalanuvçilar, boşqa hisoblar yoki SYSTEM uçun bölgan bandlar va rejalaştirilgan vazifalarga Vazifagirni administrator nomidan işga tuşiriş kerak.",
+      "taskAccessDenied": "Ruxsat yöq: {name} rejalaştirilgan vazifasini özgartirib bölmadi. Vazifagirni administrator nomidan işga tuşirib, qayta urinib köring.",
+      "taskAccessDeniedElevated": "Ruxsat yöq: Vazifagir administrator nomidan işlayotgan bölsa ham, {name} rejalaştirilgan vazifasini özgartirib bölmadi.",
+      "notFound": "{name} avtoyuklaniş bandi topilmadi.",
+      "refused": "{name} avtoyuklaniş bandini özgartirib bölmaydi."
+    }
+  },
+  "blocked": {
+    "unavailable": "Bu avtoyuklaniş vazifasining holatini öqib bölmadi. Heç narsa özgartirilmadi."
+  },
+  "stateUnavailable": "Mavjud emas",
+  "loading": "Avtoyuklaniş ilovalari öqilmoqda…",
+  "noMatch": "Mos ilova topilmadi",
+  "summary": "{total} tadan {enabled} tasi yoqilgan",
+  "note": "Öçirilgan bandlarni qayta yoqiş mumkin. Barça foydalanuvçilar uçun bölgan bandni özgartirişga administrator huquqi kerak.",
+  "locationFilter": {
+    "all": "Hammasi",
+    "registry": "Reyestr",
+    "folder": "Avtoyuklaniş papkasi",
+    "package": "Ilova paketi",
+    "task": "Rejalaştirilgan vazifa"
+  },
+  "trigger": {
+    "boot": "Yoqilganda",
+    "logon": "Kirganda",
+    "time": "Vaqt böyiça",
+    "daily": "Har kuni",
+    "weekly": "Har hafta",
+    "monthly": "Har oyda"
+  }
+}

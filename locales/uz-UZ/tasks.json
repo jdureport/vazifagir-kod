@@ -1,0 +1,73 @@
+{
+  "title": "Yangi vazifani işga tuşiriş",
+  "description": "Ilova, papka yoki hujjatni oçiş. Işga tuşiriş argumentlarini ham yozsa böladi.",
+  "command": "Oçiş",
+  "placeholder": "explorer.exe yoki ilova yöli",
+  "browse": "Tanlaş…",
+  "administrator": "Administrator nomidan işga tuşiriş",
+  "administratorHint": "Işga tuşirişdan oldin Windows ruxsat söraydi.",
+  "run": "Işga tuşiriş",
+  "running": "Işga tuşirilmoqda…",
+  "waiting": "Windows vazifani işga tuşirişi yoki ruxsat söraşi kutilmoqda.",
+  "started": "Yangi vazifa yuborildi.",
+  "code": "Xato kodi: {code}",
+  "explorer": {
+    "title": "Windows Explorer'ni qayta işga tuşiriş",
+    "restart": "Qayta işga tuşiriş",
+    "confirm": "Iş stoli va vazifalar paneli qisqa vaqt yöqoladi. Explorer oynalari va bajarilayotgan fayl amallariga taʼsir qilişi mumkin.",
+    "restarting": "Windows Explorer qayta işga tuşirilmoqda…",
+    "done": "Windows Explorer qayta işga tuşirildi. Iş stoli va vazifalar paneli tayyor.",
+    "recover": "Windows Explorer'ni işga tuşiriş",
+    "errorCode": "{error} ({code})",
+    "error": {
+      "stale": "Windows Explorer yopilgan yoki özgargan. Röyxatni yangilab, qayta urinib köring.",
+      "unsupported": "Explorer'ning bu nusxasi xavfsiz qayta işga tuşirişni qöllamaydi. U yopilmadi.",
+      "permission": "Joriy iş stolidagi Explorer'ga kirib bölmadi. U yopilmadi.",
+      "prepare": "Explorer'ni qayta işga tuşiriş muhitini tayyorlab bölmadi. U yopilmadi.",
+      "shutdown": "Windows Explorer qayta işga tuşişni yakunlamadi. Birozdan keyin urinib köring.",
+      "restore": "Windows Explorer tiklanmadi. Uni qayta oçiş uçun «Windows Explorer'ni işga tuşiriş»ni tanlang.",
+      "busy": "Windows Explorer allaqaçon qayta işga tuşmoqda. Birozdan keyin urinib köring."
+    }
+  },
+  "error": {
+    "invalid": "Yaroqli ilova nomi, yöl yoki buyruq kiriting, köpi bilan 8192 ta belgi.",
+    "emptyUser": "Yaroqli foydalanuvçi nomini kiriting (masalan, DOMAIN\\User yoki mahalliy hisob).",
+    "cancelled": "Windows ruxsati bekor qilindi. Vazifa işga tuşirilmadi.",
+    "notFound": "Ilova yoki yöl topilmadi. Yozganingizni tekşiring yoki «Tanlaş»ni bosing.",
+    "accessDenied": "Windows işga tuşirişni rad etdi. Ruxsatlarni tekşiring.",
+    "logonFailed": "Foydalanuvçi nomi yoki parol notöğri yoxud bu hisob tizimga interaktiv kira olmaydi.",
+    "identityUnavailable": "Tanlangan tizim hisobi uçun token olib bölmadi. Uning Windows xizmati öçirib qöyilmaganini tekşiring.",
+    "standardUnavailable": "Oddiy huquq bilan işga tuşiriş muhitini tayyorlab bölmadi.",
+    "elevationRequired": "Bu ilovaga administrator ruxsati kerak. «Administrator nomidan»ni tanlab, qayta urinib köring.",
+    "noAssociation": "Bu bandni oçadigan ilova biriktirilmagan.",
+    "busy": "Boşqa işga tuşiriş sörovi hali bajarilmoqda. Birozdan keyin urinib köring.",
+    "os": "Windows bu vazifani işga tuşira olmadi."
+  },
+  "identity": {
+    "label": "Kim nomidan",
+    "standard": "Joriy foydalanuvçi (oddiy)",
+    "administrator": "Joriy foydalanuvçi (administrator)",
+    "otherUser": "Boşqa foydalanuvçi…",
+    "system": "SYSTEM",
+    "trustedInstaller": "TrustedInstaller"
+  },
+  "allPrivileges": "Barça imtiyozlarni yoqiş",
+  "allPrivilegesHint": "Tokendagi barça imtiyozlarni yoqadi (debug, zaxiralaş, tiklaş, egalikni oliş va boşqalar).",
+  "otherUser": {
+    "user": "Foydalanuvçi nomi",
+    "userPlaceholder": "DOMAIN\\User yoki mahalliy hisob",
+    "pickSession": "Tizimga kirgan hisobni tanlaş",
+    "password": "Parol",
+    "passwordPlaceholder": "Hisob paroli (yöq bölsa, böş qoldiring)",
+    "showPassword": "Parolni körsatiş",
+    "hidePassword": "Parolni yaşiriş",
+    "elevatedHint": "Tanlangan hisobning administrator tokeni bilan işga tuşiradi; oddiy huquqda işlayotgan bölsa, avval Windows ruxsat söraydi."
+  },
+  "danger": {
+    "hint": "Bu hisob himoyalangan tizim fayllari va reyestrni özgartira oladi.",
+    "title": "Yuqori imtiyoz ogohlantirişi",
+    "intro": "Bu vazifa tanlangan hisob va imtiyozlar bilan işlaydi hamda himoyalangan tizim fayllari va reyestrni özgartira oladi. Xato Windows'ga zarar yetkazişi yoki maʼlumot yöqolişiga olib kelişi mumkin; davom etişdan oldin quyidagi buyruq va argumentlarni tekşiring.",
+    "identityWithPrivileges": "{identity} · Barça imtiyozlar",
+    "confirm": "Bari bir işga tuşiriş"
+  }
+}

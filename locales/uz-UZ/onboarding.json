@@ -1,0 +1,89 @@
+{
+  "skip": "Ötkazib yuboriş",
+  "back": "Orqaga",
+  "next": "Keyingi",
+  "finish": "Boşlaş",
+  "saveFailed": "Sozlamani saqlab bölmadi: {error}",
+  "welcome": {
+    "title": "Vazifagirga xuş kelibsiz",
+    "intro": "<b>Vazifagir — kompyuteringizning vazifalar dispetçeri.</b> U jarayonlar, unumdorlik va tarixni körsatadi, jarayonlarni yakunlaydi va xizmatlarni boşqaradi. Dastur oçiq kodli Argus loyihasi asosida yaratilgan.",
+    "only": "{site} — yagona rasmiy sayt, boşqa domeni yoki tarqatuvçi hamkori yöq."
+  },
+  "display": {
+    "title": "Köriniş va yangilaniş",
+    "navHint": "Yon panel odatda faqat belgilarni körsatadi, yoyilganda sahifa nomlari çiqadi.",
+    "motionHint": "Sahifa almaşganda, menyu va oynalar oçilganda körinadigan ötişlar.",
+    "intervalHint": "Oraliq qisqa bölsa, maʼlumot yangiroq böladi, lekin Vazifagirning özi köproq resurs oladi."
+  },
+  "background": {
+    "title": "Fonda qoliş",
+    "body": "Vazifagir treyda turib, tarixni yozib borişi va qoidalarni qöllaşi mumkin, kerak bölganda esa tayyor turadi.",
+    "autostartHint": "Tizim treyida jimgina, oynasiz işga tuşadi.",
+    "hotkey": "Vazifagirni körsatiş yoki yaşiriş uçun istalgan vaqtda {hotkey} ni bosing; uni Sozlamalarda özgartiriş mumkin.",
+    "hotkeyOff": "Vazifagirni körsatiş yoki yaşiriş birikmasi öçirilgan. Uni Sozlamalarda qayta yoqiş mumkin.",
+    "hotkeyTaken": "{shortcut} birikmasi Windows yoki boşqa ilovada band (ehtimol, işlab turgan boşqa Vazifagirda). Sozlamalarda boşqasini tanlang.",
+    "hotkeyProblem": "{problem} Birikmani Sozlamalarda özgartiriş mumkin."
+  },
+  "components": {
+    "title": "Trey va monitorlar",
+    "body": "Tizim holatini oynani oçmasdan köring: trey, vazifalar paneli va iş stoli jonli körsatkiçlarni çiqara oladi.",
+    "trayHint": "Ilova belgisidan boşqa barça uslublar CPU yuklamasini jonli körsatadi.",
+    "taskbarHint": "CPU, xotira va boşqa körsatkiçlar vazifalar panelida turadi.",
+    "desktopHint": "Körsatkiçlarni iş stolidagi kiçik oynada çiqaradi.",
+    "more": "Körsatkiç, uslub va çegaralarni «Komponentlar» sahifasida tanlang."
+  },
+  "update": {
+    "title": "Yangilanişlar",
+    "body": "Vazifagir yangi versiyalarni GitHub Releases'dan oladi. Örnatuvçi imzo tekşiruvidan ötişi şart, tasdiqsiz heç narsa örnatilmaydi. Bu özbekça nusxada avtomatik tekşiruv öçirilgan: rasmiy yangilaniş uning örnini egallaydi.",
+    "checkHint": "Işga tuşgandan taxminan bir daqiqa ötib, keyin kuniga bir marta.",
+    "notifyHint": "Vazifagir yaşirin yoki faol bölmaganda Windows bildirişnomasi yuboriladi.",
+    "betaHint": "Beta dastlabki relizlarni ham oladi: yangi imkoniyatlar ertaroq keladi, lekin barqarorligi pastroq bölişi mumkin.",
+    "routeAuto": "Avtomatik",
+    "unavailable": "Bu versiya özini yangilay olmaydi."
+  },
+  "privilege": {
+    "title": "Imtiyozli xizmat (ixtiyoriy)",
+    "body": "Odatda Vazifagir oddiy foydalanuvçi nomidan işlaydi, şuning uçun ayrim tizim jarayonlari maʼlumotini öqiy olmaydi, ularni yakunlay yoki sozlay olmaydi. Ixtiyoriy imtiyozli xizmat fonda SYSTEM nomidan işlaydi. U bilan Vazifagir quyidagilarni qila oladi:",
+    "bodyElevated": "Vazifagir administrator nomidan işlamoqda, şuning uçun jarayonlarni boşqarişga imtiyozli xizmat kerak emas; yadro sensorlari va Task Manager örnini bosişga esa kerak. Ixtiyoriy imtiyozli xizmat fonda SYSTEM nomidan işlaydi. U bilan Vazifagir quyidagilarni qila oladi:",
+    "features": {
+      "end": "Boşqa foydalanuvçilar jarayonlarini yakunlaş, töxtatib turiş yoki davom ettiriş (tizimning muhim jarayonlaridan taşqari)",
+      "tune": "Ustuvorlik va tejamkor rejimni (qoidalar orqali ham), I/O va xotira ustuvorligini belgilaş",
+      "inspect": "Fayl bandligini, jarayonlar böyiça tarmoq va disk trafigini hamda disklarning SMART maʼlumotini köriş",
+      "control": "Windows xizmatlarini boşqariş va öçiriş, tarmoq ulanişlarini yopiş",
+      "sensors": "Yadro sensorlariga yöl oçiş (drayver alohida yoqiladi)"
+    },
+    "risk": "Ruxsat joriy Windows hisobiga beriladi: şu hisobda işlagan istalgan dastur bu imkoniyatlardan foydalana oladi, bu qisman administrator huquqi bilan teng. Faqat özingiz işlatadigan hisobga örnating.",
+    "replace": "Keyingi qadamlarda yadro sensorlari va Task Manager örnini bosiş taklif qilinadi.",
+    "manage": "Tafsilotlarni köriş, yangilaş yoki qayta örnatiş «Sozlamalar → Ruxsatlar»da."
+  },
+  "sensors": {
+    "title": "Yadro sensorlari (ixtiyoriy)",
+    "body": "Harorat va quvvat maʼlumoti uçun protsessorning içki sensorlarini öqiydi.",
+    "install": "PawnIO'ni örnatiş yoki işga tuşiriş kerak bölganda administrator ruxsati söraladi.",
+    "checking": "Holat tekşirilmoqda",
+    "enabled": "Yoqilgan",
+    "disabled": "Yoqilmagan",
+    "needsService": "Avval imtiyozli xizmatni örnatib, işga tuşiring. Ulana olmayotgan mavjud xizmatni Sozlamalarda yangilaş mumkin.",
+    "configureService": "Xizmatni sozlaş",
+    "enable": "Yadro sensorlarini yoqiş",
+    "manage": "Körsatkiçlar «Unumdorlik» sahifasida, sensorlarni öçiriş «Sozlamalar → Ruxsatlar»da. Öçirilganda umumiy drayver olib taşlanmaydi."
+  },
+  "taskManager": {
+    "title": "Task Manager örnini bosiş (ixtiyoriy)",
+    "body": "Yoqilsa, Ctrl+Shift+Esc, vazifalar paneli menyusidagi Task Manager va uni oçadigan boşqa usullar Vazifagirni oçadi.",
+    "scope": "Bu butun kompyuterga taalluqli; boşqa hisoblarda esa Windows Task Manager oçilaveradi. Vazifagir işga tuşa olmasa, örniga Windows Task Manager oçiladi.",
+    "undo": "Istalgan vaqtda «Sozlamalar → Ruxsatlar»da öçiriş mumkin; interfeys yoki xizmat işlamasa ham, alohida tiklaş vositasi işlaydi.",
+    "needsService": "Almaştiriş imtiyozli xizmatga tayanadi; avval «Imtiyozli xizmat» qadamida uni örnatib, işga tuşiring."
+  },
+  "tips": {
+    "title": "Hammasi tayyor",
+    "body": "Işni tezlaştiradigan bir neçta usul:",
+    "pages": "{keys} yoki {cycle} sahifalarni almaştiradi, {search} joriy sahifada qidiradi",
+    "menu": "Jarayonda öng tugmani bossangiz, uni yakunlaş, ustuvorligini özgartiriş, tejamkor rejimni yoqiş yoki qoida qöşiş mumkin; Ctrl + bosiş yoki Shift + bosiş bir neçtasini birdan tanlaydi",
+    "pick": "Oyna jarayonini topiş uçun yuqori öngdagi nişon tugmasini şu oynaga sudrang",
+    "drop": "Fayl yoki papkadan foydalanayotgan jarayonlarni topiş uçun uni oynaga taşlang",
+    "history": "«Tarix» sahifasi har lahzadagi resurs sarfi va eng band jarayonlarni saqlaydi; jarayon menyusidagi «Jarayonni kuzatiş» öşa dastur körsatkiçlarini yozib boradi",
+    "ai": "Şu kompyuterdagi AI mijozlar jarayonlar, unumdorlik va tarixni MCP orqali öqişi uçun «Sozlamalar → AI kirişi»ni yoqing",
+    "reopen": "Bu qöllanmani istalgan vaqtda «Dastur haqida» sahifasidan qayta oçiş mumkin."
+  }
+}

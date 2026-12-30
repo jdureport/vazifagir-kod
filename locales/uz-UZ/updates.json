@@ -1,0 +1,65 @@
+{
+  "updated": "Vazifagir {version} versiyaga yangilandi.",
+  "whatsNew": "Yangiliklar",
+  "readyToast": "Vazifagir {version} örnatişga tayyor",
+  "availableToast": "Vazifagir {version} çiqdi",
+  "view": "Köriş",
+  "openDialog": "Yangiliklarni köriş",
+  "button": {
+    "title": "Vazifagir {version} tayyor. Yangiliklarni köriş va örnatiş uçun bosing",
+    "availableTitle": "Vazifagir {version} çiqdi. Yangiliklarni köriş uçun bosing",
+    "downloadingTitle": "Vazifagir {version} yuklab olinmoqda. Tugagaç örnatiş mumkin. Yangiliklarni köriş uçun bosing"
+  },
+  "badge": {
+    "ready": "{version} ni örnatiş",
+    "available": "Yangi versiya {version}"
+  },
+  "menu": {
+    "view": "Yangiliklarni köriş",
+    "dismiss": "Bu versiya haqida eslatilmasin"
+  },
+  "dialog": {
+    "ready": "Vazifagir {version} tayyor",
+    "available": "Vazifagir {version} çiqdi",
+    "downloading": "Vazifagir {version} yuklab olinmoqda",
+    "installing": "Örnatuvçi işga tuşmoqda",
+    "installed": "Vazifagir {version} yangiliklari",
+    "current": "Joriy versiya",
+    "previous": "Yangilanişdan oldin",
+    "next": "Yangi versiya",
+    "stable": "Barqaror",
+    "beta": "Beta",
+    "released": "{date} da çiqqan",
+    "verified": "Imzo tasdiqlandi",
+    "source": "Manba: {source}",
+    "progress": "{total} dan {received} yuklab olindi",
+    "changes": {
+      "one": "{count} ta özgariş",
+      "other": "{count} ta özgariş"
+    },
+    "expandAll": "Hammasini yoyiş",
+    "collapseAll": "Hammasini yiğiş",
+    "earlier": "Avvalgi versiyalar haqida GitHub'da öqişingiz mumkin.",
+    "empty": "Bu yerda körsatiladigan reliz izohi yöq; GitHub'dagi relizlarga qarang.",
+    "language": "Bu reliz izohlarining bir qismi faqat xitoy tilida mavjud.",
+    "hint": "Örnatiş uçun administrator ruxsati kerak. Vazifagir qisqa vaqt yopiladi va örnatiş tugagaç şu sahifada qayta oçiladi.",
+    "portable": "Portativ versiya avtomatik yangilanmaydi. Yangi versiyani relizlar sahifasidan yuklab oling.",
+    "github": "GitHub'da köriş",
+    "website": "Töliq özgarişlar tarixini saytda köriş",
+    "install": "Qayta işga tuşirib yangilaş",
+    "starting": "Işga tuşirilmoqda…",
+    "download": "Yuklab oliş",
+    "later": "Keyinroq",
+    "close": "Yopiş"
+  },
+  "service": {
+    "title": "Imtiyozli xizmat yangilansinmi?",
+    "body": "Imtiyozli xizmat versiyasi {serviceVersion}, u Vazifagir {version} ga mos emas. Ayrim imkoniyatlar işlamasligi mumkin. Yangilaş uçun administrator ruxsati kerak.",
+    "bodyOlder": "Imtiyozli xizmat eskirgan va Vazifagir {version} ga mos emas. Yangilanmaguniça xizmatga bağliq amal va maʼlumotlar mavjud emas. Yangilaş uçun administrator ruxsati kerak.",
+    "confirm": "Xizmatni yangilaş"
+  },
+  "notification": {
+    "ready": "Yangilaniş yuklab olindi va imzosi tasdiqlandi. Yangiliklarni köriş va örnatiş uçun bosing.",
+    "available": "Portativ versiya relizlar sahifasidan yangisini yuklab yangilanadi. Yangiliklarni köriş uçun bosing."
+  }
+}
