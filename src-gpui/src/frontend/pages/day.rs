@@ -664,9 +664,9 @@ fn sample_day(start: i64) -> (HistorySeries, HistoryEvents, HistoryTable) {
     };
     let events = HistoryEvents {
         events: vec![
-            event(ResourceKind::Cpu, 569, 581, 91., "chrome.exe"),
+            event(ResourceKind::Cpu, 569, 581, 91., "Sayohat.exe"),
             event(ResourceKind::Disk, 777, 804, 210e6, "TiWorker.exe"),
-            event(ResourceKind::Mem, 1005, 1014, 94., "Photoshop.exe"),
+            event(ResourceKind::Mem, 1005, 1014, 94., "Rasmxona.exe"),
         ],
         truncated: false,
     };
@@ -679,11 +679,11 @@ fn sample_day(start: i64) -> (HistorySeries, HistoryEvents, HistoryTable) {
     let table = HistoryTable {
         recorded: 12 * HOUR,
         processes: vec![
-            row(10, "Photoshop.exe", 6.8),
-            row(11, "chrome.exe", 4.1),
+            row(10, "Rasmxona.exe", 6.8),
+            row(11, "Sayohat.exe", 4.1),
             row(12, "TiWorker.exe", 1.9),
-            row(13, "Figma.exe", 1.2),
-            row(14, "Telegram.exe", 0.4),
+            row(13, "Montaj.exe", 1.2),
+            row(14, "Suhbat.exe", 0.4),
         ],
     };
     (series, events, table)

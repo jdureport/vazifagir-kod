@@ -39,6 +39,18 @@ Object.assign(fixture.snapshot.system, { memTotal: total, memAvailable: availabl
 fixture.snapshot.windows = [];
 fixture.settings.language = "uz-UZ";
 fixture.info.version = JSON.parse(readFileSync("package.json", "utf8")).version;
+// Store naşrida protsessor harorati yöq, suratda ham körinmasin.
+fixture.info.kernelSensorsSupported = false;
+fixture.historyChannels = fixture.historyChannels.filter(({ key }) => key !== "cpuTemp");
+// nomi, Windows bilan yoqiladimi
+const startup = [["Suhbat", true], ["Bulut", true], ["Musiqa", false], ["Sayohat brauzeri", false], ["Rasmxona", false], ["Taqvim", true], ["Montaj", false]];
+fixture.startup = startup.map(([name, enabled]) => {
+  const path = `C:\\Program Files\\${name}\\${name}.exe`;
+  return {
+    id: `hkcuRun|${name}`, name, entry: name, blocked: null, command: `"${path}"`, path, location: "hkcuRun",
+    machine: false, enabled, exists: true, publisher: "Namuna", description: name, icon: null,
+  };
+});
 // Qurilma nomlari ham namunaviy.
 const devices = [
   ["Samsung SSD 990 PRO 2TB", "Namuna SSD 2 TB"],
